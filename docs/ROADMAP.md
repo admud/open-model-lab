@@ -2,6 +2,14 @@
 
 Each milestone ends with reproducible commands, raw measurements, a short analysis, and an explicit go/no-go decision for the next stage.
 
+## Current experiment queue
+
+- E001 — [draft #2](https://github.com/admud/open-model-lab/pull/2): pinned 0.5B single-stream cache A/B and optional synthetic LoRA smoke test. Offline synthetic harness checks passed; local execution and review pending.
+- E002 — proposed: bilingual synthetic supplier-spec extraction, base versus LoRA with disjoint blind test; design only until E001 baseline is measured.
+- E003 — later research candidate: local video generation with Wan2.1. Separate license, hardware and cost review; not part of E001/E002.
+
+See [EXPERIMENTS](EXPERIMENTS.md) for evidence, exact gates and next decisions.
+
 ## Phase 1 — Understand inference
 
 - [ ] Select permissively licensed 0.5B–1.5B and 7B–9B instruct models
