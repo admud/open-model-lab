@@ -25,3 +25,10 @@ A production-grade open-weights LLM systems lab, from token inference to distrib
 - Do not expose the inference server directly to the public internet.
 - Deploy target: VPS/containerized CPU application plane plus rented GPU inference plane.
 - Repo: `admud/open-model-lab`.
+
+## Session handoff
+
+- Read [WORK_SPLIT](./docs/WORK_SPLIT.md) and [EXPERIMENTS](./docs/EXPERIMENTS.md), plus current issues, PRs and commits, before starting new work.
+- Work in an isolated branch/worktree; respect the current owner and don't overwrite another session's work. Keep CPU checks separate from GPU execution. The research coordinator does not operate the local GPU workstation.
+- Do not launch paid compute, download weights, upload artifacts or merge without the project maintainer's applicable authorization. Keep all claims scoped to completed measurements; CPU synthetic tests do not establish GPU performance.
+- Public artifacts must be sanitized and rights-cleared; no private supplier/client data, personal details, credentials, model weights or generated media.
