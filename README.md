@@ -4,7 +4,7 @@ Build the complete production system around an open-weights language model, from
 
 This repository is a hands-on AI systems curriculum and a working reference implementation. Every milestone should produce a runnable feature, a reproducible experiment, measurements, and a written conclusion.
 
-> **Status:** Foundation scaffold. The model runtime and product features have not been implemented yet.
+> **Status:** Foundation scaffold. The first local inference/LoRA harness is under independent review in [draft PR #2](https://github.com/admud/open-model-lab/pull/2). Only offline synthetic checks have run; no GPU benchmark or fine-tuning result is claimed.
 
 ## What we will build
 
@@ -16,7 +16,7 @@ This repository is a hands-on AI systems curriculum and a working reference impl
 - Evaluation suites for quality, retrieval, latency, safety, and cost
 - Load tests, multi-replica serving, distributed inference, deployment automation, and rollback
 
-The complete sequence is maintained in [the roadmap](./docs/ROADMAP.md).
+The complete sequence is maintained in [the roadmap](./docs/ROADMAP.md). Use the [work split and release gates](./docs/WORK_SPLIT.md) and [experiment log](./docs/EXPERIMENTS.md) as the shared handoff between independent development sessions.
 
 ## Learning method
 
