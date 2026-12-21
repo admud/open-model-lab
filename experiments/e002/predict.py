@@ -46,14 +46,21 @@ def main():
 
     import torch
     import transformers
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+    from transformers import AutoConfig, AutoModelForCausalLM, AutoModelForImageTextToText, AutoTokenizer
 
     tok = AutoTokenizer.from_pretrained(a.model, revision=a.revision)
     tok.padding_side = "left"
-    model = AutoModelForCausalLM.from_pretrained(a.model, revision=a.revision, dtype=torch.bfloat16, device_map="cuda")
+    # Qwen3.5 has a vision part. Load the full model class, as training does, so adapter
+    # weight names match (model.language_model.layers...). Text-only prompts either way.
+    config = AutoConfig.from_pretrained(a.model, revision=a.revision)
+    cls = AutoModelForImageTextToText if hasattr(config, "vision_config") else AutoModelForCausalLM
+    model = cls.from_pretrained(a.model, revision=a.revision, dtype=torch.bfloat16, device_map="cuda")
     if a.adapter:
         from peft import PeftModel
         model = PeftModel.from_pretrained(model, a.adapter)
+        lora_b = [p for n, p in model.named_parameters() if "lora_B" in n]
+        if not lora_b or all(float(p.abs().sum()) == 0 for p in lora_b):
+            raise SystemExit("adapter did not load: no non-zero LoRA weights matched the base model")
     model.eval()
 
     rows = [json.loads(line) for line in open(a.test, encoding="utf-8") if line.strip()]
@@ -72,7 +79,7 @@ def main():
                 f.write(json.dumps({"id": r["id"], "output": tok.decode(ids, skip_special_tokens=True)},
                                    ensure_ascii=False) + "\n")
     secs = time.time() - start
-    print(json.dumps({"model": a.model, "revision": a.revision, "adapter": a.adapter, "n": len(rows),
+    print(json.dumps({"model": a.model, "class": cls.__name__, "revision": a.revision, "adapter": a.adapter, "n": len(rows),
                       "seconds": round(secs, 1), "output_tokens": out_tokens,
                       "gpu": torch.cuda.get_device_name(0), "peak_gpu_gb": round(torch.cuda.max_memory_allocated() / 2**30, 2),
                       "torch": torch.__version__, "transformers": transformers.__version__}))
