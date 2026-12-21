@@ -27,9 +27,9 @@ The list was written for this experiment, then compared with Tatoeba's human-tra
 
 Nothing has been trained on these yet.
 
-## Run
+## Run (from the repo root)
 
 ```
-python3 build_words.py
-python3 -m unittest discover -s experiments/e003 -p 'test_*.py'   # from the repo root
+python3 experiments/e003/build_words.py
+python3 -m unittest discover -s experiments/e003 -p 'test_*.py'
 ```
