@@ -1,25 +1,17 @@
-# Contributing
+# Add your numbers
 
-Open Model Lab welcomes focused issues, reproducible experiments, documentation improvements, and narrowly scoped implementation changes.
+Ran an experiment on your own hardware? Open a PR and add your result. Results from other GPUs are the most useful contribution.
 
-## Before proposing a change
+1. Run the experiment's command from the README without changing its settings.
+2. Record your hardware (GPU or CPU, VRAM), your OS and your torch, transformers and peft versions.
+3. Add a row to the experiment's results table. Put your raw JSON output in the PR description, not in the repo.
+4. Say if anything failed or differed from our numbers. Failed runs count.
+5. Submit one result per PR.
 
-- Check the roadmap and existing issues.
-- State the systems question or user problem.
-- For performance claims, include the model, revision, hardware, software versions, workload, commands, and raw measurements.
-- Separate measured facts from hypotheses and interpretations.
-- Do not commit model weights, datasets without redistribution rights, credentials, personal data, or generated secrets.
+## Propose a new model
 
-## Development checks
+Open an issue first. Say what the model should do, which base model and license you'd use, and how you'd test it. The test examples must be written before training and kept out of training.
 
-```bash
-npm install
-npm run lint
-npm run build
-```
+## Don't commit
 
-Additional service-specific checks will be documented as those services are introduced.
-
-## Pull requests
-
-Keep pull requests small enough to review. Describe the baseline, change, validation, trade-offs, and any result that did not match the original hypothesis.
+Model weights, checkpoints, datasets you don't have rights to share, credentials or personal data. Weights go to Hugging Face, not this repo.

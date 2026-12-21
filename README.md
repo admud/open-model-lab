@@ -1,85 +1,66 @@
-# Open Model Lab
+# ![Open Model Lab: small open models finetuned on one gaming GPU](assets/social-cover.gif)
 
-Build the complete production system around an open-weights language model, from a transparent token-generation loop to distributed inference.
+Small open models, finetuned on one 10 GB RTX 3080 and shared on Hugging Face. Every model comes with its training recipe, a before-and-after test score and a file you can run in llama.cpp.
 
-This repository is a hands-on AI systems curriculum and a working reference implementation. Every milestone should produce a runnable feature, a reproducible experiment, measurements, and a written conclusion.
+[See the models](#models) · [Run the first experiment](#run-the-first-experiment) · [Add your numbers](CONTRIBUTING.md)
 
-> **Status:** Foundation scaffold. The model runtime and product features have not been implemented yet.
+## Models
 
-## What we will build
+| # | Model | What it does | Base model | Before → after | Download |
+|---|---|---|---|---|---|
+| E001 | JSON extraction smoke test | Turns "4 units of iota" into `{"item": "iota", "quantity": 4}` | [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | 0/12 → 12/12 exact JSON | Test run, not published |
 
-- A transparent PyTorch inference path that exposes tokenization, attention, logits, sampling, and KV caching
-- An OpenAI-compatible vLLM server with streaming and concurrent request handling
-- A multi-user chat application with authentication, history, limits, and data isolation
-- Document ingestion and retrieval-augmented generation
-- Restricted tool calling and an observable agent loop
-- Evaluation suites for quality, retrieval, latency, safety, and cost
-- Load tests, multi-replica serving, distributed inference, deployment automation, and rollback
+The first published model is next. It will ship with weights on Hugging Face, a GGUF file and the full test results.
 
-The complete sequence is maintained in [the roadmap](./docs/ROADMAP.md).
+## Run the first experiment
 
-## Learning method
+E001 trains a small adapter on 8 examples, then scores the base model and the adapter on 4 examples neither has seen. It runs on a CPU in under 2 minutes, with no GPU needed.
 
-For each systems question:
-
-1. Establish a baseline.
-2. Form a falsifiable hypothesis.
-3. Change one meaningful variable.
-4. Measure quality, latency, throughput, memory, and cost as applicable.
-5. Record the result, including failed experiments.
-
-Tutorials and external references are used after we have characterized the problem ourselves.
-
-## Planned architecture
-
-```text
-Browser
-  -> Next.js web app
-  -> FastAPI application API
-       -> PostgreSQL / pgvector
-       -> Redis
-       -> object storage
-       -> private model endpoint
-            -> vLLM or SGLang
-            -> open-weights model on rented GPUs
+```sh
+git clone https://github.com/admud/open-model-lab && cd open-model-lab
+python3 -m venv .venv && . .venv/bin/activate
+pip install torch transformers peft accelerate safetensors jinja2
+hf download Qwen/Qwen2.5-0.5B-Instruct --revision 7ae557604adf67be50417f59c2c2f167def9a775
+python experiments/e001/run.py --mode lora --device cpu --allow-local-compute > e001-lora.json
 ```
 
-The application and inference planes remain separate so they can be deployed, secured, measured, and scaled independently.
+Use `--device cuda` on an NVIDIA GPU. Add `--mode benchmark` to time generation with and without the KV cache.
 
-## Current stack
+<details>
+<summary>See what we measured</summary>
 
-- Next.js, React, TypeScript, and Tailwind CSS
-- Supabase client and local Supabase tooling
+Measured on 21 Dec 2026, on a CPU under WSL2, with torch 2.16.0, transformers 5.27.1 and peft 0.22.0.
 
-Planned additions are introduced only at the milestone that needs them: Python, PyTorch, Transformers, FastAPI, vLLM, PostgreSQL/pgvector, Redis, OpenTelemetry, Prometheus, Grafana, and load-testing tools.
+| Run | Base model | With adapter |
+|---|---|---|
+| Exact JSON on 4 unseen examples × 3 repeats | 0/12 | 12/12 |
+| Stopped cleanly at the end of the answer | 12/12 | 12/12 |
 
-## Run locally
+The base model wraps its answer in a code block and capitalises the item name. The adapter learns to drop both. This is a formatting result on synthetic examples, not a claim about general quality.
 
-Requirements: Node.js 20+ and npm.
+| Generation speed, same 12 prompts | Without KV cache | With KV cache |
+|---|---|---|
+| Decode speed | 2.9 tokens/s | 10.9 tokens/s |
+| Identical output tokens | 12/12 pairs | 12/12 pairs |
 
-```bash
-git clone https://github.com/admud/open-model-lab.git
-cd open-model-lab
-cp .env.example .env.local
-npm install
-npm run dev
-```
+</details>
 
-Open `http://localhost:3000`.
+## How every result is tested
 
-## Project principles
+- The base model and the finetune are scored on the same test examples, written before training and never trained on.
+- Each comparison changes one thing. Hardware, settings and prompts stay the same.
+- Every number lists the hardware, library versions and exact commands, so you can rerun it.
+- Failed runs are recorded too.
 
-- Measure before optimizing.
-- Prefer a simple deployment until scale proves it inadequate.
-- Keep model servers private; expose inference through the application API.
-- Treat prompts, retrieved documents, and tool outputs as untrusted input.
-- Version models, prompts, datasets, evaluations, and infrastructure together.
-- Make costs observable and automatically terminate idle GPU capacity.
+## Related
 
-## Contributing
+- **[AI Builder Playbook](https://github.com/admud/ai-builder-playbook):** copy a prompt, try it on a real task and check the result.
+- **[Taste Index](https://github.com/admud/taste-index):** landing page inspiration and a free landing page audit tool.
 
-The project is intentionally experiment-driven. Read [CONTRIBUTING.md](./CONTRIBUTING.md) before opening an issue or pull request. Security issues should follow [SECURITY.md](./SECURITY.md).
+## Follow the builds
+
+[Mud AI Builder](https://github.com/admud/mudaibuilder) · [X @md_argv](https://x.com/md_argv) · [LinkedIn](https://www.linkedin.com/in/mudddahlan/) · [Instagram demos](https://www.instagram.com/mudaibuilder/)
 
 ## License
 
-Apache License 2.0. See [LICENSE](./LICENSE).
+Code is under the [Apache License 2.0](LICENSE). Each published model keeps its base model's license, stated on its Hugging Face page.
