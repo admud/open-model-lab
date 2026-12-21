@@ -1,0 +1,213 @@
+{"id": "animals-cat", "topic": "animals", "id_words": ["kucing"], "en_words": ["cat"]}
+{"id": "animals-dog", "topic": "animals", "id_words": ["anjing"], "en_words": ["dog"]}
+{"id": "animals-bird", "topic": "animals", "id_words": ["burung"], "en_words": ["bird"]}
+{"id": "animals-fish", "topic": "animals", "id_words": ["ikan"], "en_words": ["fish"]}
+{"id": "animals-chicken", "topic": "animals", "id_words": ["ayam"], "en_words": ["chicken"]}
+{"id": "animals-duck", "topic": "animals", "id_words": ["bebek"], "en_words": ["duck"]}
+{"id": "animals-cow", "topic": "animals", "id_words": ["sapi"], "en_words": ["cow"]}
+{"id": "animals-buffalo", "topic": "animals", "id_words": ["kerbau"], "en_words": ["buffalo", "water buffalo"]}
+{"id": "animals-goat", "topic": "animals", "id_words": ["kambing"], "en_words": ["goat"]}
+{"id": "animals-sheep", "topic": "animals", "id_words": ["domba"], "en_words": ["sheep"]}
+{"id": "animals-horse", "topic": "animals", "id_words": ["kuda"], "en_words": ["horse"]}
+{"id": "animals-rabbit", "topic": "animals", "id_words": ["kelinci"], "en_words": ["rabbit", "bunny"]}
+{"id": "animals-mouse", "topic": "animals", "id_words": ["tikus"], "en_words": ["mouse", "rat"]}
+{"id": "animals-elephant", "topic": "animals", "id_words": ["gajah"], "en_words": ["elephant"]}
+{"id": "animals-lion", "topic": "animals", "id_words": ["singa"], "en_words": ["lion"]}
+{"id": "animals-tiger", "topic": "animals", "id_words": ["harimau"], "en_words": ["tiger"]}
+{"id": "animals-monkey", "topic": "animals", "id_words": ["monyet"], "en_words": ["monkey"]}
+{"id": "animals-bear", "topic": "animals", "id_words": ["beruang"], "en_words": ["bear"]}
+{"id": "animals-snake", "topic": "animals", "id_words": ["ular"], "en_words": ["snake"]}
+{"id": "animals-crocodile", "topic": "animals", "id_words": ["buaya"], "en_words": ["crocodile"]}
+{"id": "animals-frog", "topic": "animals", "id_words": ["katak", "kodok"], "en_words": ["frog"]}
+{"id": "animals-turtle", "topic": "animals", "id_words": ["kura-kura"], "en_words": ["turtle", "tortoise"]}
+{"id": "animals-butterfly", "topic": "animals", "id_words": ["kupu-kupu"], "en_words": ["butterfly"]}
+{"id": "animals-bee", "topic": "animals", "id_words": ["lebah"], "en_words": ["bee"]}
+{"id": "animals-ant", "topic": "animals", "id_words": ["semut"], "en_words": ["ant"]}
+{"id": "animals-spider", "topic": "animals", "id_words": ["laba-laba"], "en_words": ["spider"]}
+{"id": "colours-red", "topic": "colours", "id_words": ["merah"], "en_words": ["red"]}
+{"id": "colours-blue", "topic": "colours", "id_words": ["biru"], "en_words": ["blue"]}
+{"id": "colours-yellow", "topic": "colours", "id_words": ["kuning"], "en_words": ["yellow"]}
+{"id": "colours-green", "topic": "colours", "id_words": ["hijau"], "en_words": ["green"]}
+{"id": "colours-orange", "topic": "colours", "id_words": ["oranye", "jingga"], "en_words": ["orange"]}
+{"id": "colours-purple", "topic": "colours", "id_words": ["ungu"], "en_words": ["purple"]}
+{"id": "colours-pink", "topic": "colours", "id_words": ["merah muda", "pink"], "en_words": ["pink"]}
+{"id": "colours-black", "topic": "colours", "id_words": ["hitam"], "en_words": ["black"]}
+{"id": "colours-white", "topic": "colours", "id_words": ["putih"], "en_words": ["white"]}
+{"id": "colours-brown", "topic": "colours", "id_words": ["cokelat", "coklat"], "en_words": ["brown"]}
+{"id": "colours-grey", "topic": "colours", "id_words": ["abu-abu"], "en_words": ["grey", "gray"]}
+{"id": "numbers-one", "topic": "numbers", "id_words": ["satu"], "en_words": ["one", "1"]}
+{"id": "numbers-two", "topic": "numbers", "id_words": ["dua"], "en_words": ["two", "2"]}
+{"id": "numbers-three", "topic": "numbers", "id_words": ["tiga"], "en_words": ["three", "3"]}
+{"id": "numbers-four", "topic": "numbers", "id_words": ["empat"], "en_words": ["four", "4"]}
+{"id": "numbers-five", "topic": "numbers", "id_words": ["lima"], "en_words": ["five", "5"]}
+{"id": "numbers-six", "topic": "numbers", "id_words": ["enam"], "en_words": ["six", "6"]}
+{"id": "numbers-seven", "topic": "numbers", "id_words": ["tujuh"], "en_words": ["seven", "7"]}
+{"id": "numbers-eight", "topic": "numbers", "id_words": ["delapan"], "en_words": ["eight", "8"]}
+{"id": "numbers-nine", "topic": "numbers", "id_words": ["sembilan"], "en_words": ["nine", "9"]}
+{"id": "numbers-ten", "topic": "numbers", "id_words": ["sepuluh"], "en_words": ["ten", "10"]}
+{"id": "body-head", "topic": "body", "id_words": ["kepala"], "en_words": ["head"]}
+{"id": "body-hair", "topic": "body", "id_words": ["rambut"], "en_words": ["hair"]}
+{"id": "body-eye", "topic": "body", "id_words": ["mata"], "en_words": ["eye"]}
+{"id": "body-ear", "topic": "body", "id_words": ["telinga", "kuping"], "en_words": ["ear"]}
+{"id": "body-nose", "topic": "body", "id_words": ["hidung"], "en_words": ["nose"]}
+{"id": "body-mouth", "topic": "body", "id_words": ["mulut"], "en_words": ["mouth"]}
+{"id": "body-tooth", "topic": "body", "id_words": ["gigi"], "en_words": ["tooth", "teeth"]}
+{"id": "body-tongue", "topic": "body", "id_words": ["lidah"], "en_words": ["tongue"]}
+{"id": "body-neck", "topic": "body", "id_words": ["leher"], "en_words": ["neck"]}
+{"id": "body-shoulder", "topic": "body", "id_words": ["bahu", "pundak"], "en_words": ["shoulder"]}
+{"id": "body-hand", "topic": "body", "id_words": ["tangan"], "en_words": ["hand"]}
+{"id": "body-finger", "topic": "body", "id_words": ["jari"], "en_words": ["finger"]}
+{"id": "body-stomach", "topic": "body", "id_words": ["perut"], "en_words": ["stomach", "tummy", "belly"]}
+{"id": "body-back", "topic": "body", "id_words": ["punggung"], "en_words": ["back"]}
+{"id": "body-knee", "topic": "body", "id_words": ["lutut"], "en_words": ["knee"]}
+{"id": "body-foot", "topic": "body", "id_words": ["kaki"], "en_words": ["foot", "leg", "feet"]}
+{"id": "family-mother", "topic": "family", "id_words": ["ibu", "mama"], "en_words": ["mother", "mom", "mum", "mommy", "mummy"]}
+{"id": "family-father", "topic": "family", "id_words": ["ayah", "bapak", "papa"], "en_words": ["father", "dad", "daddy"]}
+{"id": "family-older-sister", "topic": "family", "id_words": ["kakak perempuan"], "en_words": ["older sister", "big sister", "sister"]}
+{"id": "family-older-brother", "topic": "family", "id_words": ["kakak laki-laki"], "en_words": ["older brother", "big brother", "brother"]}
+{"id": "family-younger-sister", "topic": "family", "id_words": ["adik perempuan"], "en_words": ["younger sister", "little sister", "sister"]}
+{"id": "family-younger-brother", "topic": "family", "id_words": ["adik laki-laki"], "en_words": ["younger brother", "little brother", "brother"]}
+{"id": "family-grandmother", "topic": "family", "id_words": ["nenek"], "en_words": ["grandmother", "grandma", "granny"]}
+{"id": "family-grandfather", "topic": "family", "id_words": ["kakek"], "en_words": ["grandfather", "grandpa"]}
+{"id": "family-baby", "topic": "family", "id_words": ["bayi"], "en_words": ["baby"]}
+{"id": "family-friend", "topic": "family", "id_words": ["teman"], "en_words": ["friend"]}
+{"id": "family-child", "topic": "family", "id_words": ["anak"], "en_words": ["child", "kid"]}
+{"id": "food-rice", "topic": "food", "id_words": ["nasi"], "en_words": ["rice"]}
+{"id": "food-bread", "topic": "food", "id_words": ["roti"], "en_words": ["bread"]}
+{"id": "food-egg", "topic": "food", "id_words": ["telur"], "en_words": ["egg"]}
+{"id": "food-meat", "topic": "food", "id_words": ["daging"], "en_words": ["meat"]}
+{"id": "food-vegetable", "topic": "food", "id_words": ["sayur"], "en_words": ["vegetable"]}
+{"id": "food-fruit", "topic": "food", "id_words": ["buah"], "en_words": ["fruit"]}
+{"id": "food-banana", "topic": "food", "id_words": ["pisang"], "en_words": ["banana"]}
+{"id": "food-apple", "topic": "food", "id_words": ["apel"], "en_words": ["apple"]}
+{"id": "food-orange", "topic": "food", "id_words": ["jeruk"], "en_words": ["orange"]}
+{"id": "food-mango", "topic": "food", "id_words": ["mangga"], "en_words": ["mango"]}
+{"id": "food-watermelon", "topic": "food", "id_words": ["semangka"], "en_words": ["watermelon"]}
+{"id": "food-grape", "topic": "food", "id_words": ["anggur"], "en_words": ["grape"]}
+{"id": "food-pineapple", "topic": "food", "id_words": ["nanas"], "en_words": ["pineapple"]}
+{"id": "food-strawberry", "topic": "food", "id_words": ["stroberi"], "en_words": ["strawberry"]}
+{"id": "food-carrot", "topic": "food", "id_words": ["wortel"], "en_words": ["carrot"]}
+{"id": "food-corn", "topic": "food", "id_words": ["jagung"], "en_words": ["corn", "maize"]}
+{"id": "food-potato", "topic": "food", "id_words": ["kentang"], "en_words": ["potato"]}
+{"id": "food-tomato", "topic": "food", "id_words": ["tomat"], "en_words": ["tomato"]}
+{"id": "food-cheese", "topic": "food", "id_words": ["keju"], "en_words": ["cheese"]}
+{"id": "food-cake", "topic": "food", "id_words": ["kue"], "en_words": ["cake"]}
+{"id": "food-candy", "topic": "food", "id_words": ["permen"], "en_words": ["candy", "sweet"]}
+{"id": "food-ice-cream", "topic": "food", "id_words": ["es krim"], "en_words": ["ice cream"]}
+{"id": "food-chocolate", "topic": "food", "id_words": ["cokelat", "coklat"], "en_words": ["chocolate"]}
+{"id": "food-salt", "topic": "food", "id_words": ["garam"], "en_words": ["salt"]}
+{"id": "food-sugar", "topic": "food", "id_words": ["gula"], "en_words": ["sugar"]}
+{"id": "drinks-water", "topic": "drinks", "id_words": ["air"], "en_words": ["water"]}
+{"id": "drinks-milk", "topic": "drinks", "id_words": ["susu"], "en_words": ["milk"]}
+{"id": "drinks-tea", "topic": "drinks", "id_words": ["teh"], "en_words": ["tea"]}
+{"id": "drinks-juice", "topic": "drinks", "id_words": ["jus"], "en_words": ["juice"]}
+{"id": "drinks-honey", "topic": "drinks", "id_words": ["madu"], "en_words": ["honey"]}
+{"id": "home-house", "topic": "home", "id_words": ["rumah"], "en_words": ["house", "home"]}
+{"id": "home-room", "topic": "home", "id_words": ["kamar"], "en_words": ["room"]}
+{"id": "home-bedroom", "topic": "home", "id_words": ["kamar tidur"], "en_words": ["bedroom"]}
+{"id": "home-bathroom", "topic": "home", "id_words": ["kamar mandi"], "en_words": ["bathroom"]}
+{"id": "home-kitchen", "topic": "home", "id_words": ["dapur"], "en_words": ["kitchen"]}
+{"id": "home-door", "topic": "home", "id_words": ["pintu"], "en_words": ["door"]}
+{"id": "home-window", "topic": "home", "id_words": ["jendela"], "en_words": ["window"]}
+{"id": "home-table", "topic": "home", "id_words": ["meja"], "en_words": ["table"]}
+{"id": "home-chair", "topic": "home", "id_words": ["kursi"], "en_words": ["chair"]}
+{"id": "home-bed", "topic": "home", "id_words": ["tempat tidur", "kasur"], "en_words": ["bed"]}
+{"id": "home-pillow", "topic": "home", "id_words": ["bantal"], "en_words": ["pillow"]}
+{"id": "home-blanket", "topic": "home", "id_words": ["selimut"], "en_words": ["blanket"]}
+{"id": "home-lamp", "topic": "home", "id_words": ["lampu"], "en_words": ["lamp", "light"]}
+{"id": "home-clock", "topic": "home", "id_words": ["jam dinding"], "en_words": ["clock"]}
+{"id": "home-key", "topic": "home", "id_words": ["kunci"], "en_words": ["key"]}
+{"id": "home-plate", "topic": "home", "id_words": ["piring"], "en_words": ["plate"]}
+{"id": "home-bowl", "topic": "home", "id_words": ["mangkuk", "mangkok"], "en_words": ["bowl"]}
+{"id": "home-glass", "topic": "home", "id_words": ["gelas"], "en_words": ["glass"]}
+{"id": "home-spoon", "topic": "home", "id_words": ["sendok"], "en_words": ["spoon"]}
+{"id": "home-fork", "topic": "home", "id_words": ["garpu"], "en_words": ["fork"]}
+{"id": "home-soap", "topic": "home", "id_words": ["sabun"], "en_words": ["soap"]}
+{"id": "home-towel", "topic": "home", "id_words": ["handuk"], "en_words": ["towel"]}
+{"id": "home-toothbrush", "topic": "home", "id_words": ["sikat gigi"], "en_words": ["toothbrush"]}
+{"id": "home-water-dipper", "topic": "home", "id_words": ["gayung"], "en_words": ["water dipper", "dipper"]}
+{"id": "school-school", "topic": "school", "id_words": ["sekolah"], "en_words": ["school"]}
+{"id": "school-teacher", "topic": "school", "id_words": ["guru"], "en_words": ["teacher"]}
+{"id": "school-book", "topic": "school", "id_words": ["buku"], "en_words": ["book"]}
+{"id": "school-pencil", "topic": "school", "id_words": ["pensil"], "en_words": ["pencil"]}
+{"id": "school-pen", "topic": "school", "id_words": ["pulpen", "bolpoin"], "en_words": ["pen"]}
+{"id": "school-eraser", "topic": "school", "id_words": ["penghapus"], "en_words": ["eraser", "rubber"]}
+{"id": "school-ruler", "topic": "school", "id_words": ["penggaris"], "en_words": ["ruler"]}
+{"id": "school-bag", "topic": "school", "id_words": ["tas"], "en_words": ["bag"]}
+{"id": "school-paper", "topic": "school", "id_words": ["kertas"], "en_words": ["paper"]}
+{"id": "school-scissors", "topic": "school", "id_words": ["gunting"], "en_words": ["scissors"]}
+{"id": "clothes-shirt", "topic": "clothes", "id_words": ["baju"], "en_words": ["shirt", "clothes"]}
+{"id": "clothes-pants", "topic": "clothes", "id_words": ["celana"], "en_words": ["pants", "trousers"]}
+{"id": "clothes-skirt", "topic": "clothes", "id_words": ["rok"], "en_words": ["skirt"]}
+{"id": "clothes-hat", "topic": "clothes", "id_words": ["topi"], "en_words": ["hat", "cap"]}
+{"id": "clothes-shoe", "topic": "clothes", "id_words": ["sepatu"], "en_words": ["shoe"]}
+{"id": "clothes-sock", "topic": "clothes", "id_words": ["kaus kaki", "kaos kaki"], "en_words": ["sock"]}
+{"id": "clothes-jacket", "topic": "clothes", "id_words": ["jaket"], "en_words": ["jacket"]}
+{"id": "clothes-umbrella", "topic": "clothes", "id_words": ["payung"], "en_words": ["umbrella"]}
+{"id": "clothes-glasses", "topic": "clothes", "id_words": ["kacamata"], "en_words": ["glasses"]}
+{"id": "toys-ball", "topic": "toys", "id_words": ["bola"], "en_words": ["ball"]}
+{"id": "toys-doll", "topic": "toys", "id_words": ["boneka"], "en_words": ["doll"]}
+{"id": "toys-toy", "topic": "toys", "id_words": ["mainan"], "en_words": ["toy"]}
+{"id": "toys-balloon", "topic": "toys", "id_words": ["balon"], "en_words": ["balloon"]}
+{"id": "toys-kite", "topic": "toys", "id_words": ["layang-layang"], "en_words": ["kite"]}
+{"id": "toys-robot", "topic": "toys", "id_words": ["robot"], "en_words": ["robot"]}
+{"id": "vehicles-car", "topic": "vehicles", "id_words": ["mobil"], "en_words": ["car"]}
+{"id": "vehicles-bicycle", "topic": "vehicles", "id_words": ["sepeda"], "en_words": ["bicycle", "bike"]}
+{"id": "vehicles-motorcycle", "topic": "vehicles", "id_words": ["sepeda motor", "motor"], "en_words": ["motorcycle", "motorbike"]}
+{"id": "vehicles-bus", "topic": "vehicles", "id_words": ["bus", "bis"], "en_words": ["bus"]}
+{"id": "vehicles-truck", "topic": "vehicles", "id_words": ["truk"], "en_words": ["truck", "lorry"]}
+{"id": "vehicles-train", "topic": "vehicles", "id_words": ["kereta", "kereta api"], "en_words": ["train"]}
+{"id": "vehicles-airplane", "topic": "vehicles", "id_words": ["pesawat", "pesawat terbang"], "en_words": ["airplane", "plane", "aeroplane"]}
+{"id": "vehicles-boat", "topic": "vehicles", "id_words": ["perahu"], "en_words": ["boat"]}
+{"id": "vehicles-ship", "topic": "vehicles", "id_words": ["kapal"], "en_words": ["ship"]}
+{"id": "nature-sun", "topic": "nature", "id_words": ["matahari"], "en_words": ["sun"]}
+{"id": "nature-moon", "topic": "nature", "id_words": ["bulan"], "en_words": ["moon"]}
+{"id": "nature-star", "topic": "nature", "id_words": ["bintang"], "en_words": ["star"]}
+{"id": "nature-sky", "topic": "nature", "id_words": ["langit"], "en_words": ["sky"]}
+{"id": "nature-cloud", "topic": "nature", "id_words": ["awan"], "en_words": ["cloud"]}
+{"id": "nature-rain", "topic": "nature", "id_words": ["hujan"], "en_words": ["rain"]}
+{"id": "nature-rainbow", "topic": "nature", "id_words": ["pelangi"], "en_words": ["rainbow"]}
+{"id": "nature-wind", "topic": "nature", "id_words": ["angin"], "en_words": ["wind"]}
+{"id": "nature-sea", "topic": "nature", "id_words": ["laut"], "en_words": ["sea"]}
+{"id": "nature-beach", "topic": "nature", "id_words": ["pantai"], "en_words": ["beach"]}
+{"id": "nature-mountain", "topic": "nature", "id_words": ["gunung"], "en_words": ["mountain"]}
+{"id": "nature-river", "topic": "nature", "id_words": ["sungai"], "en_words": ["river"]}
+{"id": "nature-tree", "topic": "nature", "id_words": ["pohon"], "en_words": ["tree"]}
+{"id": "nature-flower", "topic": "nature", "id_words": ["bunga"], "en_words": ["flower"]}
+{"id": "nature-leaf", "topic": "nature", "id_words": ["daun"], "en_words": ["leaf"]}
+{"id": "nature-stone", "topic": "nature", "id_words": ["batu"], "en_words": ["stone", "rock"]}
+{"id": "feelings-happy", "topic": "feelings", "id_words": ["senang", "bahagia"], "en_words": ["happy"]}
+{"id": "feelings-sad", "topic": "feelings", "id_words": ["sedih"], "en_words": ["sad"]}
+{"id": "feelings-angry", "topic": "feelings", "id_words": ["marah"], "en_words": ["angry", "mad"]}
+{"id": "feelings-scared", "topic": "feelings", "id_words": ["takut"], "en_words": ["scared", "afraid"]}
+{"id": "feelings-hungry", "topic": "feelings", "id_words": ["lapar"], "en_words": ["hungry"]}
+{"id": "feelings-thirsty", "topic": "feelings", "id_words": ["haus"], "en_words": ["thirsty"]}
+{"id": "feelings-tired", "topic": "feelings", "id_words": ["lelah", "capek"], "en_words": ["tired"]}
+{"id": "feelings-sick", "topic": "feelings", "id_words": ["sakit"], "en_words": ["sick", "ill"]}
+{"id": "opposites-big", "topic": "opposites", "id_words": ["besar"], "en_words": ["big", "large"]}
+{"id": "opposites-small", "topic": "opposites", "id_words": ["kecil"], "en_words": ["small", "little"]}
+{"id": "opposites-hot", "topic": "opposites", "id_words": ["panas"], "en_words": ["hot"]}
+{"id": "opposites-cold", "topic": "opposites", "id_words": ["dingin"], "en_words": ["cold"]}
+{"id": "opposites-long", "topic": "opposites", "id_words": ["panjang"], "en_words": ["long"]}
+{"id": "opposites-short", "topic": "opposites", "id_words": ["pendek"], "en_words": ["short"]}
+{"id": "opposites-tall", "topic": "opposites", "id_words": ["tinggi"], "en_words": ["tall", "high"]}
+{"id": "opposites-fast", "topic": "opposites", "id_words": ["cepat"], "en_words": ["fast", "quick"]}
+{"id": "opposites-slow", "topic": "opposites", "id_words": ["lambat"], "en_words": ["slow"]}
+{"id": "opposites-new", "topic": "opposites", "id_words": ["baru"], "en_words": ["new"]}
+{"id": "opposites-clean", "topic": "opposites", "id_words": ["bersih"], "en_words": ["clean"]}
+{"id": "opposites-dirty", "topic": "opposites", "id_words": ["kotor"], "en_words": ["dirty"]}
+{"id": "actions-eat", "topic": "actions", "id_words": ["makan"], "en_words": ["eat"]}
+{"id": "actions-drink", "topic": "actions", "id_words": ["minum"], "en_words": ["drink"]}
+{"id": "actions-sleep", "topic": "actions", "id_words": ["tidur"], "en_words": ["sleep"]}
+{"id": "actions-run", "topic": "actions", "id_words": ["lari"], "en_words": ["run"]}
+{"id": "actions-walk", "topic": "actions", "id_words": ["berjalan", "jalan kaki"], "en_words": ["walk"]}
+{"id": "actions-jump", "topic": "actions", "id_words": ["lompat"], "en_words": ["jump"]}
+{"id": "actions-sit", "topic": "actions", "id_words": ["duduk"], "en_words": ["sit"]}
+{"id": "actions-stand", "topic": "actions", "id_words": ["berdiri"], "en_words": ["stand"]}
+{"id": "actions-read", "topic": "actions", "id_words": ["membaca", "baca"], "en_words": ["read"]}
+{"id": "actions-write", "topic": "actions", "id_words": ["menulis", "tulis"], "en_words": ["write"]}
+{"id": "actions-draw", "topic": "actions", "id_words": ["menggambar"], "en_words": ["draw"]}
+{"id": "actions-sing", "topic": "actions", "id_words": ["menyanyi", "nyanyi"], "en_words": ["sing"]}
+{"id": "actions-dance", "topic": "actions", "id_words": ["menari"], "en_words": ["dance"]}
+{"id": "actions-play", "topic": "actions", "id_words": ["bermain", "main"], "en_words": ["play"]}
+{"id": "actions-swim", "topic": "actions", "id_words": ["berenang", "renang"], "en_words": ["swim"]}
