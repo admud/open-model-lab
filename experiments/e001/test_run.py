@@ -26,6 +26,15 @@ class DryRunTests(unittest.TestCase):
     def test_explicit_opt_in(self):
         with self.assertRaisesRegex(ValueError, "requires --allow-local-compute"):
             module["main"](["--mode", "benchmark"])
+    def test_prompt_ids_uses_dict_form(self):
+        # transformers 5 returns a BatchEncoding unless asked otherwise; 4.x returned a tensor.
+        class Tokenizer:
+            def apply_chat_template(self, messages, **kwargs):
+                self.kwargs = kwargs
+                return {"input_ids": "ids"} if kwargs.get("return_dict") else "tensor"
+        tokenizer = Tokenizer()
+        self.assertEqual(module["prompt_ids"](tokenizer, "a", 1), "ids")
+        self.assertTrue(tokenizer.kwargs["tokenize"])
 
 if __name__ == "__main__":
     unittest.main()

@@ -35,6 +35,13 @@ def exact(text, expected):
         return isinstance(actual, dict) and set(actual) == set(expected) and type(actual.get("quantity")) is int and actual == expected
     except (TypeError, ValueError):
         return False
+def prompt_ids(tokenizer, name, quantity):
+    # transformers 5 returns a BatchEncoding here by default; 4.x returned a tensor.
+    # Asking for the dict form works on both, so take input_ids from it.
+    encoded = tokenizer.apply_chat_template([{"role": "user", "content": prompt(name, quantity)}],
+                                            add_generation_prompt=True, tokenize=True,
+                                            return_dict=True, return_tensors="pt")
+    return encoded["input_ids"]
 def digest(obj):
     return hashlib.sha256(json.dumps(obj, sort_keys=True).encode()).hexdigest()
 def source_revision():
@@ -81,8 +88,7 @@ def synthetic_record(record, run, arm):
             "inter_token_s": [0.001] * 3, "peak_allocated_bytes": None, "peak_reserved_bytes": None}
 def evaluate(torch, model, tokenizer, device, record, run, arm, use_cache):
     name, quantity = record
-    inputs = tokenizer.apply_chat_template([{"role": "user", "content": prompt(name, quantity)}],
-                    add_generation_prompt=True, tokenize=True, return_tensors="pt").to(device)
+    inputs = prompt_ids(tokenizer, name, quantity).to(device)
     if inputs.shape[1] > CONFIG["max_prompt_tokens"]:
         raise ValueError("Prompt exceeds the registered token budget")
     full = inputs
@@ -167,8 +173,7 @@ def train_lora(torch, model, tokenizer, device):
     started = time.perf_counter()
     for step in range(CONFIG["lora_steps"]):
         name, quantity = TRAIN[step % len(TRAIN)]
-        prefix = tokenizer.apply_chat_template([{"role": "user", "content": prompt(name, quantity)}],
-                                                add_generation_prompt=True, tokenize=True, return_tensors="pt").to(device)
+        prefix = prompt_ids(tokenizer, name, quantity).to(device)
         answer = tokenizer(json.dumps(target(name, quantity)), add_special_tokens=False, return_tensors="pt").input_ids.to(device)
         ids = torch.cat((prefix, answer), dim=1)
         labels = ids.clone()
