@@ -69,6 +69,14 @@ PRODUCTS = [
     ("benang rajut", "knitting yarn", "pcs", 18000), ("cat akrilik", "acrylic paint", "box", 60000),
     ("helm bogo", "retro helmet", None, 210000), ("jas hujan", "raincoat", None, 85000),
     ("oli motor", "motor oil", "liter", 55000), ("aki motor", "motorbike battery", None, 260000),
+    ("bolu marmer", "marble cake", None, 90000), ("bika ambon", "bika ambon cake", None, 110000),
+    ("cat kayu", "wood paint", None, 95000), ("sarden kaleng", "canned sardines", None, 14000),
+    ("handuk kecil", "small towel", None, 25000), ("hampers lebaran", "eid gift hamper", None, 275000),
+    ("bebek goreng", "fried duck", None, 85000), ("sayur kangkung", "water spinach", None, 5000),
+    ("semen putih", "white cement", None, 75000), ("pupuk kandang", "manure fertilizer", None, 30000),
+    ("mie yamin", "yamin noodles", None, 22000), ("soto ayam lamongan", "lamongan chicken soup", None, 25000),
+    ("es teh lemon", "lemon iced tea", None, 8000), ("boba brown sugar", "brown sugar boba", None, 20000),
+    ("sate kambing", "goat satay", None, 4000), ("telur bebek", "duck eggs", None, 4000),
 ]
 
 CITIES = {
@@ -113,6 +121,17 @@ COUNT_WORDS = [  # (pattern in name, indonesian counting word, english counting 
     (r"sandal|sepatu|kaus kaki|sneakers|socks", "pasang", "pairs"),
     (r"printer|monitor|hp |kulkas|sepeda|smartwatch|aki|helm|android|fridge|bike|battery|helmet", "unit", "units"),
     (r"piyama|sprei|sendok|pajamas|bedsheet|cutlery", "set", "sets"),
+    (r"bolu|lapis|cake|tart|brownies|bika", "loyang", "trays"),
+    (r"cat |sarden|biskuit kaleng|paint|sardine", "kaleng", "cans"),
+    (r"kain|kertas|handuk|map |towel|paper|folder", "lembar", "sheets"),
+    (r"bingkisan|hampers|parsel|gift", "paket", "hampers"),
+    (r"bebek|ayam utuh|ikan bakar", "ekor", "whole"),
+    (r"bayam|kangkung|sawi|daun", "ikat", "bunches"),
+    (r"semen|pupuk|beras|tanah|pasir", "sak", "sacks"),
+    (r"bakso|mie|soto|mi ", "mangkok", "bowls"),
+    (r"es teh|kopi susu|teh manis|cokelat dingin|boba", "gelas", "cups"),
+    (r"sate|cilok", "tusuk", "skewers"),
+    (r"telur", "butir", "eggs"),
 ]
 
 
@@ -123,6 +142,21 @@ def count_word(name, lang):
     return ""
 NUM_ID = {1: "satu", 2: "dua", 3: "tiga", 4: "empat", 5: "lima", 6: "enam", 10: "sepuluh"}
 NUM_EN = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 10: "ten"}
+FOOD = r"keripik|kue|klepon|donat|bakso|siomay|dimsum|nasi|croissant|pizza|roti|kerupuk|martabak|mie|soto|sate|bebek|es |jus|kopi|boba|abon|rendang"
+VARIANTS = [  # numbers that belong to the product name and must stay in it
+    (r"keripik|kue|klepon|donat|bakso|siomay|croissant|pizza|roti|kerupuk|bolu", [" isi 6", " isi 10", " isi 12", " isi 20"]),
+    (r"sabun|sampo|minyak|parfum|sambal|kecap|saus|susu|oli|pewangi|telon", [" 60ml", " 250ml", " 500ml", " 1000ml"]),
+    (r"kopi|tepung|gula|pakan|deterjen|abon|teh celup", [" 100gr", " 250gr", " 500gr"]),
+    (r"flashdisk|hp |monitor|mouse|keyboard|headset|smartwatch|tripod", [" 128gb", " v2", " gen 2", " 2024"]),
+    (r"kaos|kemeja|jaket", [" 30s", " 24s", " combed"]),
+]
+NOTES_ID = ["sambal dipisah", "extra pedas", "level 3", "tanpa es", "es nya dikit", "jangan pake bawang", "kuahnya dipisah",
+            "extra sambal", "pedas sedang", "bungkus terpisah", "ga pake sayur", "gulanya dikit"]
+NOTES_EN = ["extra spicy", "no ice", "sauce on the side", "less sugar", "no onions"]
+TAILS_ID = ["gofood aja", "pakai grab", "ambil sendiri ke toko", "buat besok", "nanti sore", "pagi ya", "sebelum jam 5",
+            "jangan lupa bonusnya", "fast respon ya", "gosend aja", "packing yg rapi", "buat kado", "ditunggu ya", "shopeefood",
+            "cepet ya", "lewat grabexpress"]
+TAILS_EN = ["pickup tomorrow", "via gojek", "before 5pm", "no rush", "gift wrap please", "grab delivery is fine"]
 SIZES = ["ukuran M", "ukuran XL", "size 40", "uk 38", "size L", "ukuran 30x40"]
 
 NON_ORDERS_ID = [
@@ -168,9 +202,14 @@ def pick_price(rng, base):
     return max(step, int(round(v / step) * step))
 
 
-def make_item(rng, prod, lang):
+def make_item(rng, prod, lang, no_price=False):
     name_id, name_en, unit, base = prod
     name = name_en if lang == "en" else (name_en if lang == "mix" and rng.random() < 0.4 else name_id)
+    if lang != "en" and rng.random() < 0.2:
+        for pat, opts in VARIANTS:
+            if re.search(pat, name):
+                name += rng.choice(opts)
+                break
     r = rng.random()
     if unit in ("kg", "liter") and r < 0.12:
         qty, qty_s, unit_label, unit_s = 0.5, ("half a" if lang == "en" else "setengah"), unit, None
@@ -194,10 +233,13 @@ def make_item(rng, prod, lang):
             qty = rng.choice([1, 2, 3]); qty_s = str(qty)
         if qty == 1 and unit_s == "" and rng.random() < 0.3:
             qty_s = ""  # "ambil kopi robusta" -> qty 1
-    price = pick_price(rng, base * (12 if unit_label == "lusin" else 1)) if rng.random() < 0.7 else None
+    price = pick_price(rng, base * (12 if unit_label == "lusin" else 1)) if rng.random() < 0.7 and not no_price else None
     size = rng.choice(SIZES) if unit in ("pcs", None) and lang != "en" and rng.random() < 0.12 else ""
     # surface
     qs = f"{qty_s} {unit_s}".strip() if qty_s or unit_s else ""
+    if qs and isinstance(qty, int) and qty >= 2 and qty_s.isdigit() and rng.random() < 0.06:
+        wrong = f"{qty + rng.choice([-1, 1])} {unit_s}".strip()
+        qs = (f"{wrong}, sorry, {qs}" if lang == "en" else f"{wrong}, {rng.choice(['eh', 'ralat', 'eh salah'])} {qs} aja")
     if lang == "en":
         if qs:
             text = f"{qs} of {name}" if unit_s and rng.random() < 0.6 else f"{qs} {name}"
@@ -205,7 +247,8 @@ def make_item(rng, prod, lang):
             text = f"the {name}"
     else:
         style = rng.random()
-        text = (f"{name} {qs}" if style < 0.6 else f"{qs} {name}") if qs else name
+        mid = f" {rng.choice(KAK)}" if style >= 0.6 and rng.random() < 0.12 else ""
+        text = (f"{name} {qs}" if style < 0.6 else f"{qs}{mid} {name}") if qs else name
         text = text.replace("  ", " ").strip()
         if size:
             text += f" {size}"
@@ -221,26 +264,28 @@ def make_item(rng, prod, lang):
             text += f" {per}{m}".replace("@ ", "@") if per else f" {m}"
             if per == "" and qty != 1:
                 text += " " + ("each" if lang == "en" else rng.choice(["satunya", "per item"]))
+    if re.search(FOOD, name) and rng.random() < 0.25:
+        text += ", " + rng.choice(NOTES_EN if lang == "en" else NOTES_ID)
     return text, {"name": name.lower(), "qty": qty, "unit": unit_label, "price": price}
 
 
 def make_order(rng, lang, products):
     n_items = rng.choice([1, 1, 1, 1, 2, 2, 3])
     prods = rng.sample(products, n_items)
-    parts, items = zip(*[make_item(rng, p, lang) for p in prods])
+    only_total = n_items == 1 and rng.random() < 0.08
+    parts, items = zip(*[make_item(rng, p, lang, no_price=only_total) for p in prods])
     items = list(items)
     joiner = rng.choice([", ", " sama ", " dan ", " + ", "; "]) if lang != "en" else rng.choice([", ", " and "])
     body = joiner.join(parts)
+    if n_items >= 2 and rng.random() < 0.15:
+        body = " ".join(f"{k + 1}. {p}" for k, p in enumerate(parts))
     total = None
     if rng.random() < 0.3 and all(i["price"] is not None for i in items):
         total = int(sum(i["price"] * i["qty"] for i in items))
         if total != sum(i["price"] * i["qty"] for i in items):
             total = None
-    elif rng.random() < 0.08 and len(items) == 1:
-        for i in items:
-            i["price"] = None
+    elif only_total:
         total = pick_price(rng, 150000)
-        body = re.sub(r" (@|harga @|satunya|at|@ )?\S*(rb|k|jt|juta|Rp\S*|million|\d{3})(\S*)?( each| satunya| per item| /pcs)?$", "", body)
     clauses = []
     if total is not None:
         clauses.append(f"total {money(rng, total, lang)}" if lang == "en" else rng.choice(["total", "totalnya", "jadi"]) + f" {money(rng, total, lang)}")
@@ -256,6 +301,8 @@ def make_order(rng, lang, products):
     if city:
         alias = rng.choice(CITIES[city])
         clauses.append((rng.choice(["ship to ", "deliver to ", "send to "]) if lang == "en" else rng.choice(["kirim ke ", "krm ke ", "antar ke ", "alamat ", "ke ", ""])) + alias)
+    if rng.random() < 0.25:
+        clauses.append(rng.choice(TAILS_EN if lang == "en" else TAILS_ID))
     rng.shuffle(clauses)
     lead = (rng.choice(ORDER_EN) if lang == "en" else rng.choice(ORDER_ID))
     greet = "" if lang == "en" else rng.choice(GREET_ID)
