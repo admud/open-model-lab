@@ -8,9 +8,10 @@ Small open models, finetuned on one 10 GB RTX 3080 and shared on Hugging Face. E
 
 | # | Model | What it does | Base model | Before → after | Download |
 |---|---|---|---|---|---|
+| E002 | Indonesian order extractor | Turns a chat order like "kak pesan kaos item 2 @85rb, cod ke sby" into JSON: items, total, payment, city. Indonesian, English or mixed | [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) | 32/100 → 99/100 exact JSON ([details](experiments/e002/README.md)) | Coming soon |
 | E001 | JSON extraction smoke test | Turns "4 units of iota" into `{"item": "iota", "quantity": 4}` | [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | 0/12 → 12/12 exact JSON | Test run, not published |
 
-The first published model is next. It will ship with weights on Hugging Face, a GGUF file and the full test results.
+E002 is the first model we will publish. It will ship with weights on Hugging Face, a GGUF file and the full test results.
 
 ## Run the first experiment
 

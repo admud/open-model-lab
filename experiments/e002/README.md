@@ -1,6 +1,6 @@
 # E002: Indonesian and English order extractor
 
-**Status: first adapter trained. Dev set: base 34% → finetune 87% exact. Holdout not scored yet.**
+**Status: finetune trained and scored. Holdout: base 32/100 → finetune 99/100 exact. Not published yet.**
 
 A small model reads one chat message about an order, in Indonesian, English or a mix, and returns the order as JSON. Goal: beat the base model by a clear margin on messages it has never seen, and run on a laptop.
 
@@ -52,3 +52,36 @@ python3 -m unittest discover -s experiments/e002 -p 'test_*.py'
 - **Strict JSON:** the output is exactly one JSON object, with no code fence or extra text.
 
 Text is compared lowercase with spaces collapsed, and item order doesn't matter. Numbers must be JSON numbers, not strings. Outputs in a code fence still get their keys scored, so the base model isn't marked wrong only for formatting.
+
+## Results
+
+Measured on 21 Dec 2026 on one RTX 3080 10 GB under WSL2, with torch 2.14.1+cu130, transformers 5.18.0, peft 0.22.0, Unsloth 2026.12.13. Base model [Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) at revision `15852e8c16360a2fea060d615a32b45270f8a8fc` (Apache 2.0). Greedy decoding, same system prompt for every run.
+
+| Run | Training data | Dev (211) exact | Holdout (100) exact |
+|---|---|---|---|
+| Base Qwen3.5-2B | none | 34% | 32% |
+| Qwen3-1.7B, for comparison | none | 29% | not run |
+| Adapter A | 3,000 generated, v1 | 87% | not run |
+| **Adapter B (final)** | 4,000 generated, v2 | **93%** | **99%** |
+
+Holdout by language, base → finetune: Indonesian 25% → 100%, English 40% → 100%, mixed 47% → 93%. The finetune's JSON was valid on every message.
+
+Adapter B: LoRA rank 16 on the attention and MLP projections, 1 epoch, learning rate 2e-4, batch 8, 16.7 minutes, 6.0 GB peak GPU memory. Adapter A used the same settings; only the training data changed between A and B.
+
+**Read this before quoting the number.** Both test sets were written by us, and the holdout was written after we had seen adapter A's errors on the dev set. The holdout score is higher than the dev score, so it is probably the easier set. Real customer messages will be messier; treat 93–99% as an upper bound for this style of message. The one holdout miss ("mau order 1 kg kopi gayo, how much ya kak?") mixes an order with a price question; the model read it as a question.
+
+### Reproduce
+
+```sh
+python3 -m venv ~/.venvs/oml-train && . ~/.venvs/oml-train/bin/activate
+pip install unsloth==2026.12.13 flash-linear-attention
+hf download Qwen/Qwen3.5-2B --revision 15852e8c16360a2fea060d615a32b45270f8a8fc
+python experiments/e002/gen_train.py --n 4000 --seed 2 --out train.jsonl
+python experiments/e002/train.py --model Qwen/Qwen3.5-2B --revision 15852e8c16360a2fea060d615a32b45270f8a8fc \
+  --data train.jsonl --out runs/e002-b --allow-local-compute
+python experiments/e002/predict.py --model Qwen/Qwen3.5-2B --revision 15852e8c16360a2fea060d615a32b45270f8a8fc \
+  --adapter runs/e002-b --test experiments/e002/holdout.jsonl --out holdout-preds.jsonl --allow-local-compute
+python3 experiments/e002/score.py experiments/e002/holdout.jsonl holdout-preds.jsonl
+```
+
+Qwen3.5 is an image-and-text model. Scoring an adapter on the text-only model class silently attaches an empty adapter; `predict.py` loads the full class and stops if the adapter's weights are all zero.
