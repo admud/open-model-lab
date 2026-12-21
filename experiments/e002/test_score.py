@@ -45,10 +45,11 @@ class ScoreTest(unittest.TestCase):
 
 
 class TestSetTest(unittest.TestCase):
-    def test_test_set_follows_the_rules(self):
+    def test_eval_sets_follow_the_rules(self):
         import os
         from score import load_jsonl
-        rows = load_jsonl(os.path.join(os.path.dirname(__file__), "test.jsonl"))
+        here = os.path.dirname(os.path.abspath(__file__))
+        rows = load_jsonl(os.path.join(here, "dev.jsonl")) + load_jsonl(os.path.join(here, "holdout.jsonl"))
         self.assertEqual(len({r["id"] for r in rows}), len(rows))
         units = {"pcs", "kg", "gram", "liter", "meter", "lusin", "box", "pack", None}
         for r in rows:

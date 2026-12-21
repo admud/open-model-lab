@@ -34,7 +34,7 @@ def main():
     p.add_argument("--model", required=True)
     p.add_argument("--revision", required=True)
     p.add_argument("--adapter")
-    p.add_argument("--test", default=os.path.join(HERE, "test.jsonl"))
+    p.add_argument("--test", default=os.path.join(HERE, "dev.jsonl"))
     p.add_argument("--out", required=True)
     p.add_argument("--batch", type=int, default=16)
     p.add_argument("--max-new-tokens", type=int, default=256)

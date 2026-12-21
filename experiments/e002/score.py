@@ -1,6 +1,6 @@
 """Score order extractions against the E002 test set.
 
-Usage: python score.py test.jsonl predictions.jsonl
+Usage: python score.py dev.jsonl predictions.jsonl
 predictions.jsonl has one line per test record: {"id": ..., "output": "<raw model text>"}.
 """
 import json

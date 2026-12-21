@@ -2,8 +2,8 @@
 
 python experiments/e002/gen_train.py --n 3000 --seed 1 --out train.jsonl
 
-Training data is made a different way from the hand-written test set. Product names used
-in the test set are never generated, and near-duplicates of test messages are dropped.
+Training data is made a different way from the hand-written dev and holdout sets. Product names used
+in either set are never generated, and near-duplicates of test messages are dropped.
 """
 import argparse
 import json
@@ -302,10 +302,11 @@ def main():
     ap.add_argument("--n", type=int, default=3000)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--test", default=os.path.join(HERE, "test.jsonl"))
+    ap.add_argument("--exclude", nargs="+", default=[os.path.join(HERE, "dev.jsonl"), os.path.join(HERE, "holdout.jsonl")],
+                    help="evaluation sets whose product names and near-duplicate messages are kept out of training")
     a = ap.parse_args()
     rng = random.Random(a.seed)
-    test = [json.loads(l) for l in open(a.test, encoding="utf-8") if l.strip()]
+    test = [json.loads(l) for path in a.exclude for l in open(path, encoding="utf-8") if l.strip()]
     test_names = {i["name"] for t in test for i in t["expected"]["items"]}
     products = [p for p in PRODUCTS if p[0] not in test_names and p[1] not in test_names]
     test_sh = [shingles(t["message"]) for t in test]

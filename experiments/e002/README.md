@@ -1,6 +1,6 @@
 # E002: Indonesian and English order extractor
 
-**Status: test set being written. No training yet, no numbers yet.**
+**Status: first adapter trained. Dev set: base 34% → finetune 87% exact. Holdout not scored yet.**
 
 A small model reads one chat message about an order, in Indonesian, English or a mix, and returns the order as JSON. Goal: beat the base model by a clear margin on messages it has never seen, and run on a laptop.
 
@@ -29,16 +29,21 @@ If the message is not an order (a question about stock, price or shipping, a tha
 
 Out of scope for this first model: QRIS, multiple delivery addresses, and edits across several messages.
 
-## Test set
+## Test sets
 
-`test.jsonl` has 211 messages, written by hand before any training and never used for training: 130 Indonesian, 50 English and 31 mixed. Each line is `{"id", "lang", "message", "expected"}`. 53 are not orders, as in a real chat. The rest cover slang, abbreviations, typos, money written many ways, number words, and traps like the seller's city or a shipping question.
+Both sets were written by hand by us, the authors, before training. They are never used for training: their product names are kept out of the generated data, and near-duplicate messages are dropped.
 
-Training data will be generated a different way and checked against the test set for near-duplicates.
+| Set | Messages | Use |
+|---|---|---|
+| `dev.jsonl` | 211: 130 Indonesian, 50 English, 31 mixed; 53 not orders | Scored after every run. We read its errors to improve the training data, so it is no longer a fair final test. |
+| `holdout.jsonl` | 100: 60 Indonesian, 25 English, 15 mixed; 27 not orders | Frozen in git before the second training run and scored once, on the final model only. This is the published number. |
+
+Each line is `{"id", "lang", "message", "expected"}`. They cover slang, abbreviations, typos, money written many ways, number words, and traps like the seller's city or a shipping question.
 
 ## Scoring
 
 ```sh
-python3 experiments/e002/score.py experiments/e002/test.jsonl predictions.jsonl
+python3 experiments/e002/score.py experiments/e002/dev.jsonl predictions.jsonl
 python3 -m unittest discover -s experiments/e002 -p 'test_*.py'
 ```
 
