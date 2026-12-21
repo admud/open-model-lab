@@ -1,27 +1,15 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Open Model Lab
 
-# This is NOT the Next.js you know
-
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
-
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
-
-<!-- END:nextjs-agent-rules -->
-
-## Project: open-model-lab
-
-A production-grade open-weights LLM systems lab, from token inference to distributed serving.
-
-## Stack
-
-- Current: Next.js, TypeScript, Tailwind CSS, Supabase tooling
-- Planned by milestone: Python, PyTorch, Transformers, FastAPI, vLLM/SGLang, PostgreSQL/pgvector, Redis, OpenTelemetry
+Small open models, finetuned on one 10 GB RTX 3080 and shared on Hugging Face. The README is the front page.
 
 ## Conventions
 
-- Every performance change needs a reproducible baseline and comparison.
-- Use the shared experiments Supabase (`smrgveitlnwycmawbjiu`) with the SQL-safe `open_model_lab_` table prefix.
-- Keep the application and model-serving planes independently deployable.
-- Do not expose the inference server directly to the public internet.
-- Deploy target: VPS/containerized CPU application plane plus rented GPU inference plane.
-- Repo: `admud/open-model-lab`.
+- Every experiment lives in `experiments/eNNN/` with a `run.py`, a `test_run.py` and a short README.
+- Pin the base model by exact Hugging Face revision. Never download weights implicitly; real runs need `--allow-local-compute`.
+- Score the base model and the finetune on the same held-out examples, written before training and never trained on.
+- Change one thing per comparison. Record hardware, library versions and exact commands with every number. Keep failed runs.
+- Label synthetic or smoke-test results as such. Don't present guesses as measurements.
+- Never commit weights, checkpoints, raw run output, credentials or personal data. Weights go to Hugging Face.
+- Check free memory with `free -h` before a GPU or training run. Stop on out-of-memory instead of switching device.
+- Run each changed experiment's tests before opening a PR, e.g. `python3 -m unittest discover -s experiments/e001 -p 'test_*.py'`.
+- When you add or change a result, update the Models table in README.md.
