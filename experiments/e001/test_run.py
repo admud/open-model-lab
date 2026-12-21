@@ -35,6 +35,12 @@ class DryRunTests(unittest.TestCase):
         tokenizer = Tokenizer()
         self.assertEqual(module["prompt_ids"](tokenizer, "a", 1), "ids")
         self.assertTrue(tokenizer.kwargs["tokenize"])
+    def test_answer_ids_end_with_eos(self):
+        class Tokenizer:
+            eos_token_id = 99
+            def __call__(self, text, add_special_tokens):
+                return type("Encoded", (), {"input_ids": [1, 2, 3]})()
+        self.assertEqual(module["answer_ids"](Tokenizer(), "a", 1), [1, 2, 3, 99])
 
 if __name__ == "__main__":
     unittest.main()
