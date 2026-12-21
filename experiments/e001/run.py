@@ -42,6 +42,9 @@ def prompt_ids(tokenizer, name, quantity):
                                             add_generation_prompt=True, tokenize=True,
                                             return_dict=True, return_tensors="pt")
     return encoded["input_ids"]
+def answer_ids(tokenizer, name, quantity):
+    # End with EOS so the adapter is trained to stop after the JSON.
+    return tokenizer(json.dumps(target(name, quantity)), add_special_tokens=False).input_ids + [tokenizer.eos_token_id]
 def digest(obj):
     return hashlib.sha256(json.dumps(obj, sort_keys=True).encode()).hexdigest()
 def source_revision():
@@ -174,7 +177,7 @@ def train_lora(torch, model, tokenizer, device):
     for step in range(CONFIG["lora_steps"]):
         name, quantity = TRAIN[step % len(TRAIN)]
         prefix = prompt_ids(tokenizer, name, quantity).to(device)
-        answer = tokenizer(json.dumps(target(name, quantity)), add_special_tokens=False, return_tensors="pt").input_ids.to(device)
+        answer = torch.tensor([answer_ids(tokenizer, name, quantity)], device=device)
         ids = torch.cat((prefix, answer), dim=1)
         labels = ids.clone()
         labels[:, :prefix.shape[1]] = -100
