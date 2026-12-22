@@ -49,7 +49,7 @@ class TestSetTest(unittest.TestCase):
         import os
         from score import load_jsonl
         here = os.path.dirname(os.path.abspath(__file__))
-        rows = load_jsonl(os.path.join(here, "dev.jsonl")) + load_jsonl(os.path.join(here, "holdout.jsonl"))
+        rows = load_jsonl(os.path.join(here, "dev.jsonl")) + load_jsonl(os.path.join(here, "holdout.jsonl")) + load_jsonl(os.path.join(here, "final.jsonl"))
         self.assertEqual(len({r["id"] for r in rows}), len(rows))
         units = {"pcs", "kg", "gram", "liter", "meter", "lusin", "box", "pack", None}
         for r in rows:
