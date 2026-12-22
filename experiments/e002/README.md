@@ -60,6 +60,7 @@ Measured on 21 Dec 2026 on one RTX 3080 10 GB under WSL2, with torch 2.14.1+cu13
 | Run | Training data | Dev (211) exact | Holdout (100) exact |
 |---|---|---|---|
 | Base Qwen3.5-2B | none | 34% | 32% |
+| Base with 8 worked examples in the prompt | none | not run | 37% and 42% (two example sets) |
 | Qwen3-1.7B, for comparison | none | 29% | not run |
 | Adapter A | 3,000 generated, v1 | 87% | not run |
 | **Adapter B (final)** | 4,000 generated, v2 | **93%** | **99%** |
@@ -68,7 +69,7 @@ Holdout by language, base → finetune: Indonesian 25% → 100%, English 40% →
 
 Adapter B: LoRA rank 16 on the attention and MLP projections, 1 epoch, learning rate 2e-4, batch 8, 16.7 minutes, 6.0 GB peak GPU memory. Adapter A used the same settings; only the training data changed between A and B.
 
-**Read this before quoting the number.** Both test sets were written by us, and the holdout was written after we had seen adapter A's errors on the dev set. The holdout score is higher than the dev score, so it is probably the easier set. Real customer messages will be messier; treat 93–99% as an upper bound for this style of message. The one holdout miss ("mau order 1 kg kopi gayo, how much ya kak?") mixes an order with a price question; the model read it as a question.
+**Read this before quoting the number.** Both test sets were written by us, and the holdout was written after we had seen adapter A's errors on the dev set. The holdout score is higher than the dev score, so it is probably the easier set. With 100 messages, 99% has a 95% interval of about 95–99.8%. Real customer messages will be messier; treat 93–99% as an upper bound for this style of message. The one holdout miss ("mau order 1 kg kopi gayo, how much ya kak?") mixes an order with a price question; the model read it as a question.
 
 ### Reproduce
 
@@ -83,5 +84,7 @@ python experiments/e002/predict.py --model Qwen/Qwen3.5-2B --revision 15852e8c16
   --adapter runs/e002-b --test experiments/e002/holdout.jsonl --out holdout-preds.jsonl --allow-local-compute
 python3 experiments/e002/score.py experiments/e002/holdout.jsonl holdout-preds.jsonl
 ```
+
+For the few-shot baseline, drop `--adapter` and add `--examples experiments/e002/fewshot-1.jsonl` (or `-2`) and `--batch 8`. The examples were drawn at random by type from the generated training data.
 
 Qwen3.5 is an image-and-text model. Scoring an adapter on the text-only model class silently attaches an empty adapter; `predict.py` loads the full class and stops if the adapter's weights are all zero.

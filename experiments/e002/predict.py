@@ -25,8 +25,12 @@ Rules:
 - city: delivery city only, not the seller's or buyer's own city, written in full (sby = Surabaya, jkt = Jakarta, bdg = Bandung, jogja = Yogyakarta, smg = Semarang, mdn = Medan, dpk = Depok). Parts of a city count as the city (jaksel, Jakarta Utara = Jakarta; Bekasi Barat = Bekasi; Kota Bogor = Bogor)."""
 
 
-def messages(text):
-    return [{"role": "system", "content": SYSTEM}, {"role": "user", "content": text}]
+def messages(text, examples=()):
+    shots = []
+    for r in examples:
+        shots += [{"role": "user", "content": r["message"]},
+                  {"role": "assistant", "content": json.dumps(r["expected"], ensure_ascii=False)}]
+    return [{"role": "system", "content": SYSTEM}, *shots, {"role": "user", "content": text}]
 
 
 def main():
@@ -35,6 +39,7 @@ def main():
     p.add_argument("--revision", required=True)
     p.add_argument("--adapter")
     p.add_argument("--test", default=os.path.join(HERE, "dev.jsonl"))
+    p.add_argument("--examples", help="jsonl of worked examples to put in the prompt (few-shot baseline)")
     p.add_argument("--out", required=True)
     p.add_argument("--batch", type=int, default=16)
     p.add_argument("--max-new-tokens", type=int, default=256)
@@ -64,7 +69,8 @@ def main():
     model.eval()
 
     rows = [json.loads(line) for line in open(a.test, encoding="utf-8") if line.strip()]
-    prompts = [tok.apply_chat_template(messages(r["message"]), tokenize=False, add_generation_prompt=True,
+    examples = [json.loads(line) for line in open(a.examples, encoding="utf-8")] if a.examples else []
+    prompts = [tok.apply_chat_template(messages(r["message"], examples), tokenize=False, add_generation_prompt=True,
                                        enable_thinking=False) for r in rows]
     start, out_tokens = time.time(), 0
     with open(a.out, "w", encoding="utf-8") as f:
