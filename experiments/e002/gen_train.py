@@ -1,6 +1,6 @@
 """Generate E002 training examples. Labels are correct by construction.
 
-python experiments/e002/gen_train.py --n 3000 --seed 1 --out train.jsonl
+python experiments/e002/gen_train.py --n 5000 --seed 3 --out train.jsonl
 
 Training data is made a different way from the hand-written dev and holdout sets. Product names used
 in either set are never generated, and near-duplicates of test messages are dropped.
@@ -76,6 +76,10 @@ PRODUCTS = [
     ("semen putih", "white cement", None, 75000), ("pupuk kandang", "manure fertilizer", None, 30000),
     ("mie yamin", "yamin noodles", None, 22000), ("soto ayam lamongan", "lamongan chicken soup", None, 25000),
     ("es teh lemon", "lemon iced tea", None, 8000), ("boba brown sugar", "brown sugar boba", None, 20000),
+    ("lemari baju", "wardrobe", None, 1900000), ("ranjang besi", "iron bed frame", None, 2300000),
+    ("tv led 43 inch", "43 inch tv", None, 3600000), ("motor listrik", "electric motorbike", None, 8500000),
+    ("genset", "generator", None, 4200000), ("drone", "drone", None, 5400000),
+    ("mesin jahit", "sewing machine", None, 1600000), ("sepeda gunung", "mountain bike", None, 3300000),
     ("sate kambing", "goat satay", None, 4000), ("telur bebek", "duck eggs", None, 4000),
 ]
 
@@ -147,9 +151,21 @@ VARIANTS = [  # numbers that belong to the product name and must stay in it
     (r"keripik|kue|klepon|donat|bakso|siomay|croissant|pizza|roti|kerupuk|bolu", [" isi 6", " isi 10", " isi 12", " isi 20"]),
     (r"sabun|sampo|minyak|parfum|sambal|kecap|saus|susu|oli|pewangi|telon", [" 60ml", " 250ml", " 500ml", " 1000ml"]),
     (r"kopi|tepung|gula|pakan|deterjen|abon|teh celup", [" 100gr", " 250gr", " 500gr"]),
-    (r"flashdisk|hp |monitor|mouse|keyboard|headset|smartwatch|tripod", [" 128gb", " v2", " gen 2", " 2024"]),
+    (r"flashdisk|hp |monitor|mouse|keyboard|headset|smartwatch|tripod", [" 128gb", " v2", " gen 2", " 2024", " second", " ori"]),
     (r"kaos|kemeja|jaket", [" 30s", " 24s", " combed"]),
 ]
+ATTRS = [  # descriptions said after the quantity; they are part of the name
+    (r"kaos|kemeja|celana|jaket|rok|piyama|jilbab|sandal|tas|dompet|bantal|selimut|sprei|handuk|jas hujan|helm|botol|termos|lemari|kasur",
+     ["warna {c}", "warna {c}", "motif garis", "motif daun", "bahan katun"],
+     ["maroon", "putih", "abu tua", "hijau army", "cream", "pink", "biru muda"]),
+    (r"keripik|kacang|siomay|bolu|klepon|es |jus|roti|martabak|popok|kue|croissant|pizza", ["rasa {c}"],
+     ["original", "balado", "coklat", "pandan", "jagung bakar", "durian", "sapi panggang"]),
+]
+ASK_ID = [  # a question added to a real order: still an order
+    "berapa {k}?", "brp ya?", "harganya brp {k}?", "jadinya berapa?", "total brp ya {k}?", "sekarang harganya berapa?", "kapan bisa dikirim?",
+    "ongkirnya berapa?", "masih ada kan {k}?", "bisa dikirim besok?", "bisa sampai hari ini ga?", "ada promo ga {k}?", "sampainya berapa lama?"]
+ASK_EN = ["how much is it?", "what's the total?", "how much with shipping?", "when will it arrive?", "is it in stock?",
+          "can you send it today?", "any discount?"]
 NOTES_ID = ["sambal dipisah", "extra pedas", "level 3", "tanpa es", "es nya dikit", "jangan pake bawang", "kuahnya dipisah",
             "extra sambal", "pedas sedang", "bungkus terpisah", "ga pake sayur", "gulanya dikit"]
 NOTES_EN = ["extra spicy", "no ice", "sauce on the side", "less sugar", "no onions"]
@@ -164,11 +180,15 @@ NON_ORDERS_ID = [
     "{k} barangku kok belum sampe ya", "makasih {k}, paketnya udah nyampe", "{g}harga {p} brp ya {k}?", "{k} bisa nego ga?",
     "toko {k} di {c} ya? bisa ambil langsung?", "{k} kalau {pay} ada biaya tambahan?", "nanti aku kabarin lagi ya {k}",
     "{g}mau tanya, {p} ada garansinya?", "{k}, resinya tolong dikirim ya", "{p} nya ori atau kw {k}?", "ok {k} siap, ditunggu",
-    "minimal order berapa {k}?", "{k} bisa kirim ke {c} pakai sicepat?", "maaf {k} ga jadi order dulu",
+    "minimal order berapa {k}?", "{g}{p} {n} brp {k}?", "harga {n} {p} jadi berapa ya?", "kalau ambil {n} {p} bisa kurang ga {k}?",
+    "{p} yg {m} masih ada {k}?", "{g}yg {m} itu garansinya berapa lama?", "ongkir {n} kg ke {c} brp {k}?", "stok {p} tinggal berapa {k}?",
+    "pesenanku {n} {p} udah dikirim blm?", "td sy udah {pay} {m} ya {k}", "kok yg dateng cuma {n} {k}?", "cancel aja {k} yg tadi", "{k} bisa kirim ke {c} pakai sicepat?", "maaf {k} ga jadi order dulu",
 ]
 NON_ORDERS_EN = [
     "Is the {p} still available?", "How much is shipping to {c}?", "Do you accept {pay}?", "My package hasn't arrived yet.",
     "Thanks, got it!", "What colours does the {p} come in?", "Can I get a discount?", "Is your shop in {c}?",
+    "What's the price for {n} {p}?", "Is there a discount if I get {n}?", "Do you still have the {m} {p}?", "How long is shipping to {c}?",
+    "Where is my order of {n} {p}?", "I only received {n}, one is missing.", "I sent {m} this morning, did you get it?",
     "Sorry, I'll order next week instead.", "Does the {p} come with a warranty?",
 ]
 GREET_ID = ["", "", "halo ", "Halo kak, ", "permisi, ", "assalamualaikum, ", "pagi kak, ", "kak ", "gan, ", "min, ", "sis ", "bun, "]
@@ -180,13 +200,13 @@ SLANG = [(r"\byang\b", "yg"), (r"\bsaya\b", "sy"), (r"\bsama\b", "sm"), (r"\bber
 
 
 def money(rng, v, lang):
-    if v >= 1_000_000 and v % 100_000 == 0:
+    if v >= 1_000_000 and v % 10_000 == 0:
         jt = v / 1_000_000
         s = f"{jt:g}"
         return rng.choice([f"{s.replace('.', ',')}jt", f"{s.replace('.', ',')} juta", f"Rp{v:,}".replace(",", "."), f"{s} million" if lang == "en" else f"{s.replace('.', ',')}jt"])
-    if v == 5000 and lang != "en" and rng.random() < 0.3:
+    if v == 5000 and lang != "en" and rng.random() < 0.5:
         return "goceng"
-    if v == 10000 and lang != "en" and rng.random() < 0.3:
+    if v == 10000 and lang != "en" and rng.random() < 0.5:
         return "ceban"
     opts = [f"Rp{v:,}".replace(",", "."), f"{v:,}".replace(",", "."), f"Rp {v:,},-".replace(",", ".")]
     if v % 1000 == 0:
@@ -198,7 +218,7 @@ def money(rng, v, lang):
 
 def pick_price(rng, base):
     v = base * rng.choice([0.6, 0.75, 0.9, 1, 1, 1.1, 1.25, 1.5])
-    step = 500 if v < 20000 else 1000 if v < 200000 else 5000 if v < 1_000_000 else 100_000
+    step = 500 if v < 20000 else 1000 if v < 200000 else 5000 if v < 1_000_000 else rng.choice([100_000, 100_000, 50_000])
     return max(step, int(round(v / step) * step))
 
 
@@ -234,7 +254,15 @@ def make_item(rng, prod, lang, no_price=False):
         if qty == 1 and unit_s == "" and rng.random() < 0.3:
             qty_s = ""  # "ambil kopi robusta" -> qty 1
     price = pick_price(rng, base * (12 if unit_label == "lusin" else 1)) if rng.random() < 0.7 and not no_price else None
+    if price is not None and base <= 40000 and unit_label != "lusin" and rng.random() < 0.15:
+        price = rng.choice([5000, 10000])  # often written goceng / ceban
     size = rng.choice(SIZES) if unit in ("pcs", None) and lang != "en" and rng.random() < 0.12 else ""
+    attr = ""
+    if lang != "en" and not size and rng.random() < 0.25:
+        for pat, forms, fill in ATTRS:
+            if re.search(pat, name):
+                attr = " " + rng.choice(forms).format(c=rng.choice(fill))
+                break
     # surface
     qs = f"{qty_s} {unit_s}".strip() if qty_s or unit_s else ""
     if qs and isinstance(qty, int) and qty >= 2 and qty_s.isdigit() and rng.random() < 0.06:
@@ -250,8 +278,7 @@ def make_item(rng, prod, lang, no_price=False):
         mid = f" {rng.choice(KAK)}" if style >= 0.6 and rng.random() < 0.12 else ""
         text = (f"{name} {qs}" if style < 0.6 else f"{qs}{mid} {name}") if qs else name
         text = text.replace("  ", " ").strip()
-        if size:
-            text += f" {size}"
+        text += attr or (f" {size}" if size else "")
     if price is not None:
         m = money(rng, price, lang)
         per = (rng.choice(["@", "harga @", "", "satunya ", f"/{unit_s} " if unit_s else "@"] + (["sekilo "] if unit_label == "kg" else [])) if lang != "en"
@@ -266,13 +293,13 @@ def make_item(rng, prod, lang, no_price=False):
                 text += " " + ("each" if lang == "en" else rng.choice(["satunya", "per item"]))
     if re.search(FOOD, name) and rng.random() < 0.25:
         text += ", " + rng.choice(NOTES_EN if lang == "en" else NOTES_ID)
-    return text, {"name": name.lower(), "qty": qty, "unit": unit_label, "price": price}
+    return text, {"name": (name + attr).lower(), "qty": qty, "unit": unit_label, "price": price}
 
 
 def make_order(rng, lang, products):
     n_items = rng.choice([1, 1, 1, 1, 2, 2, 3])
     prods = rng.sample(products, n_items)
-    only_total = n_items == 1 and rng.random() < 0.08
+    only_total = rng.random() < 0.08
     parts, items = zip(*[make_item(rng, p, lang, no_price=only_total) for p in prods])
     items = list(items)
     joiner = rng.choice([", ", " sama ", " dan ", " + ", "; "]) if lang != "en" else rng.choice([", ", " and "])
@@ -288,7 +315,7 @@ def make_order(rng, lang, products):
         total = pick_price(rng, 150000)
     clauses = []
     if total is not None:
-        clauses.append(f"total {money(rng, total, lang)}" if lang == "en" else rng.choice(["total", "totalnya", "jadi"]) + f" {money(rng, total, lang)}")
+        clauses.append(f"total {money(rng, total, lang)}" if lang == "en" else rng.choice(["total {}", "total {}", "totalnya {}", "jadi {}", "{} semua", "{} semuanya"]).format(money(rng, total, lang)))
     payment = rng.choice(["cod", "transfer", "ewallet", None, None])
     if payment:
         word = rng.choice((PAY_EN if lang == "en" else PAY)[payment])
@@ -309,6 +336,9 @@ def make_order(rng, lang, products):
     text = f"{greet}{lead} {body}"
     if clauses:
         text += rng.choice([", ", ". ", " "]) + ", ".join(clauses)
+    if rng.random() < 0.15:
+        ask = rng.choice(ASK_EN if lang == "en" or (lang == "mix" and rng.random() < 0.5) else ASK_ID).format(k=rng.choice(KAK))
+        text += rng.choice([", ", ". ", " "]) + ask
     if rng.random() < 0.15:  # distractor city that is not the delivery city
         other = rng.choice([c for c in CITIES if c != city])
         alias = rng.choice(CITIES[other])
@@ -333,8 +363,10 @@ def make_order(rng, lang, products):
 def make_non_order(rng, lang, products):
     tmpl = rng.choice(NON_ORDERS_EN if lang == "en" else NON_ORDERS_ID)
     p = rng.choice(products)
+    fit = [q for q in products if q[3] >= 1_000_000] if "{m} {p}" in tmpl or "{p} yg {m}" in tmpl else []
+    p = rng.choice(fit) if fit and rng.random() < 0.6 else p
     text = tmpl.format(g=rng.choice(GREET_ID) if lang != "en" else "", k=rng.choice(KAK),
-                       p=p[1] if lang == "en" else p[0], c=rng.choice(CITIES[rng.choice(list(CITIES))]),
+                       p=p[1] if lang == "en" else p[0], n=rng.randint(2, 10), m=money(rng, pick_price(rng, p[3]), lang), c=rng.choice(CITIES[rng.choice(list(CITIES))]),
                        pay=rng.choice(sum((PAY_EN if lang == "en" else PAY).values(), [])))
     return text, {"items": [], "total": None, "payment": None, "city": None}
 
@@ -349,7 +381,8 @@ def main():
     ap.add_argument("--n", type=int, default=3000)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--exclude", nargs="+", default=[os.path.join(HERE, "dev.jsonl"), os.path.join(HERE, "holdout.jsonl")],
+    ap.add_argument("--exclude", nargs="+", default=[os.path.join(HERE, "dev.jsonl"), os.path.join(HERE, "holdout.jsonl"),
+                                                       os.path.join(HERE, "final.jsonl")],
                     help="evaluation sets whose product names and near-duplicate messages are kept out of training")
     a = ap.parse_args()
     rng = random.Random(a.seed)
@@ -360,7 +393,7 @@ def main():
     seen, out, dropped = set(), [], 0
     while len(out) < a.n:
         lang = rng.choices(["id", "en", "mix"], [0.6, 0.25, 0.15])[0]
-        text, label = (make_non_order if rng.random() < 0.2 else make_order)(rng, lang, products)
+        text, label = (make_non_order if rng.random() < 0.3 else make_order)(rng, lang, products)
         sh = shingles(text)
         if text in seen or any(sh and len(sh & t) / len(sh | t) > 0.5 for t in test_sh):
             dropped += 1
