@@ -1,6 +1,6 @@
 # ![Open Model Lab: small open models finetuned on one gaming GPU](assets/social-cover.gif)
 
-Small open models, finetuned on one 10 GB RTX 3080 and shared on Hugging Face. Every model comes with its training recipe, a before-and-after test score and a file you can run in llama.cpp.
+Small open models, finetuned on one 10 GB RTX 3080 and shared on Hugging Face. Every model comes with its training recipe and a before-and-after test score.
 
 [See the models](#models) · [Run the first experiment](#run-the-first-experiment) · [Add your numbers](CONTRIBUTING.md)
 
@@ -8,10 +8,10 @@ Small open models, finetuned on one 10 GB RTX 3080 and shared on Hugging Face. E
 
 | # | Model | What it does | Base model | Before → after | Download |
 |---|---|---|---|---|---|
-| E002 | Indonesian order extractor | Turns a chat order like "kak pesan kaos item 2 @85rb, cod ke sby" into JSON: items, total, payment, city. Indonesian, English or mixed | [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) | 27/100 → 84/100 exact JSON on the hardest test ([details](experiments/e002/README.md)) | Coming soon |
+| E002 | Indonesian order extractor | Turns a chat order like "kak pesan kaos item 2 @85rb, cod ke sby" into JSON: items, total, payment, city. Indonesian, English or mixed | [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) | 27/100 → 84/100 exact JSON on the hardest test ([details](experiments/e002/README.md)) | [Model](https://huggingface.co/muhddahlan/Pesan-Qwen3.5-2B) · [LoRA](https://huggingface.co/muhddahlan/Pesan-Qwen3.5-2B-LoRA) |
 | E001 | JSON extraction smoke test | Turns "4 units of iota" into `{"item": "iota", "quantity": 4}` | [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | 0/12 → 12/12 exact JSON | Test run, not published |
 
-E002 is the first model we will publish. It will ship with weights on Hugging Face, a GGUF file and the full test results.
+E002 is our first published model. It still makes mistakes, and its page lists them. A GGUF file is not out yet.
 
 ## Run the first experiment
 

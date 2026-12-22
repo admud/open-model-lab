@@ -1,6 +1,6 @@
 # E002: Indonesian and English order extractor
 
-**Status: not published yet. On the hardest test (`final.jsonl`, 100 messages): base 27, base with 8 examples 32, adapter B 69, adapter C 84. Adapter C is slightly worse than B on the two older sets.**
+**Status: adapter C is published as [Pesan-Qwen3.5-2B](https://huggingface.co/muhddahlan/Pesan-Qwen3.5-2B) and [LoRA](https://huggingface.co/muhddahlan/Pesan-Qwen3.5-2B-LoRA). On the hardest test (`final.jsonl`, 100 messages): base 27, base with 8 examples 32, adapter B 69, adapter C 84. Adapter C is slightly worse than B on the two older sets.**
 
 A small model reads one chat message about an order, in Indonesian, English or a mix, and returns the order as JSON. Goal: beat the base model by a clear margin on messages it has never seen, and run on a laptop.
 
@@ -71,7 +71,9 @@ Measured on 21 Dec 2026 on one RTX 3080 10 GB under WSL2, with torch 2.14.1+cu13
 
 Adapter B on the holdout by language, base → finetune: Indonesian 25% → 100%, English 40% → 100%, mixed 47% → 93%. The finetune's JSON was valid on every message.
 
-Adapter B: LoRA rank 16 on the attention and MLP projections, 1 epoch, learning rate 2e-4, batch 8, 16.7 minutes, 6.0 GB peak GPU memory. Adapter A used the same settings; only the training data changed between A and B.
+Adapter B: LoRA rank 16 on the attention and MLP projections, 1 epoch, learning rate 2e-4, batch 8, 16.7 minutes, 6.0 GB peak GPU memory. Adapters A and C used the same settings; only the training data changed. C took 19.7 minutes.
+
+The commands below reproduce C. For B's training data, use `gen_train.py` from commit `f24c355` with `--n 4000 --seed 2`.
 
 **Read this before quoting a number.** All the test sets were written by us. The 99% did not survive a harder test: the same adapter scored 69% on the final set. For the earlier sets, the holdout was written after we had seen adapter A's errors on the dev set. The holdout score is higher than the dev score, so it is probably the easier set. With 100 messages, 99% has a 95% interval of about 95–99.8%. Real customer messages will be messier; none of these numbers predicts accuracy on them. The one holdout miss ("mau order 1 kg kopi gayo, how much ya kak?") mixes an order with a price question; the model read it as a question.
 
@@ -81,12 +83,12 @@ Adapter B: LoRA rank 16 on the attention and MLP projections, 1 epoch, learning 
 python3 -m venv ~/.venvs/oml-train && . ~/.venvs/oml-train/bin/activate
 pip install unsloth==2026.12.13 flash-linear-attention
 hf download Qwen/Qwen3.5-2B --revision 15852e8c16360a2fea060d615a32b45270f8a8fc
-python experiments/e002/gen_train.py --n 4000 --seed 2 --out train.jsonl
+python experiments/e002/gen_train.py --n 5000 --seed 3 --out train.jsonl
 python experiments/e002/train.py --model Qwen/Qwen3.5-2B --revision 15852e8c16360a2fea060d615a32b45270f8a8fc \
-  --data train.jsonl --out runs/e002-b --allow-local-compute
+  --data train.jsonl --out runs/e002-c --allow-local-compute
 python experiments/e002/predict.py --model Qwen/Qwen3.5-2B --revision 15852e8c16360a2fea060d615a32b45270f8a8fc \
-  --adapter runs/e002-b --test experiments/e002/holdout.jsonl --out holdout-preds.jsonl --allow-local-compute
-python3 experiments/e002/score.py experiments/e002/holdout.jsonl holdout-preds.jsonl
+  --adapter runs/e002-c --test experiments/e002/final.jsonl --out final-preds.jsonl --allow-local-compute
+python3 experiments/e002/score.py experiments/e002/final.jsonl final-preds.jsonl
 ```
 
 For the few-shot baseline, drop `--adapter` and add `--examples experiments/e002/fewshot-1.jsonl` (or `-2`) and `--batch 8`. The examples were drawn at random by type from the generated training data.
