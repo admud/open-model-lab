@@ -1,6 +1,9 @@
+import json
+import os
 import unittest
 
-from check import check, forms, load_words
+from build_examples import BLOCK, DROP
+from check import HERE, check, forms, load_words
 
 WORDS = load_words()
 BY_ID = {w["id"]: w for w in WORDS}
@@ -26,6 +29,16 @@ class WordListTest(unittest.TestCase):
                 said = other["en_words"][0]
                 if said not in forms(w):
                     self.assertEqual(check(w, said, WORDS), "wrong", f"{w['id']} <- {said}")
+
+
+    def test_examples(self):
+        with open(os.path.join(HERE, "examples.jsonl"), encoding="utf-8") as f:
+            rows = [json.loads(line) for line in f]
+        self.assertGreater(len(rows), 500)
+        for r in rows:
+            self.assertIn(r["word"], BY_ID)
+            self.assertTrue(len(r["tatoeba"]) == 2 and len(r["authors"]) == 2 and all(r["authors"]), r)
+            self.assertFalse(BLOCK.search(r["en"].lower()) or r["en"] in DROP, r["en"])
 
 
 class CheckTest(unittest.TestCase):

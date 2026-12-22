@@ -1,0 +1,576 @@
+{"word": "animals-cat", "indo": "Kucing yang malang.", "en": "Poor cat.", "tatoeba": [12196668, 1251097], "authors": ["Pacific", "U2FS"]}
+{"word": "animals-cat", "indo": "Aku suka kucing.", "en": "I like cats.", "tatoeba": [4289088, 354379], "authors": ["Bilmanda", "bourdu"]}
+{"word": "animals-cat", "indo": "Saya suka kucing.", "en": "I love cats.", "tatoeba": [4559282, 1056416], "authors": ["dbahasa", "Mofli"]}
+{"word": "animals-dog", "indo": "Anjing menggonggong.", "en": "Dogs bark.", "tatoeba": [10079795, 1357070], "authors": ["HAGNi", "rul"]}
+{"word": "animals-dog", "indo": "Anjing itu lompat.", "en": "That dog jumped.", "tatoeba": [869037, 1181942], "authors": ["Bilmanda", "Scott"]}
+{"word": "animals-dog", "indo": "Anjing itu milik Tom.", "en": "That dog's Tom's.", "tatoeba": [10313501, 9479208], "authors": ["HAGNi", "CK"]}
+{"word": "animals-bird", "indo": "Burung terbang.", "en": "Birds fly.", "tatoeba": [12438598, 278213], "authors": ["HAGNi", "CK"]}
+{"word": "animals-bird", "indo": "Beri makan burungnya!", "en": "Feed the bird!", "tatoeba": [2764203, 278184], "authors": ["Bilmanda", "shekitten"]}
+{"word": "animals-bird", "indo": "Saya adalah seekor burung.", "en": "I'm a bird!", "tatoeba": [3536901, 3536493], "authors": ["JWeighardt", "Ooneykcall"]}
+{"word": "animals-fish", "indo": "Ada ikan.", "en": "There's fish.", "tatoeba": [12833675, 9105357], "authors": ["HAGNi", "Lebensfreude"]}
+{"word": "animals-fish", "indo": "Ini bukan ikan.", "en": "These aren't fish.", "tatoeba": [3806618, 3824665], "authors": ["orion17", "CK"]}
+{"word": "animals-fish", "indo": "Mereka makan ikan.", "en": "They ate fish.", "tatoeba": [11494335, 5889806], "authors": ["Pacific", "astru"]}
+{"word": "animals-chicken", "indo": "Itu ayam.", "en": "That's chicken.", "tatoeba": [10005815, 898049], "authors": ["HAGNi", "CM"]}
+{"word": "animals-chicken", "indo": "Ayam saya ada di sini", "en": "My chicken is here.", "tatoeba": [1106221, 1106209], "authors": ["Archangelix", "atc"]}
+{"word": "animals-chicken", "indo": "Saya tidak boleh makan ayam.", "en": "I can't eat chicken.", "tatoeba": [3362962, 1951549], "authors": ["dbahasa", "CK"]}
+{"word": "animals-duck", "indo": "Kejar dan usir bebek itu dari halaman.", "en": "Chase that duck out of the courtyard.", "tatoeba": [5106282, 3881970], "authors": ["Bilmanda", "Hybrid"]}
+{"word": "animals-cow", "indo": "Seperti sapi, jerapah adalah hewan ruminansia.", "en": "Like cows, giraffes are ruminants.", "tatoeba": [11572228, 8546729], "authors": ["Pacific", "Amastan"]}
+{"word": "animals-cow", "indo": "Sapi adalah hewan suci di India.", "en": "Cows are sacred animals in India.", "tatoeba": [12484458, 9666913], "authors": ["HAGNi", "megamanenm"]}
+{"word": "animals-cow", "indo": "Di India, sapi adalah hewan suci.", "en": "In India, cows are sacred animals.", "tatoeba": [12484460, 1885725], "authors": ["HAGNi", "CM"]}
+{"word": "animals-buffalo", "indo": "Apakah ini tanduk kerbau atau sapi?", "en": "Is this a buffalo or cow's horn?", "tatoeba": [13882824, 13882820], "authors": ["LeeSooHa", "LeeSooHa"]}
+{"word": "animals-goat", "indo": "Ini domba atau kambing?", "en": "Is this a sheep or a goat?", "tatoeba": [12212723, 1635342], "authors": ["Pacific", "Amastan"]}
+{"word": "animals-sheep", "indo": "Waspadalah terhadap serigala berbulu domba.", "en": "Beware the wolf in sheep's clothing.", "tatoeba": [12808598, 920874], "authors": ["Tanama", "Scott"]}
+{"word": "animals-sheep", "indo": "Ini domba atau kambing?", "en": "Is this a sheep or a goat?", "tatoeba": [12212723, 1635342], "authors": ["Pacific", "Amastan"]}
+{"word": "animals-horse", "indo": "Kuda makan rumput.", "en": "Horses eat grass.", "tatoeba": [11473651, 1830623], "authors": ["Pacific", "CK"]}
+{"word": "animals-horse", "indo": "Kuda adalah binatang.", "en": "Horses are animals.", "tatoeba": [12319837, 1222816], "authors": ["HAGNi", "CK"]}
+{"word": "animals-horse", "indo": "Kita butuh kuda.", "en": "We need horses.", "tatoeba": [12903865, 12903855], "authors": ["HAGNi", "maaster"]}
+{"word": "animals-rabbit", "indo": "Kelinci bisa berenang.", "en": "Rabbits can swim.", "tatoeba": [11222383, 2263368], "authors": ["Pacific", "Hybrid"]}
+{"word": "animals-rabbit", "indo": "Aku suka kelinci.", "en": "I like rabbits.", "tatoeba": [12260156, 12259779], "authors": ["Pacific", "sundown"]}
+{"word": "animals-rabbit", "indo": "Kelinci punya telinga yang panjang.", "en": "Rabbits have long ears.", "tatoeba": [4556332, 528286], "authors": ["dbahasa", "fanty"]}
+{"word": "animals-mouse", "indo": "Itu tikus.", "en": "That's a mouse.", "tatoeba": [12752345, 12447705], "authors": ["Pacific", "ddnktr"]}
+{"word": "animals-mouse", "indo": "Dia melihat seekor tikus.", "en": "He sees a mouse.", "tatoeba": [13748339, 12807534], "authors": ["HAGNi", "rul"]}
+{"word": "animals-mouse", "indo": "Tikusnya besar.", "en": "The mouse is big.", "tatoeba": [13801346, 10248881], "authors": ["HAGNi", "ddnktr"]}
+{"word": "animals-elephant", "indo": "Gajah memiliki belalai yang panjang.", "en": "Elephants have long trunks.", "tatoeba": [13504509, 2722375], "authors": ["Pacific", "WestofEden"]}
+{"word": "animals-elephant", "indo": "Seekor gajah sedang makan rumput.", "en": "An elephant is eating grass.", "tatoeba": [11247290, 8499540], "authors": ["Pacific", "shekitten"]}
+{"word": "animals-elephant", "indo": "Gajah adalah hewan yang sangat pintar.", "en": "Elephants are very intelligent animals.", "tatoeba": [13649932, 13019239], "authors": ["HAGNi", "rul"]}
+{"word": "animals-lion", "indo": "Singa adalah pemakan daging.", "en": "Lions are carnivores.", "tatoeba": [13349461, 13344411], "authors": ["HAGNi", "cost_"]}
+{"word": "animals-lion", "indo": "Aku seekor singa.", "en": "I'm a lion.", "tatoeba": [13772818, 13325035], "authors": ["HAGNi", "rul"]}
+{"word": "animals-lion", "indo": "Singa itu memakan daging.", "en": "The lion eats meat.", "tatoeba": [13706644, 6443357], "authors": ["HAGNi", "RudeGuyGames"]}
+{"word": "animals-tiger", "indo": "Harimau lebih besar dan lebih kuat dari kucing.", "en": "Tigers are bigger and stronger than cats.", "tatoeba": [3807361, 3806604], "authors": ["nasirusman", "letuananh"]}
+{"word": "animals-monkey", "indo": "Monyet suka pisang.", "en": "Monkeys like bananas.", "tatoeba": [10101767, 6824170], "authors": ["HAGNi", "CK"]}
+{"word": "animals-monkey", "indo": "Monyet memanjat pohon.", "en": "Monkeys climb trees.", "tatoeba": [11474993, 25868], "authors": ["Pacific", "CK"]}
+{"word": "animals-monkey", "indo": "Monyet itu jatuh dari pohon.", "en": "The monkey fell from the tree.", "tatoeba": [11461510, 402354], "authors": ["Pacific", "CK"]}
+{"word": "animals-bear", "indo": "Beruang makan segalanya.", "en": "Bears eat everything.", "tatoeba": [10707377, 10707366], "authors": ["HAGNi", "carlosalberto"]}
+{"word": "animals-bear", "indo": "Ini beruang.", "en": "This is a bear.", "tatoeba": [11127448, 9325414], "authors": ["HAGNi", "shekitten"]}
+{"word": "animals-bear", "indo": "Beruang itu hitam.", "en": "The bear is black.", "tatoeba": [12635680, 5894557], "authors": ["HAGNi", "captcrouton"]}
+{"word": "animals-snake", "indo": "Lihat, ada ular!", "en": "Look, a snake!", "tatoeba": [11581388, 4824088], "authors": ["Pacific", "Hybrid"]}
+{"word": "animals-snake", "indo": "Aku takut ular.", "en": "I'm scared of snakes.", "tatoeba": [12906222, 4963988], "authors": ["HAGNi", "CK"]}
+{"word": "animals-snake", "indo": "Ularnya berganti kulit.", "en": "The snake shed its skin.", "tatoeba": [4256863, 3756494], "authors": ["Bilmanda", "Lindoula"]}
+{"word": "animals-turtle", "indo": "Kura-kura adalah reptil.", "en": "Turtles are reptiles.", "tatoeba": [3478847, 1199270], "authors": ["lewis", "cariito"]}
+{"word": "animals-turtle", "indo": "Kura-kura tidak punya gigi.", "en": "Turtles don't have teeth.", "tatoeba": [5355136, 5308161], "authors": ["Balamax", "Balamax"]}
+{"word": "animals-turtle", "indo": "Ini bukan kura-kura.", "en": "This is not a turtle.", "tatoeba": [11771869, 11771572], "authors": ["Pacific", "qwertzu"]}
+{"word": "animals-butterfly", "indo": "Lihat, kupu-kupu!", "en": "Look, a butterfly!", "tatoeba": [10078671, 5278930], "authors": ["HAGNi", "phoonaz"]}
+{"word": "animals-butterfly", "indo": "Kupu-kupu mengalami metamorfosis.", "en": "Butterflies undergo metamorphosis.", "tatoeba": [11329811, 10797720], "authors": ["Pacific", "letsgolanguages"]}
+{"word": "animals-butterfly", "indo": "Kupu-kupu bertelur.", "en": "Butterflies lay eggs.", "tatoeba": [12251142, 7480293], "authors": ["Pacific", "AlanF_US"]}
+{"word": "animals-bee", "indo": "Tom disengat lebah.", "en": "Tom was stung by a bee.", "tatoeba": [11260875, 1140928], "authors": ["Pacific", "CK"]}
+{"word": "animals-ant", "indo": "Ada gula, ada semut.", "en": "Sugar draws ants.", "tatoeba": [366347, 2025452], "authors": ["hayabusa_future", "halfb1t"]}
+{"word": "animals-spider", "indo": "Laba-laba tuh nggigit gak?", "en": "Do spiders bite?", "tatoeba": [13763999, 9265292], "authors": ["HAGNi", "CK"]}
+{"word": "animals-spider", "indo": "Itu hanyalah seekor laba-laba.", "en": "It's just a spider.", "tatoeba": [11787281, 11787283], "authors": ["Pacific", "CK"]}
+{"word": "animals-spider", "indo": "Laba-laba tidak punya telinga.", "en": "Spiders don't have ears.", "tatoeba": [12408166, 12406895], "authors": ["HAGNi", "Adelpa"]}
+{"word": "colours-red", "indo": "Warnanya merah.", "en": "It's red.", "tatoeba": [11494345, 3821226], "authors": ["Pacific", "CK"]}
+{"word": "colours-red", "indo": "Mukamu merah.", "en": "Your face is red.", "tatoeba": [3810086, 20768], "authors": ["orion17", "CK"]}
+{"word": "colours-red", "indo": "Buku itu berwarna merah.", "en": "The book is red.", "tatoeba": [4027261, 801719], "authors": ["Bilmanda", "CM"]}
+{"word": "colours-blue", "indo": "Aku suka biru.", "en": "I like blue.", "tatoeba": [7062000, 2245933], "authors": ["purichan", "CK"]}
+{"word": "colours-blue", "indo": "Apakah air itu biru?", "en": "Is water blue?", "tatoeba": [13678530, 13602638], "authors": ["HAGNi", "frpzzd"]}
+{"word": "colours-blue", "indo": "Langit berwarna biru.", "en": "The sky is blue.", "tatoeba": [4555924, 18275], "authors": ["dbahasa", "CK"]}
+{"word": "colours-yellow", "indo": "Pisang berwarna kuning.", "en": "Bananas are yellow.", "tatoeba": [11199535, 559000], "authors": ["Pacific", "djinni74"]}
+{"word": "colours-yellow", "indo": "Aku suka warna kuning.", "en": "I like yellow.", "tatoeba": [11281901, 4650860], "authors": ["Pacific", "CK"]}
+{"word": "colours-yellow", "indo": "Bunganya berwarna kuning.", "en": "The flower is yellow.", "tatoeba": [11239864, 4308372], "authors": ["Pacific", "Wuzzy"]}
+{"word": "colours-green", "indo": "Airnya berwarna hijau.", "en": "The water is green.", "tatoeba": [3522346, 3522310], "authors": ["Bilmanda", "Jesse"]}
+{"word": "colours-green", "indo": "Kulit alpukat berwarna hijau.", "en": "Avocado skin is green.", "tatoeba": [10671836, 10221107], "authors": ["HAGNi", "wedget"]}
+{"word": "colours-green", "indo": "Roknya berwarna hijau.", "en": "The skirt is green.", "tatoeba": [11328023, 1331556], "authors": ["Pacific", "CK"]}
+{"word": "colours-orange", "indo": "Oranye itu warna apa?", "en": "What colour is orange?", "tatoeba": [4134294, 2831797], "authors": ["Bilmanda", "kevinhsu"]}
+{"word": "colours-orange", "indo": "Warna favorit saya adalah jingga.", "en": "My favorite color is orange.", "tatoeba": [11406884, 3821733], "authors": ["Pacific", "CK"]}
+{"word": "colours-orange", "indo": "Cat rumah kami. Gunakan cat warna oranye.", "en": "Paint our house. Use the orange paint.", "tatoeba": [11470253, 808762], "authors": ["dbahasa", "willhite2"]}
+{"word": "colours-purple", "indo": "Warnanya ungu.", "en": "It's purple.", "tatoeba": [12074614, 12074554], "authors": ["Pacific", "CK"]}
+{"word": "colours-purple", "indo": "Kaus kakinya berwarna ungu.", "en": "His socks are purple.", "tatoeba": [11944378, 435114], "authors": ["Pacific", "lukaszpp"]}
+{"word": "colours-purple", "indo": "Bukunya berwarna ungu.", "en": "The book is purple.", "tatoeba": [13578872, 13578875], "authors": ["HAGNi", "HAGNi"]}
+{"word": "colours-pink", "indo": "Bunga ini berwarna merah muda.", "en": "This flower is pink.", "tatoeba": [11180244, 7327845], "authors": ["HAGNi", "MarijnKp"]}
+{"word": "colours-pink", "indo": "Bunga mawar pink sangatlah cantik.", "en": "Pink roses are beautiful.", "tatoeba": [12093458, 49967], "authors": ["fira242", "CM"]}
+{"word": "colours-black", "indo": "Warnanya hitam.", "en": "It's black.", "tatoeba": [12203276, 6607949], "authors": ["Pacific", "MaryJ"]}
+{"word": "colours-black", "indo": "Anjing itu hitam.", "en": "The dog is black.", "tatoeba": [12438602, 3958285], "authors": ["HAGNi", "senryakun"]}
+{"word": "colours-black", "indo": "Beruang itu hitam.", "en": "The bear is black.", "tatoeba": [12635680, 5894557], "authors": ["HAGNi", "captcrouton"]}
+{"word": "colours-white", "indo": "Buku itu putih.", "en": "The book's white.", "tatoeba": [10000223, 954997], "authors": ["HAGNi", "CM"]}
+{"word": "colours-white", "indo": "Susu berwarna putih.", "en": "Milk is white.", "tatoeba": [11239824, 10248826], "authors": ["Pacific", "ddnktr"]}
+{"word": "colours-white", "indo": "Anjing ini putih.", "en": "This dog is white.", "tatoeba": [8815307, 441382], "authors": ["orion17", "CK"]}
+{"word": "colours-brown", "indo": "rotinya warna coklat", "en": "The bread is brown.", "tatoeba": [11134961, 2353529], "authors": ["Laudabant", "kerbear407"]}
+{"word": "colours-brown", "indo": "Dia memakai jaket cokelat.", "en": "He's wearing a brown jacket.", "tatoeba": [13776232, 13775043], "authors": ["HAGNi", "rul"]}
+{"word": "colours-brown", "indo": "Aku ingin sepatu cokelat, bukan hitam.", "en": "I want brown shoes, not black ones.", "tatoeba": [7841242, 259432], "authors": ["HAGNi", "CK"]}
+{"word": "colours-grey", "indo": "Mata saya tidak berwarna abu-abu.", "en": "My eyes aren't gray.", "tatoeba": [11584371, 9006590], "authors": ["Pacific", "shekitten"]}
+{"word": "colours-grey", "indo": "Tom memiliki mobil berwarna abu-abu.", "en": "Tom has a gray car.", "tatoeba": [11224390, 8816683], "authors": ["Pi31415i", "shekitten"]}
+{"word": "colours-grey", "indo": "Apakah warna kesukaanmu abu-abu?", "en": "Is your favourite colour grey?", "tatoeba": [12135985, 11960200], "authors": ["HAGNi", "sundown"]}
+{"word": "numbers-one", "indo": "Aku melempar satu.", "en": "I threw one.", "tatoeba": [4164655, 2873638], "authors": ["Bilmanda", "Amastan"]}
+{"word": "numbers-one", "indo": "Beri aku satu.", "en": "Give me one.", "tatoeba": [10200349, 10142840], "authors": ["HAGNi", "maaster"]}
+{"word": "numbers-one", "indo": "Satu dua tiga…", "en": "One two three...", "tatoeba": [12180578, 10852619], "authors": ["Ultronimation", "andibing"]}
+{"word": "numbers-two", "indo": "Satu dua tiga…", "en": "One two three...", "tatoeba": [12180578, 10852619], "authors": ["Ultronimation", "andibing"]}
+{"word": "numbers-two", "indo": "Satu, dua, tiga...", "en": "One, two, three…", "tatoeba": [12180590, 12180581], "authors": ["Pacific", "Ultronimation"]}
+{"word": "numbers-two", "indo": "Datanglah pada jam dua.", "en": "Come at two.", "tatoeba": [13759537, 8872003], "authors": ["HAGNi", "deniko"]}
+{"word": "numbers-three", "indo": "Sekarang jam tiga.", "en": "It's three.", "tatoeba": [11600471, 11574224], "authors": ["Pacific", "shekitten"]}
+{"word": "numbers-three", "indo": "Dia berusia tiga puluh tiga tahun.", "en": "She's thirty-three.", "tatoeba": [12137892, 749759], "authors": ["HAGNi", "sctld"]}
+{"word": "numbers-three", "indo": "Sekarang pukul tiga.", "en": "It's three o'clock.", "tatoeba": [11814747, 2714672], "authors": ["HAGNi", "CK"]}
+{"word": "numbers-four", "indo": "Dia bisa berbicara empat bahasa.", "en": "He speaks four languages.", "tatoeba": [1019449, 1876006], "authors": ["medduki", "Spamster"]}
+{"word": "numbers-four", "indo": "Dia dua puluh empat tahun.", "en": "He's twenty-four years old.", "tatoeba": [5085689, 4733249], "authors": ["Bilmanda", "tazi"]}
+{"word": "numbers-four", "indo": "Aku punya empat orang anak.", "en": "I have four children.", "tatoeba": [11008247, 4091700], "authors": ["HAGNi", "ArOoj_143"]}
+{"word": "numbers-five", "indo": "\"Lima!\" kata Alex.", "en": "\"Five!\" says Alex.", "tatoeba": [11670079, 67115], "authors": ["Pacific", "Zifre"]}
+{"word": "numbers-five", "indo": "Sekarang pukul lima.", "en": "It's five o'clock.", "tatoeba": [11840811, 1371779], "authors": ["Pacific", "Anon"]}
+{"word": "numbers-five", "indo": "Dia berbicara lima bahasa.", "en": "He speaks five languages.", "tatoeba": [11228529, 508253], "authors": ["Pi31415i", "FeuDRenais"]}
+{"word": "numbers-six", "indo": "Kita punya enam cucu perempuan.", "en": "We have six granddaughters.", "tatoeba": [12212726, 11297951], "authors": ["Pacific", "ddnktr"]}
+{"word": "numbers-six", "indo": "Sekarang jam enam lewat dua puluh menit.", "en": "It's twenty past six.", "tatoeba": [12267020, 379086], "authors": ["Pacific", "CM"]}
+{"word": "numbers-six", "indo": "Enam derajat dibawah nol.", "en": "It's six degrees below zero.", "tatoeba": [4314049, 2280194], "authors": ["xiongmao", "_undertoad"]}
+{"word": "numbers-seven", "indo": "Ini sudah jam tujuh.", "en": "It's already seven.", "tatoeba": [3864878, 31683], "authors": ["orion17", "CK"]}
+{"word": "numbers-seven", "indo": "Dia memiliki tujuh anak laki-laki.", "en": "He has seven sons.", "tatoeba": [11239622, 2698783], "authors": ["Pi31415i", "WestofEden"]}
+{"word": "numbers-seven", "indo": "Saya berumur empat puluh tujuh tahun.", "en": "I'm forty-seven years old.", "tatoeba": [13225024, 13221022], "authors": ["HAGNi", "glossboss"]}
+{"word": "numbers-eight", "indo": "Dia delapan tahun.", "en": "He is eight.", "tatoeba": [2763965, 288654], "authors": ["Bilmanda", "CK"]}
+{"word": "numbers-eight", "indo": "Sekarang jam delapan lebih.", "en": "It's past eight.", "tatoeba": [10744622, 5825535], "authors": ["HAGNi", "CK"]}
+{"word": "numbers-eight", "indo": "Laba-laba memiliki delapan kaki.", "en": "Spiders have eight legs.", "tatoeba": [12412534, 5161354], "authors": ["HAGNi", "CarpeLanam"]}
+{"word": "numbers-nine", "indo": "Sekarang jam sembilan lewat tiga puluh.", "en": "It's nine-thirty.", "tatoeba": [11159964, 1057913], "authors": ["HAGNi", "human600"]}
+{"word": "numbers-nine", "indo": "Sekolah mulai pada pukul sembilan.", "en": "School starts at nine.", "tatoeba": [10605784, 716137], "authors": ["HAGNi", "papabear"]}
+{"word": "numbers-nine", "indo": "Sekarang jam sembilan kurang seperempat.", "en": "It's quarter to nine.", "tatoeba": [12846015, 9494192], "authors": ["HAGNi", "sundown"]}
+{"word": "numbers-ten", "indo": "Sekarang jam sepuluh.", "en": "It's ten o'clock.", "tatoeba": [10567200, 2706996], "authors": ["HAGNi", "CN"]}
+{"word": "numbers-ten", "indo": "Dia mempunyai sepuluh anak.", "en": "She has ten children.", "tatoeba": [3452371, 310059], "authors": ["orion17", "CK"]}
+{"word": "numbers-ten", "indo": "Hanya sepuluh menitan berjalan kaki.", "en": "It's only a ten-minute walk.", "tatoeba": [1065701, 3605508], "authors": ["pryo", "sarefo"]}
+{"word": "body-head", "indo": "Kepalaku sakit.", "en": "My head aches.", "tatoeba": [5868227, 280125], "authors": ["Bilmanda", "CK"]}
+{"word": "body-head", "indo": "Dia mengangkat kepalanya.", "en": "She lifted her head.", "tatoeba": [5264641, 11327729], "authors": ["anod", "sundown"]}
+{"word": "body-head", "indo": "Tom menggaruk kepalanya.", "en": "Tom scratched his head.", "tatoeba": [11485175, 2958064], "authors": ["Pacific", "CK"]}
+{"word": "body-hair", "indo": "Dia memiliki rambut yang kering.", "en": "She has dry hair.", "tatoeba": [3253711, 456695], "authors": ["orion17", "lukaszpp"]}
+{"word": "body-hair", "indo": "Aku sangat suka rambutmu.", "en": "I love your hair.", "tatoeba": [5230975, 1887561], "authors": ["Bilmanda", "CK"]}
+{"word": "body-hair", "indo": "Aku suka rambutmu.", "en": "I like your hair.", "tatoeba": [5230976, 1887538], "authors": ["Bilmanda", "CK"]}
+{"word": "body-eye", "indo": "Mataku sakit.", "en": "My eyes hurt.", "tatoeba": [7024403, 417801], "authors": ["purichan", "CK"]}
+{"word": "body-eye", "indo": "Matanya berbinar-binar.", "en": "His eyes sparkled.", "tatoeba": [11995487, 11995192], "authors": ["Pacific", "LdjuherTaqvaylit"]}
+{"word": "body-eye", "indo": "Buka matamu!", "en": "Open your eyes.", "tatoeba": [12780449, 323768], "authors": ["HAGNi", "CK"]}
+{"word": "body-ear", "indo": "Kelinci punya telinga yang panjang.", "en": "Rabbits have long ears.", "tatoeba": [4556332, 528286], "authors": ["dbahasa", "fanty"]}
+{"word": "body-ear", "indo": "Telingaku berdering.", "en": "My ears are ringing.", "tatoeba": [10076847, 3091108], "authors": ["HAGNi", "CK"]}
+{"word": "body-ear", "indo": "Mereka menutup telinga.", "en": "They covered their ears.", "tatoeba": [11137861, 7407984], "authors": ["HAGNi", "CH"]}
+{"word": "body-nose", "indo": "Hidung Tom besar.", "en": "Tom's nose is big.", "tatoeba": [11651066, 9943945], "authors": ["Pacific", "CK"]}
+{"word": "body-nose", "indo": "Hidung saya tersumbat.", "en": "My nose is blocked.", "tatoeba": [12314707, 11462697], "authors": ["Pacific", "chaule3"]}
+{"word": "body-mouth", "indo": "Mulutnya terbuka lebar.", "en": "Her mouth fell open.", "tatoeba": [4731742, 2199653], "authors": ["Bilmanda", "Hybrid"]}
+{"word": "body-mouth", "indo": "Dia menutupi mulutnya.", "en": "He covered his mouth.", "tatoeba": [11245454, 7384778], "authors": ["Pacific", "CH"]}
+{"word": "body-mouth", "indo": "Kau harus menjaga mulutmu agar tetap diam.", "en": "You should keep your mouth shut.", "tatoeba": [4392616, 239718], "authors": ["Bilmanda", "CK"]}
+{"word": "body-tooth", "indo": "Gigiku sakit.", "en": "My tooth hurts.", "tatoeba": [14147896, 456485], "authors": ["HAGNi", "lukaszpp"]}
+{"word": "body-tooth", "indo": "Dia punya sedikit gigi.", "en": "He had few teeth.", "tatoeba": [778253, 292764], "authors": ["windra", "CM"]}
+{"word": "body-tooth", "indo": "Kura-kura tidak punya gigi.", "en": "Turtles don't have teeth.", "tatoeba": [5355136, 5308161], "authors": ["Balamax", "Balamax"]}
+{"word": "body-neck", "indo": "Leher saya sakit hari ini.", "en": "My neck hurts today.", "tatoeba": [11482535, 1166662], "authors": ["Pacific", "Chrikaru"]}
+{"word": "body-shoulder", "indo": "Jim memiliki pundak yang lebar.", "en": "Jim has broad shoulders.", "tatoeba": [3897721, 53282], "authors": ["orion17", "CN"]}
+{"word": "body-shoulder", "indo": "Tapi, pundakku sakit.", "en": "However, my shoulder hurts.", "tatoeba": [13720675, 11497436], "authors": ["HAGNi", "carlosalberto"]}
+{"word": "body-hand", "indo": "Angkat tanganmu.", "en": "Raise your hand.", "tatoeba": [3253730, 456651], "authors": ["orion17", "lukaszpp"]}
+{"word": "body-hand", "indo": "Angkat tanganmu!", "en": "Raise your hands!", "tatoeba": [7061849, 2132177], "authors": ["purichan", "AlanF_US"]}
+{"word": "body-hand", "indo": "Jaga tanganmu tetap bersih.", "en": "Keep your hands clean.", "tatoeba": [2789254, 66074], "authors": ["deel", "CK"]}
+{"word": "body-finger", "indo": "Satu tangan punya lima jari.", "en": "One hand has five fingers.", "tatoeba": [13648282, 13646630], "authors": ["HAGNi", "doemaar14"]}
+{"word": "body-finger", "indo": "Tom memijat pelipisnya dengan jarinya.", "en": "Tom massages his temples with his fingers.", "tatoeba": [5257359, 2957483], "authors": ["Bilmanda", "CK"]}
+{"word": "body-stomach", "indo": "Perutku sakit.", "en": "My stomach hurts.", "tatoeba": [3864854, 28159], "authors": ["orion17", "CK"]}
+{"word": "body-stomach", "indo": "Perutku keroncongan.", "en": "My stomach is growling.", "tatoeba": [13198669, 64036], "authors": ["HAGNi", "CM"]}
+{"word": "body-back", "indo": "Punggungnya sakit.", "en": "His back hurts.", "tatoeba": [12242713, 11129867], "authors": ["Pacific", "ddnktr"]}
+{"word": "body-back", "indo": "Punggungku gatal.", "en": "My back itches.", "tatoeba": [13993540, 10586911], "authors": ["HAGNi", "DJ_Saidez"]}
+{"word": "body-back", "indo": "Punggungku masih sakit.", "en": "My back still hurts.", "tatoeba": [7429296, 282462], "authors": ["purichan", "CK"]}
+{"word": "body-knee", "indo": "Lututku sakit.", "en": "My knee aches.", "tatoeba": [10059413, 6588377], "authors": ["HAGNi", "Eccles17"]}
+{"word": "body-knee", "indo": "Tekuk lututmu.", "en": "Bend your knees.", "tatoeba": [12729795, 2245002], "authors": ["eltohaga", "CK"]}
+{"word": "body-foot", "indo": "Kakiku sakit.", "en": "My feet hurt.", "tatoeba": [7024423, 501901], "authors": ["purichan", "darinmex"]}
+{"word": "body-foot", "indo": "Bagaimana kakimu?", "en": "How's your foot?", "tatoeba": [10000899, 8912610], "authors": ["HAGNi", "CK"]}
+{"word": "body-foot", "indo": "Kaki Tom terluka.", "en": "Tom hurt his leg.", "tatoeba": [4293011, 2549245], "authors": ["Bilmanda", "CK"]}
+{"word": "family-mother", "indo": "Mama, aku lapar.", "en": "Mom, I'm hungry.", "tatoeba": [2764204, 2764199], "authors": ["Bilmanda", "CK"]}
+{"word": "family-mother", "indo": "Ibu, di mana Ayah?", "en": "Mum, where's Dad?", "tatoeba": [3888789, 1002812], "authors": ["Bilmanda", "Nihonkage"]}
+{"word": "family-mother", "indo": "Selamat Hari Ibu!", "en": "Happy Mother's Day!", "tatoeba": [11259700, 706874], "authors": ["Pacific", "papabear"]}
+{"word": "family-father", "indo": "Ibu, di mana Ayah?", "en": "Mum, where's Dad?", "tatoeba": [3888789, 1002812], "authors": ["Bilmanda", "Nihonkage"]}
+{"word": "family-father", "indo": "Siapa ayahmu?", "en": "Who's your father?", "tatoeba": [4556643, 3824741], "authors": ["dbahasa", "CK"]}
+{"word": "family-father", "indo": "Kamu ayahku.", "en": "You're my father.", "tatoeba": [12582779, 10121813], "authors": ["HAGNi", "CK"]}
+{"word": "family-older-sister", "indo": "Di mana kakak perempuanku?", "en": "Where's my older sister?", "tatoeba": [13741118, 11482137], "authors": ["HAGNi", "Adelpa"]}
+{"word": "family-older-sister", "indo": "Kakak perempuan saya cantik.", "en": "My older sister is beautiful.", "tatoeba": [3362974, 3075823], "authors": ["dbahasa", "AkuNeko"]}
+{"word": "family-older-sister", "indo": "Aku punya saudara kembar kakak perempuan.", "en": "I have a twin sister.", "tatoeba": [4733907, 1541447], "authors": ["Bilmanda", "CM"]}
+{"word": "family-older-brother", "indo": "Dia kakak laki-lakiku.", "en": "He's my brother.", "tatoeba": [4629635, 757405], "authors": ["Bilmanda", "sctld"]}
+{"word": "family-older-brother", "indo": "Di mana kakak laki-lakiku?", "en": "Where's my big brother?", "tatoeba": [13741115, 13430227], "authors": ["HAGNi", "frpzzd"]}
+{"word": "family-older-brother", "indo": "Aku punya saudara kembar kakak laki-laki.", "en": "I have a twin brother.", "tatoeba": [4733889, 2252490], "authors": ["Bilmanda", "CK"]}
+{"word": "family-younger-sister", "indo": "Adik perempuan saya sering menangis.", "en": "My sister often cries.", "tatoeba": [806361, 378512], "authors": ["windra", "CK"]}
+{"word": "family-younger-sister", "indo": "Dia adik perempuan Tom.", "en": "She's Tom's younger sister.", "tatoeba": [12823397, 1523979], "authors": ["HAGNi", "CK"]}
+{"word": "family-younger-sister", "indo": "Ini adik perempuanku.", "en": "This is my younger sister.", "tatoeba": [4629660, 3378980], "authors": ["Bilmanda", "boosure"]}
+{"word": "family-younger-brother", "indo": "Dia adik laki-lakiku.", "en": "He's my younger brother.", "tatoeba": [4629673, 511852], "authors": ["Bilmanda", "CK"]}
+{"word": "family-younger-brother", "indo": "Aku punya saudara kembar adik laki-laki.", "en": "I have a twin brother.", "tatoeba": [4733893, 2252490], "authors": ["Bilmanda", "CK"]}
+{"word": "family-younger-brother", "indo": "Tom adalah adik laki-laki Mary.", "en": "Tom is Mary's younger brother.", "tatoeba": [9934041, 3431132], "authors": ["HAGNi", "CK"]}
+{"word": "family-grandmother", "indo": "Nenekku tinggal di pedesaan.", "en": "My grandmother lives in the countryside.", "tatoeba": [11209408, 9025347], "authors": ["Pacific", "Nylez"]}
+{"word": "family-grandmother", "indo": "Dia dibesarkan oleh neneknya.", "en": "She was raised by her grandmother.", "tatoeba": [11334743, 310588], "authors": ["Pacific", "CH"]}
+{"word": "family-grandmother", "indo": "Nenekku bisa mengendarai motor.", "en": "My grandmother can ride a motorcycle.", "tatoeba": [12041806, 251361], "authors": ["HAGNi", "CK"]}
+{"word": "family-grandfather", "indo": "Kakekku dulunya adalah seorang petani.", "en": "My grandfather was a farmer.", "tatoeba": [3992670, 819064], "authors": ["Bilmanda", "CM"]}
+{"word": "family-grandfather", "indo": "Kuku kaki kakekku kaku.", "en": "My grandfather's toenails are stiff.", "tatoeba": [11519907, 11519913], "authors": ["Pacific", "Pacific"]}
+{"word": "family-grandfather", "indo": "Kakeknya tidak pernah menggunakan email.", "en": "His grandfather never uses email.", "tatoeba": [11797088, 11797076], "authors": ["Pacific", "Fenrir"]}
+{"word": "family-baby", "indo": "Saya bukan bayi.", "en": "I'm not a baby.", "tatoeba": [3478828, 2549638], "authors": ["lewis", "CK"]}
+{"word": "family-baby", "indo": "Bayi itu tertidur.", "en": "The baby fell asleep.", "tatoeba": [4556289, 45853], "authors": ["dbahasa", "CK"]}
+{"word": "family-baby", "indo": "Mereka tidur seperti bayi.", "en": "They're sleeping like babies.", "tatoeba": [12135983, 5906375], "authors": ["HAGNi", "CN"]}
+{"word": "family-friend", "indo": "Saya butuh teman.", "en": "I need friends.", "tatoeba": [1053169, 812817], "authors": ["ajid", "Zifre"]}
+{"word": "family-friend", "indo": "Tom itu temanku.", "en": "Tom's my friend.", "tatoeba": [4549895, 2549441], "authors": ["Bilmanda", "CK"]}
+{"word": "family-friend", "indo": "Aku temanmu.", "en": "I'm your friend.", "tatoeba": [5838135, 2248325], "authors": ["Bilmanda", "CK"]}
+{"word": "family-child", "indo": "Mereka mempunyai satu anak.", "en": "They have one kid.", "tatoeba": [3880946, 2856280], "authors": ["Bilmanda", "Amastan"]}
+{"word": "family-child", "indo": "Dia tidak ingin memiliki anak.", "en": "She doesn't want kids.", "tatoeba": [4270134, 1855055], "authors": ["Bilmanda", "Spamster"]}
+{"word": "family-child", "indo": "Kalian punya tiga orang anak.", "en": "You have three kids.", "tatoeba": [10072527, 10072480], "authors": ["HAGNi", "ddnktr"]}
+{"word": "food-rice", "indo": "Masaklah nasinya!", "en": "Cook the rice.", "tatoeba": [9997367, 628355], "authors": ["HAGNi", "BraveSentry"]}
+{"word": "food-rice", "indo": "Kami makan nasi.", "en": "We eat rice.", "tatoeba": [9997368, 3127597], "authors": ["HAGNi", "PERCE_NEIGE"]}
+{"word": "food-rice", "indo": "Aku makan nasi.", "en": "I eat rice.", "tatoeba": [11160591, 7073209], "authors": ["HAGNi", "azraelgnosis"]}
+{"word": "food-bread", "indo": "Aku sedang makan roti.", "en": "I'm eating bread.", "tatoeba": [2763117, 2723491], "authors": ["Bilmanda", "Thanuir"]}
+{"word": "food-bread", "indo": "Kami membeli roti.", "en": "We buy bread.", "tatoeba": [10015509, 5347061], "authors": ["HAGNi", "CarpeLanam"]}
+{"word": "food-bread", "indo": "Burung makan roti.", "en": "Birds eat bread.", "tatoeba": [11406711, 11406335], "authors": ["Pacific", "Imenebaiod"]}
+{"word": "food-egg", "indo": "Aku tidak suka telur.", "en": "I dislike eggs.", "tatoeba": [7163242, 593244], "authors": ["purichan", "CK"]}
+{"word": "food-egg", "indo": "Aku suka kuning telur.", "en": "I love egg yolks.", "tatoeba": [9991762, 4546785], "authors": ["HAGNi", "mailohilohi"]}
+{"word": "food-egg", "indo": "Telur ini segar.", "en": "This egg is fresh.", "tatoeba": [10325043, 56528], "authors": ["HAGNi", "CK"]}
+{"word": "food-meat", "indo": "Aku suka daging.", "en": "I like meat.", "tatoeba": [14086536, 11864923], "authors": ["HAGNi", "CK"]}
+{"word": "food-meat", "indo": "Saya tidak makan daging.", "en": "I don't eat meat.", "tatoeba": [4556262, 1550941], "authors": ["dbahasa", "miflhanc"]}
+{"word": "food-meat", "indo": "Aku tidak bisa makan daging.", "en": "I can't eat meat.", "tatoeba": [13198660, 64134], "authors": ["HAGNi", "CK"]}
+{"word": "food-vegetable", "indo": "Cucilah sayurnya!", "en": "Wash the vegetables.", "tatoeba": [12133214, 6630946], "authors": ["HAGNi", "Eccles17"]}
+{"word": "food-vegetable", "indo": "Kenapa kamu tidak makan sayur?", "en": "Why don't you eat vegetables?", "tatoeba": [4327313, 1763], "authors": ["Bilmanda", "Swift"]}
+{"word": "food-vegetable", "indo": "Dia suka semua sayur kecuali kubis.", "en": "He likes all vegetables except cabbage.", "tatoeba": [12835221, 2731816], "authors": ["HAGNi", "Amastan"]}
+{"word": "food-fruit", "indo": "Itu buah.", "en": "It's a fruit.", "tatoeba": [2167923, 2167386], "authors": ["morgyn", "CM"]}
+{"word": "food-fruit", "indo": "Kamu suka buah.", "en": "You like fruit.", "tatoeba": [7880323, 16243], "authors": ["dbahasa", "Zifre"]}
+{"word": "food-fruit", "indo": "Apel itu buah.", "en": "Apples are fruit.", "tatoeba": [13743132, 10455545], "authors": ["HAGNi", "CK"]}
+{"word": "food-banana", "indo": "Monyet suka pisang.", "en": "Monkeys like bananas.", "tatoeba": [10101767, 6824170], "authors": ["HAGNi", "CK"]}
+{"word": "food-banana", "indo": "Pisang matang dengan cepat.", "en": "Bananas ripen quickly.", "tatoeba": [10101770, 6574098], "authors": ["HAGNi", "Eccles17"]}
+{"word": "food-banana", "indo": "Wortel atau pisang?", "en": "Carrot or banana?", "tatoeba": [10101771, 7319734], "authors": ["HAGNi", "MarijnKp"]}
+{"word": "food-apple", "indo": "Mereka sedang memakan apel.", "en": "They're eating apples.", "tatoeba": [4446069, 405767], "authors": ["Bilmanda", "CK"]}
+{"word": "food-apple", "indo": "Kami sedang makan apel.", "en": "We're eating apples.", "tatoeba": [4446072, 405769], "authors": ["Bilmanda", "CK"]}
+{"word": "food-apple", "indo": "Aku suka apel.", "en": "I like apples.", "tatoeba": [10064188, 262240], "authors": ["HAGNi", "CK"]}
+{"word": "food-orange", "indo": "Tom memeras jeruk.", "en": "Tom squeezed oranges.", "tatoeba": [11924811, 8401250], "authors": ["Pacific", "Smoky"]}
+{"word": "food-orange", "indo": "Kupas jeruknya.", "en": "Peel the orange.", "tatoeba": [13155847, 6049378], "authors": ["Pacific", "mailohilohi"]}
+{"word": "food-orange", "indo": "Saya ingin jus jeruk.", "en": "I want orange juice.", "tatoeba": [4556552, 7807966], "authors": ["dbahasa", "sharris123"]}
+{"word": "food-mango", "indo": "Aku suka puding mangga.", "en": "I love mango pudding.", "tatoeba": [12900772, 7347358], "authors": ["HAGNi", "Cottonee0418"]}
+{"word": "food-mango", "indo": "Mangga ini manis.", "en": "This mango is sweet.", "tatoeba": [13741566, 7357036], "authors": ["HAGNi", "sabretou"]}
+{"word": "food-mango", "indo": "Daniel sedang membuat jus mangga.", "en": "Daniel is making mango juice.", "tatoeba": [12248056, 5296494], "authors": ["Pacific", "katalex"]}
+{"word": "food-watermelon", "indo": "Aku suka semangka.", "en": "I like watermelon.", "tatoeba": [4582678, 1575786], "authors": ["Bilmanda", "human600"]}
+{"word": "food-watermelon", "indo": "Ayo kita makan semangka!", "en": "Let's eat a watermelon!", "tatoeba": [5879040, 421377], "authors": ["Bilmanda", "FeuDRenais"]}
+{"word": "food-watermelon", "indo": "Doni membelah buah semangka.", "en": "Doni split the watermelon.", "tatoeba": [11469859, 11541515], "authors": ["dbahasa", "Pacific"]}
+{"word": "food-grape", "indo": "Aku suka buah anggur.", "en": "I like grapes.", "tatoeba": [11329657, 6890573], "authors": ["Pacific", "CK"]}
+{"word": "food-grape", "indo": "Ini anggurmu.", "en": "These are your grapes.", "tatoeba": [10667299, 10667300], "authors": ["HAGNi", "HAGNi"]}
+{"word": "food-grape", "indo": "Ini jus anggur.", "en": "This is grape juice.", "tatoeba": [11786809, 8965622], "authors": ["Pacific", "CK"]}
+{"word": "food-pineapple", "indo": "Nanas itu manis.", "en": "Pineapple is sweet.", "tatoeba": [12782392, 12781816], "authors": ["HAGNi", "rul"]}
+{"word": "food-pineapple", "indo": "Apa kamu suka soda rasa nanas?", "en": "Do you like pineapple soda?", "tatoeba": [3876630, 3875936], "authors": ["Bilmanda", "Jesse"]}
+{"word": "food-pineapple", "indo": "Dia alergi terhadap nanas.", "en": "He is allergic to pineapple.", "tatoeba": [10064197, 9795908], "authors": ["HAGNi", "eleutherothentes1"]}
+{"word": "food-strawberry", "indo": "Dia suka selai stroberi.", "en": "She likes strawberry jam.", "tatoeba": [12180608, 12119318], "authors": ["Pacific", "sundown"]}
+{"word": "food-strawberry", "indo": "Stroberi sekarang ini sedang musim.", "en": "Strawberries are in season now.", "tatoeba": [1019437, 66417], "authors": ["nxvjjang", "CK"]}
+{"word": "food-strawberry", "indo": "Kue stroberinya enak.", "en": "The strawberry cake is delicious.", "tatoeba": [9993246, 10714776], "authors": ["HAGNi", "warikdigital"]}
+{"word": "food-carrot", "indo": "Wortel atau pisang?", "en": "Carrot or banana?", "tatoeba": [10101771, 7319734], "authors": ["HAGNi", "MarijnKp"]}
+{"word": "food-carrot", "indo": "Kamu suka wortel?", "en": "Do you like carrots?", "tatoeba": [11469357, 6108777], "authors": ["dbahasa", "CK"]}
+{"word": "food-carrot", "indo": "Berapa harga wortelnya?", "en": "How much are the carrots?", "tatoeba": [1104734, 10238354], "authors": ["Archangelix", "ddnktr"]}
+{"word": "food-tomato", "indo": "Aku suka tomat.", "en": "I like tomatoes.", "tatoeba": [11858139, 6925195], "authors": ["Pacific", "CK"]}
+{"word": "food-tomato", "indo": "Aku tidak suka makan tomat.", "en": "I don't like eating tomatoes.", "tatoeba": [11023698, 10851814], "authors": ["HAGNi", "janTuki"]}
+{"word": "food-tomato", "indo": "Aku suka roti dengan tomat.", "en": "I love bread with tomato.", "tatoeba": [13736275, 12969343], "authors": ["HAGNi", "carlosalberto"]}
+{"word": "food-cheese", "indo": "Tom tidak suka keju.", "en": "Tom doesn't like cheese.", "tatoeba": [3872013, 37243], "authors": ["orion17", "CK"]}
+{"word": "food-cheese", "indo": "Aku suka piza keju.", "en": "I love cheese pizza.", "tatoeba": [11863443, 9964693], "authors": ["Pacific", "ddnktr"]}
+{"word": "food-cheese", "indo": "Keju ini enak.", "en": "This cheese is delicious.", "tatoeba": [11964641, 11964628], "authors": ["Pacific", "CK"]}
+{"word": "food-cake", "indo": "Aku suka kue.", "en": "I like cake.", "tatoeba": [13547708, 253417], "authors": ["Pacific", "CK"]}
+{"word": "food-cake", "indo": "Kuemu enak.", "en": "Your cake is delicious.", "tatoeba": [4141075, 17395], "authors": ["Bilmanda", "CK"]}
+{"word": "food-cake", "indo": "Aku juga suka kue.", "en": "I also like cake.", "tatoeba": [4325177, 321982], "authors": ["Bilmanda", "CK"]}
+{"word": "food-candy", "indo": "Aku mau permen.", "en": "I want some candy.", "tatoeba": [4327345, 2763573], "authors": ["Bilmanda", "CK"]}
+{"word": "food-candy", "indo": "Permen ini rasanya manis.", "en": "This candy is sweet.", "tatoeba": [12010856, 12010852], "authors": ["Pacific", "Winter"]}
+{"word": "food-candy", "indo": "Permen cokelat Dennis lezat.", "en": "Dennis' chocolate candy is delicious.", "tatoeba": [11326578, 9795936], "authors": ["Pacific", "eleutherothentes1"]}
+{"word": "food-ice-cream", "indo": "Tom suka es krim.", "en": "Tom likes ice cream.", "tatoeba": [11224358, 2647473], "authors": ["Pi31415i", "CK"]}
+{"word": "food-ice-cream", "indo": "Es krimnya mencair.", "en": "The ice cream melted.", "tatoeba": [11461607, 9937711], "authors": ["Pacific", "ddnktr"]}
+{"word": "food-ice-cream", "indo": "Dia suka es krim.", "en": "She likes ice cream.", "tatoeba": [12112204, 650986], "authors": ["HAGNi", "CK"]}
+{"word": "food-chocolate", "indo": "Aku suka cokelat.", "en": "I like chocolate.", "tatoeba": [6682327, 255034], "authors": ["Balamax", "CK"]}
+{"word": "food-chocolate", "indo": "Saya suka coklat.", "en": "I love chocolate.", "tatoeba": [6851182, 1856044], "authors": ["Bilmanda", "Amastan"]}
+{"word": "food-chocolate", "indo": "Mereka makan cokelat.", "en": "They eat chocolate.", "tatoeba": [11163258, 463180], "authors": ["HAGNi", "lukaszpp"]}
+{"word": "food-salt", "indo": "Tidak ada garam.", "en": "There's no salt.", "tatoeba": [11259716, 707453], "authors": ["Pacific", "papabear"]}
+{"word": "food-salt", "indo": "Tambahkan sedikit garam.", "en": "Add some salt.", "tatoeba": [11262807, 7955182], "authors": ["Pacific", "CK"]}
+{"word": "food-salt", "indo": "Dia memberiku garam.", "en": "He gave me the salt.", "tatoeba": [3478561, 297572], "authors": ["lewis", "CK"]}
+{"word": "food-sugar", "indo": "Susu? Gula?", "en": "Milk? Sugar?", "tatoeba": [10711405, 997029], "authors": ["HAGNi", "Vulgaris"]}
+{"word": "food-sugar", "indo": "Ada gula, ada semut.", "en": "Sugar draws ants.", "tatoeba": [366347, 2025452], "authors": ["hayabusa_future", "halfb1t"]}
+{"word": "food-sugar", "indo": "Mereka punya gula.", "en": "They have sugar.", "tatoeba": [11160030, 3648970], "authors": ["HAGNi", "Jesse"]}
+{"word": "drinks-water", "indo": "Minum air.", "en": "Drink water.", "tatoeba": [7849722, 6746662], "authors": ["dbahasa", "swolesuki"]}
+{"word": "drinks-water", "indo": "Air mengalir.", "en": "Water flows.", "tatoeba": [12201549, 6219805], "authors": ["Pacific", "Adelpa"]}
+{"word": "drinks-water", "indo": "Aku minum air.", "en": "I'm drinking water.", "tatoeba": [2763119, 4275681], "authors": ["Bilmanda", "pinkfreud"]}
+{"word": "drinks-milk", "indo": "Susu? Gula?", "en": "Milk? Sugar?", "tatoeba": [10711405, 997029], "authors": ["HAGNi", "Vulgaris"]}
+{"word": "drinks-milk", "indo": "Itu susu.", "en": "That's milk.", "tatoeba": [11995041, 8327942], "authors": ["Pacific", "CK"]}
+{"word": "drinks-milk", "indo": "Susu berwarna putih.", "en": "Milk is white.", "tatoeba": [11239824, 10248826], "authors": ["Pacific", "ddnktr"]}
+{"word": "drinks-tea", "indo": "Itu teh.", "en": "That's tea.", "tatoeba": [10675131, 9510452], "authors": ["HAGNi", "sundown"]}
+{"word": "drinks-tea", "indo": "Aku minum teh.", "en": "I'm drinking tea.", "tatoeba": [12936854, 6196132], "authors": ["HAGNi", "CK"]}
+{"word": "drinks-tea", "indo": "Tehku di mana?", "en": "Where's my tea?", "tatoeba": [13720709, 1886599], "authors": ["HAGNi", "CK"]}
+{"word": "drinks-juice", "indo": "Saya ingin jus jeruk.", "en": "I want orange juice.", "tatoeba": [4556552, 7807966], "authors": ["dbahasa", "sharris123"]}
+{"word": "drinks-juice", "indo": "Apakah kamu suka jus?", "en": "Do you like juice?", "tatoeba": [11233536, 1643242], "authors": ["Pi31415i", "Dark"]}
+{"word": "drinks-juice", "indo": "Minum jus jeruk ini.", "en": "Drink this orange juice.", "tatoeba": [11464213, 10798421], "authors": ["Pacific", "Amastan"]}
+{"word": "drinks-honey", "indo": "Itu madu.", "en": "It's honey.", "tatoeba": [11872022, 11845694], "authors": ["Pacific", "LdjuherTaqvaylit"]}
+{"word": "drinks-honey", "indo": "Madu itu manis.", "en": "Honey is sweet.", "tatoeba": [12248044, 7733937], "authors": ["Pacific", "CK"]}
+{"word": "drinks-honey", "indo": "Tom alergi terhadap madu.", "en": "Tom is allergic to honey.", "tatoeba": [11418625, 9742021], "authors": ["Pacific", "shekitten"]}
+{"word": "home-house", "indo": "Tom ada di rumah.", "en": "Tom's home.", "tatoeba": [4454961, 2107537], "authors": ["Bilmanda", "CK"]}
+{"word": "home-house", "indo": "Tinggallah di rumah!", "en": "Stay home.", "tatoeba": [8627409, 8624434], "authors": ["HAGNi", "Adelpa"]}
+{"word": "home-house", "indo": "Kembali ke rumah.", "en": "Come back home.", "tatoeba": [2789233, 969297], "authors": ["deel", "sacredceltic"]}
+{"word": "home-room", "indo": "Itu kamarmu.", "en": "That's your room.", "tatoeba": [12824538, 9479885], "authors": ["HAGNi", "Amastan"]}
+{"word": "home-room", "indo": "Ini adalah kamarku.", "en": "This is my room.", "tatoeba": [2830887, 1273375], "authors": ["orion17", "CK"]}
+{"word": "home-room", "indo": "Kamarnya sangat berantakan.", "en": "His room's a mess.", "tatoeba": [4794067, 454272], "authors": ["Bilmanda", "FeuDRenais"]}
+{"word": "home-bedroom", "indo": "Sami berlari ke kamar tidur Layla.", "en": "Sami ran into Layla's bedroom.", "tatoeba": [7664268, 7208660], "authors": ["HAGNi", "OsoHombre"]}
+{"word": "home-bedroom", "indo": "Rumah itu memiliki dua kamar tidur.", "en": "The house has two bedrooms.", "tatoeba": [11581293, 11297943], "authors": ["Pacific", "ddnktr"]}
+{"word": "home-bedroom", "indo": "Pintu kamar tidur Tom tertutup.", "en": "Tom's bedroom door was closed.", "tatoeba": [11605202, 1092168], "authors": ["Pacific", "CK"]}
+{"word": "home-bathroom", "indo": "Kamar mandinya di mana?", "en": "Where's the bathroom?", "tatoeba": [10647725, 634087], "authors": ["HAGNi", "Eldad"]}
+{"word": "home-bathroom", "indo": "Dia di kamar mandi.", "en": "She's in the bathroom.", "tatoeba": [7847604, 555266], "authors": ["dbahasa", "FeuDRenais"]}
+{"word": "home-bathroom", "indo": "Dia ada di kamar mandi.", "en": "He's in the bathroom.", "tatoeba": [11474996, 720023], "authors": ["Pacific", "Skaty"]}
+{"word": "home-kitchen", "indo": "Itu ada di dapur.", "en": "It is in the kitchen.", "tatoeba": [10000613, 2080085], "authors": ["HAGNi", "CK"]}
+{"word": "home-kitchen", "indo": "Tom menutup pintu dapur.", "en": "Tom shut the kitchen door.", "tatoeba": [13449786, 2544539], "authors": ["Pacific", "CK"]}
+{"word": "home-kitchen", "indo": "Aku tidak membersihkan dapurnya.", "en": "I didn't clean the kitchen.", "tatoeba": [13678554, 6266715], "authors": ["HAGNi", "CK"]}
+{"word": "home-door", "indo": "Tutup pintu itu!", "en": "Close that door!", "tatoeba": [331436, 4695243], "authors": ["umarsaid", "sundown"]}
+{"word": "home-door", "indo": "Tutup pintu itu.", "en": "Close that door.", "tatoeba": [4695244, 2245181], "authors": ["Bilmanda", "CK"]}
+{"word": "home-door", "indo": "Pintu ini terkunci.", "en": "This door's locked.", "tatoeba": [11242900, 2253715], "authors": ["Pacific", "CK"]}
+{"word": "home-window", "indo": "Dia membuka jendela.", "en": "She opens the window.", "tatoeba": [3978358, 315536], "authors": ["User65345", "CK"]}
+{"word": "home-window", "indo": "Tolong buka jendelanya.", "en": "Please open the window.", "tatoeba": [5865095, 274213], "authors": ["Bilmanda", "CK"]}
+{"word": "home-window", "indo": "Aku membuka jendela.", "en": "I opened the window.", "tatoeba": [9992049, 2389577], "authors": ["HAGNi", "CK"]}
+{"word": "home-table", "indo": "Meja yang mana?", "en": "Which table?", "tatoeba": [4556952, 2096091], "authors": ["dbahasa", "gleki"]}
+{"word": "home-table", "indo": "Singkirkan meja ini.", "en": "Take this table away.", "tatoeba": [3478630, 60861], "authors": ["lewis", "CK"]}
+{"word": "home-table", "indo": "Tom mengatur meja.", "en": "Tom set the table.", "tatoeba": [3483902, 3483165], "authors": ["lewis", "CK"]}
+{"word": "home-chair", "indo": "Dia ada di bawah kursi.", "en": "He's under the chair.", "tatoeba": [4413206, 3001070], "authors": ["Bilmanda", "CM"]}
+{"word": "home-chair", "indo": "Ada di bawah kursi.", "en": "It's under the chair.", "tatoeba": [4413207, 2713636], "authors": ["Bilmanda", "CK"]}
+{"word": "home-chair", "indo": "Kursi kayu sangat mahal.", "en": "Wooden chairs are expensive.", "tatoeba": [11227110, 2980757], "authors": ["Pi31415i", "pne"]}
+{"word": "home-bed", "indo": "Itu tempat tidurku.", "en": "That's my bed.", "tatoeba": [11820544, 11956288], "authors": ["Pacific", "zogwarg"]}
+{"word": "home-bed", "indo": "Turun dari kasur!", "en": "Get out of bed!", "tatoeba": [3864895, 33985], "authors": ["orion17", "CK"]}
+{"word": "home-bed", "indo": "Bangunlah dari tempat tidur.", "en": "Get out of bed.", "tatoeba": [4689873, 1985575], "authors": ["Bilmanda", "Spamster"]}
+{"word": "home-pillow", "indo": "Tom memeluk bantalnya.", "en": "Tom hugged his pillow.", "tatoeba": [13346222, 12235534], "authors": ["Pacific", "CK"]}
+{"word": "home-pillow", "indo": "Boleh saya mendapatkan bantal?", "en": "Can I get a pillow?", "tatoeba": [1033759, 322499], "authors": ["pryo", "CK"]}
+{"word": "home-pillow", "indo": "Dia sedang tidur denga dua bantal.", "en": "He is sleeping with two pillows.", "tatoeba": [1033761, 7808160], "authors": ["pryo", "sharris123"]}
+{"word": "home-blanket", "indo": "Carikan aku selimut lagi.", "en": "Get me an extra blanket.", "tatoeba": [4794039, 3826199], "authors": ["Bilmanda", "CK"]}
+{"word": "home-blanket", "indo": "Selama musim dingim aku tidur dengan dua lembar selimut.", "en": "During winter I sleep with two blankets.", "tatoeba": [1063752, 6143], "authors": ["pryo", "Zifre"]}
+{"word": "home-lamp", "indo": "Lampunya mati.", "en": "The light is out.", "tatoeba": [10675180, 279158], "authors": ["HAGNi", "CK"]}
+{"word": "home-lamp", "indo": "Aku butuh sebuah lampu.", "en": "I need a lamp.", "tatoeba": [11228527, 2631910], "authors": ["Pi31415i", "Joseph"]}
+{"word": "home-lamp", "indo": "Lampunya hijau.", "en": "The light is green.", "tatoeba": [13057392, 3170676], "authors": ["Bilmanda", "CK"]}
+{"word": "home-key", "indo": "Kuncinya ketemu.", "en": "I found the keys.", "tatoeba": [7849597, 3823244], "authors": ["dbahasa", "CK"]}
+{"word": "home-key", "indo": "Ini bukan kunciku.", "en": "This isn't my key.", "tatoeba": [9665347, 4132392], "authors": ["HAGNi", "CK"]}
+{"word": "home-key", "indo": "Periksa kunci jawaban.", "en": "Check the answer key.", "tatoeba": [11922482, 10158484], "authors": ["Pacific", "ddnktr"]}
+{"word": "home-plate", "indo": "Piringnya kotor.", "en": "The plate is dirty.", "tatoeba": [12970262, 2730922], "authors": ["HAGNi", "Hybrid"]}
+{"word": "home-plate", "indo": "Piringnya terbuat dari plastik.", "en": "The plate is made of plastic.", "tatoeba": [1503844, 47736], "authors": ["menyo", "CK"]}
+{"word": "home-plate", "indo": "Masih ada makanan di piringmu.", "en": "There's still food on your plate.", "tatoeba": [11247312, 10131699], "authors": ["Pacific", "CK"]}
+{"word": "home-bowl", "indo": "Ambil mangkuk.", "en": "Get a bowl.", "tatoeba": [11916809, 11916790], "authors": ["Pacific", "CK"]}
+{"word": "home-bowl", "indo": "Di mana mangkuknya?", "en": "Where's the bowl?", "tatoeba": [12970269, 12490221], "authors": ["HAGNi", "Miktsoanit"]}
+{"word": "home-bowl", "indo": "Mangkuknya kotor.", "en": "The bowl is dirty.", "tatoeba": [12970261, 12970271], "authors": ["HAGNi", "HAGNi"]}
+{"word": "home-glass", "indo": "Aku akan mengambil beberapa gelas.", "en": "I'll get some glasses.", "tatoeba": [4321275, 29110], "authors": ["Bilmanda", "CK"]}
+{"word": "home-glass", "indo": "Aku mendapatkan sebuah gelas plastik.", "en": "I've got a plastic glass.", "tatoeba": [4134329, 958846], "authors": ["Bilmanda", "FeuDRenais2"]}
+{"word": "home-glass", "indo": "Tom meletakkan gelasnya.", "en": "Tom put down his glass.", "tatoeba": [9665559, 8261438], "authors": ["HAGNi", "CK"]}
+{"word": "home-spoon", "indo": "Masuo dapat membengkokkan sendok.", "en": "Masuo can bend spoons.", "tatoeba": [12729808, 274341], "authors": ["eltohaga", "CN"]}
+{"word": "home-spoon", "indo": "Tom meletakkan sendoknya.", "en": "Tom set down his spoon.", "tatoeba": [3483942, 3483232], "authors": ["lewis", "CK"]}
+{"word": "home-spoon", "indo": "Tom mengaduk kopinya dengan sebuah sendok.", "en": "Tom stirred his coffee with a spoon.", "tatoeba": [3495104, 3494992], "authors": ["lewis", "CK"]}
+{"word": "home-fork", "indo": "Garpunya kecil.", "en": "The fork is small.", "tatoeba": [4407596, 2471214], "authors": ["Bilmanda", "BoriQa"]}
+{"word": "home-fork", "indo": "Ada garpu yang hilang.", "en": "There is a fork missing.", "tatoeba": [11475043, 34390], "authors": ["Pacific", "autuno"]}
+{"word": "home-fork", "indo": "Garpu jatuh dari meja.", "en": "A fork fell off the table.", "tatoeba": [4555977, 34388], "authors": ["dbahasa", "CK"]}
+{"word": "home-soap", "indo": "Aku perlu sabun.", "en": "I need some soap.", "tatoeba": [11899521, 272215], "authors": ["Pacific", "CK"]}
+{"word": "home-soap", "indo": "Tom membeli tiga batang sabun kemarin.", "en": "Tom bought three bars of soap yesterday.", "tatoeba": [11351858, 4730936], "authors": ["Pacific", "CK"]}
+{"word": "home-towel", "indo": "Lipat handuknya.", "en": "Fold the towel.", "tatoeba": [11475168, 9190520], "authors": ["Pacific", "CK"]}
+{"word": "home-towel", "indo": "Handuk ini bersih.", "en": "This towel is clean.", "tatoeba": [10930662, 8529756], "authors": ["joses", "Amastan"]}
+{"word": "home-towel", "indo": "Handuk ini perlu dicuci.", "en": "This towel needs washing.", "tatoeba": [12496977, 8529758], "authors": ["HAGNi", "Amastan"]}
+{"word": "home-toothbrush", "indo": "Tom membeli sikat gigi baru.", "en": "Tom bought himself a new toothbrush.", "tatoeba": [8532933, 5229970], "authors": ["Bilmanda", "CK"]}
+{"word": "school-school", "indo": "Sekolah dimulai pada hari Senin.", "en": "School starts Monday.", "tatoeba": [11512841, 4502294], "authors": ["Pacific", "CK"]}
+{"word": "school-school", "indo": "Di mana sekolahmu?", "en": "Where's your school?", "tatoeba": [13677544, 2883715], "authors": ["HAGNi", "CK"]}
+{"word": "school-school", "indo": "Sekolah mulai Senin depan.", "en": "School starts next Monday.", "tatoeba": [1046605, 21522], "authors": ["ajid", "CK"]}
+{"word": "school-teacher", "indo": "Siapa gurumu?", "en": "Who's your teacher?", "tatoeba": [4321252, 931492], "authors": ["Bilmanda", "CM"]}
+{"word": "school-teacher", "indo": "Saya seorang guru.", "en": "I'm a teacher.", "tatoeba": [12297723, 256929], "authors": ["HAGNi", "CK"]}
+{"word": "school-teacher", "indo": "Kamu seorang guru.", "en": "You're a teacher.", "tatoeba": [12747630, 2968334], "authors": ["HAGNi", "shekitten"]}
+{"word": "school-book", "indo": "Bacalah buku!", "en": "Read books.", "tatoeba": [13704448, 8784281], "authors": ["HAGNi", "jimkillock"]}
+{"word": "school-book", "indo": "Dimana bukunya?", "en": "Where's the book?", "tatoeba": [5132781, 12228439], "authors": ["nasirusman", "Pacific"]}
+{"word": "school-book", "indo": "Buku itu putih.", "en": "The book's white.", "tatoeba": [10000223, 954997], "authors": ["HAGNi", "CM"]}
+{"word": "school-pencil", "indo": "Ini pensil.", "en": "It's a pencil.", "tatoeba": [13875772, 8200355], "authors": ["HAGNi", "josivangoncalves"]}
+{"word": "school-pencil", "indo": "Pensil siapa ini?", "en": "Whose pencil is this?", "tatoeba": [3963651, 55521], "authors": ["orion17", "CK"]}
+{"word": "school-pencil", "indo": "Apakah ini pensil Anda?", "en": "Is this your pencil?", "tatoeba": [11226945, 1764749], "authors": ["Pi31415i", "CK"]}
+{"word": "school-pen", "indo": "Ini pulpen.", "en": "This is a pen.", "tatoeba": [3362964, 55842], "authors": ["dbahasa", "CK"]}
+{"word": "school-pen", "indo": "Di mana pulpenku?", "en": "Where is my pen?", "tatoeba": [7248490, 7094601], "authors": ["purichan", "robbieheslop"]}
+{"word": "school-pen", "indo": "Pulpen ini tidak bekerja.", "en": "This pen doesn't work.", "tatoeba": [12466857, 4984647], "authors": ["HAGNi", "mailohilohi"]}
+{"word": "school-eraser", "indo": "Di mana penghapusnya?", "en": "Where's the eraser?", "tatoeba": [12895618, 10511431], "authors": ["HAGNi", "Adelpa"]}
+{"word": "school-bag", "indo": "Ini dia tasmu.", "en": "Here's your bag.", "tatoeba": [4321246, 1079123], "authors": ["Bilmanda", "keira_n"]}
+{"word": "school-bag", "indo": "Tasmu terbuka lo.", "en": "Your bag's open.", "tatoeba": [5871030, 3327118], "authors": ["Bilmanda", "CK"]}
+{"word": "school-bag", "indo": "Bawakan tas itu.", "en": "Bring the bag.", "tatoeba": [9124841, 8622659], "authors": ["henrywijaya001", "Amastan"]}
+{"word": "school-paper", "indo": "Ini merupakan kertas.", "en": "It's paper.", "tatoeba": [12093492, 12093334], "authors": ["fira242", "CK"]}
+{"word": "school-paper", "indo": "Gunting, batu, kertas.", "en": "Rock, paper, scissors.", "tatoeba": [11683884, 415516], "authors": ["Pacific", "blay_paul"]}
+{"word": "school-paper", "indo": "Kertas menyerap air.", "en": "Paper absorbs water.", "tatoeba": [12201550, 9044822], "authors": ["Pacific", "Amastan"]}
+{"word": "school-scissors", "indo": "Gunting, batu, kertas.", "en": "Rock, paper, scissors.", "tatoeba": [11683884, 415516], "authors": ["Pacific", "blay_paul"]}
+{"word": "school-scissors", "indo": "Di mana guntingku?", "en": "Where are my scissors?", "tatoeba": [11084736, 8345280], "authors": ["HAGNi", "deniko"]}
+{"word": "school-scissors", "indo": "Boleh pinjam gunting?", "en": "Can I borrow your scissors?", "tatoeba": [3864899, 35466], "authors": ["orion17", "CK"]}
+{"word": "clothes-shirt", "indo": "Tom menyetrika bajunya.", "en": "Tom ironed his shirt.", "tatoeba": [4292993, 1025207], "authors": ["Bilmanda", "CK"]}
+{"word": "clothes-shirt", "indo": "Kancingkan bajumu.", "en": "Button up your shirt.", "tatoeba": [5838138, 2890976], "authors": ["Bilmanda", "CK"]}
+{"word": "clothes-shirt", "indo": "Lihat bajumu!", "en": "Look at your clothes!", "tatoeba": [10567226, 2653185], "authors": ["HAGNi", "Hybrid"]}
+{"word": "clothes-pants", "indo": "Kau merobekkan celanamu.", "en": "You tore your pants.", "tatoeba": [4766851, 3342801], "authors": ["Bilmanda", "CK"]}
+{"word": "clothes-pants", "indo": "Dia memakai celana merah.", "en": "He wore red pants.", "tatoeba": [11239862, 300587], "authors": ["Pacific", "CK"]}
+{"word": "clothes-pants", "indo": "Celana itu terlalu besar.", "en": "Those pants are too big.", "tatoeba": [13914713, 2310419], "authors": ["HAGNi", "CK"]}
+{"word": "clothes-skirt", "indo": "Dia menyetrika sebuah rok.", "en": "She ironed a skirt.", "tatoeba": [4311805, 2879002], "authors": ["Bilmanda", "Amastan"]}
+{"word": "clothes-skirt", "indo": "Roknya berwarna hijau.", "en": "The skirt is green.", "tatoeba": [11328023, 1331556], "authors": ["Pacific", "CK"]}
+{"word": "clothes-skirt", "indo": "Rok ini murah.", "en": "This skirt is cheap.", "tatoeba": [12062292, 8771126], "authors": ["Pacific", "shekitten"]}
+{"word": "clothes-hat", "indo": "Tom kehilangan topinya.", "en": "Tom lost his hat.", "tatoeba": [3478063, 3477798], "authors": ["lewis", "CK"]}
+{"word": "clothes-hat", "indo": "Topi itu milikku.", "en": "That hat is mine.", "tatoeba": [11742433, 10247722], "authors": ["Pacific", "ddnktr"]}
+{"word": "clothes-hat", "indo": "Dia membeli topi.", "en": "He bought a hat.", "tatoeba": [12139204, 288289], "authors": ["Pacific", "CK"]}
+{"word": "clothes-shoe", "indo": "Siapa yang menciptakan sepatu?", "en": "Who invented shoes?", "tatoeba": [12133225, 8950545], "authors": ["HAGNi", "DJ_Saidez"]}
+{"word": "clothes-shoe", "indo": "Sepatumu ada di sini.", "en": "Your shoes are here.", "tatoeba": [751401, 17265], "authors": ["frogprincess", "adjusting"]}
+{"word": "clothes-shoe", "indo": "Sepatumu belum terikat.", "en": "Your shoes are untied.", "tatoeba": [2816678, 562573], "authors": ["deel", "CK"]}
+{"word": "clothes-sock", "indo": "Lepas kaus kakimu.", "en": "Take off your socks.", "tatoeba": [4321254, 50756], "authors": ["Bilmanda", "CK"]}
+{"word": "clothes-sock", "indo": "Aku mencuci kaus kakiku.", "en": "I wash my socks.", "tatoeba": [9942451, 437148], "authors": ["HAGNi", "lukaszpp"]}
+{"word": "clothes-sock", "indo": "Kaus kakinya berwarna ungu.", "en": "His socks are purple.", "tatoeba": [11944378, 435114], "authors": ["Pacific", "lukaszpp"]}
+{"word": "clothes-jacket", "indo": "Mana jaketmu?", "en": "Where's your jacket?", "tatoeba": [5832026, 2254685], "authors": ["Bilmanda", "CK"]}
+{"word": "clothes-jacket", "indo": "Di mana jaketmu?", "en": "Where is your jacket?", "tatoeba": [5832024, 3079084], "authors": ["Bilmanda", "CK"]}
+{"word": "clothes-jacket", "indo": "Itu jaket yang bagus.", "en": "That's a nice jacket.", "tatoeba": [13051412, 3594059], "authors": ["Bilmanda", "CK"]}
+{"word": "clothes-umbrella", "indo": "Di mana payung Tom?", "en": "Where's Tom's umbrella?", "tatoeba": [13917787, 2885088], "authors": ["HAGNi", "CK"]}
+{"word": "clothes-umbrella", "indo": "Ini payung milik siapa?", "en": "Whose umbrella is this?", "tatoeba": [5891481, 55519], "authors": ["Bilmanda", "CK"]}
+{"word": "clothes-umbrella", "indo": "Kamu kehilangan payungmu.", "en": "You've lost your umbrella.", "tatoeba": [10020044, 2570808], "authors": ["HAGNi", "hesaplarinkrali"]}
+{"word": "clothes-glasses", "indo": "Saya memakai kacamata.", "en": "I wear glasses.", "tatoeba": [3495114, 3494944], "authors": ["lewis", "_undertoad"]}
+{"word": "clothes-glasses", "indo": "Tracy kehilangan kacamatanya.", "en": "Tracy lost her glasses.", "tatoeba": [4626328, 36880], "authors": ["Bilmanda", "CN"]}
+{"word": "clothes-glasses", "indo": "Mereka kehilangan kacamata mereka.", "en": "They lost their glasses.", "tatoeba": [10676417, 7476764], "authors": ["HAGNi", "CH"]}
+{"word": "toys-ball", "indo": "Lempar bolanya.", "en": "Throw the ball.", "tatoeba": [11236914, 6713621], "authors": ["Pacific", "Eccles17"]}
+{"word": "toys-ball", "indo": "Tendang bolanya.", "en": "Kick the ball.", "tatoeba": [11461900, 8916338], "authors": ["Pacific", "CK"]}
+{"word": "toys-ball", "indo": "Tangkap bolanya.", "en": "Catch the ball.", "tatoeba": [11475166, 1621651], "authors": ["Pacific", "Spamster"]}
+{"word": "toys-doll", "indo": "Boneka itu seram.", "en": "That doll is scary.", "tatoeba": [7248632, 5409036], "authors": ["purichan", "giiraffen"]}
+{"word": "toys-doll", "indo": "Aku mau boneka itu!", "en": "I want that doll!", "tatoeba": [10644322, 6033949], "authors": ["HAGNi", "mailohilohi"]}
+{"word": "toys-doll", "indo": "Mary memeluk bonekanya.", "en": "Mary hugged her doll.", "tatoeba": [11263819, 1898338], "authors": ["Pacific", "CK"]}
+{"word": "toys-toy", "indo": "Aku mau mainan.", "en": "I want toys.", "tatoeba": [11884717, 11884711], "authors": ["Pacific", "CK"]}
+{"word": "toys-toy", "indo": "Anak-anak bermain dengan mainan", "en": "Children play with toys.", "tatoeba": [3960189, 245726], "authors": ["diosundoro", "CK"]}
+{"word": "toys-toy", "indo": "Pabrik itu memproduksi mainan.", "en": "The factory manufactures toys.", "tatoeba": [11246673, 48003], "authors": ["Pacific", "Dejo"]}
+{"word": "toys-balloon", "indo": "Balonnya akan meletus.", "en": "The balloon will burst.", "tatoeba": [11816882, 680454], "authors": ["HAGNi", "Source_VOA"]}
+{"word": "toys-kite", "indo": "Ayo menerbangkan layang-layang.", "en": "Let's fly kites.", "tatoeba": [10005799, 276074], "authors": ["HAGNi", "CK"]}
+{"word": "toys-kite", "indo": "Tom membuat sebuah layang-layang.", "en": "Tom built a kite.", "tatoeba": [10063952, 7023513], "authors": ["HAGNi", "Hybrid"]}
+{"word": "toys-kite", "indo": "Dia memasang benang pada layang-layang.", "en": "He attached the string to the kite.", "tatoeba": [10516711, 8452035], "authors": ["HAGNi", "ET"]}
+{"word": "toys-robot", "indo": "Aku robot.", "en": "I am a robot.", "tatoeba": [10078741, 10051939], "authors": ["HAGNi", "espamatics"]}
+{"word": "toys-robot", "indo": "Aku bukan robot.", "en": "I'm not a robot.", "tatoeba": [11946000, 4567809], "authors": ["Pacific", "Hybrid"]}
+{"word": "vehicles-car", "indo": "Mobil!", "en": "Car!", "tatoeba": [12167570, 7681771], "authors": ["Pacific", "ouitroisheures19"]}
+{"word": "vehicles-car", "indo": "Mobilku mana?", "en": "Where's my car?", "tatoeba": [4304613, 1886602], "authors": ["Bilmanda", "CK"]}
+{"word": "vehicles-car", "indo": "Hentikan mobilnya.", "en": "Stop the car.", "tatoeba": [7061959, 1860591], "authors": ["purichan", "CK"]}
+{"word": "vehicles-bicycle", "indo": "Dia memiliki sebuah sepeda.", "en": "He has a bicycle.", "tatoeba": [1032369, 288172], "authors": ["ajid", "mamat"]}
+{"word": "vehicles-bicycle", "indo": "Sepeda siapa ini?", "en": "Whose bicycle is this?", "tatoeba": [3897749, 55517], "authors": ["orion17", "CK"]}
+{"word": "vehicles-bicycle", "indo": "Ken menginginkan sebuah sepeda.", "en": "Ken wants a bicycle.", "tatoeba": [4207952, 62462], "authors": ["Bilmanda", "CN"]}
+{"word": "vehicles-motorcycle", "indo": "Aku rasa ini sepeda motor Tom.", "en": "I think it's Tom's motorcycle.", "tatoeba": [13678329, 2407958], "authors": ["HAGNi", "CK"]}
+{"word": "vehicles-motorcycle", "indo": "Nenekku bisa mengendarai motor.", "en": "My grandmother can ride a motorcycle.", "tatoeba": [12041806, 251361], "authors": ["HAGNi", "CK"]}
+{"word": "vehicles-motorcycle", "indo": "Dia kembali menaiki sepeda motornya.", "en": "She got back on her motorcycle.", "tatoeba": [13692003, 7387923], "authors": ["HAGNi", "CH"]}
+{"word": "vehicles-bus", "indo": "Di mana halte busnya?", "en": "Where's the bus stop?", "tatoeba": [4453069, 35234], "authors": ["Bilmanda", "CK"]}
+{"word": "vehicles-bus", "indo": "Dia datang dengan bus.", "en": "He came by bus.", "tatoeba": [5230955, 35399], "authors": ["Bilmanda", "CK"]}
+{"word": "vehicles-bus", "indo": "Salju menyelimuti bis itu.", "en": "Snow covered the bus.", "tatoeba": [11472231, 272534], "authors": ["dbahasa", "CM"]}
+{"word": "vehicles-truck", "indo": "Kami pengemudi truk.", "en": "We're truck drivers.", "tatoeba": [11470294, 9270935], "authors": ["dbahasa", "CK"]}
+{"word": "vehicles-truck", "indo": "Yanni menstarter truknya.", "en": "Yanni started his truck.", "tatoeba": [10719254, 9289444], "authors": ["HAGNi", "Amastan"]}
+{"word": "vehicles-truck", "indo": "Ia membawa truknya ke Dallas.", "en": "He drove the truck to Dallas.", "tatoeba": [4568622, 291693], "authors": ["Bilmanda", "CK"]}
+{"word": "vehicles-train", "indo": "Dia suka kereta api.", "en": "He loves trains.", "tatoeba": [10027521, 489677], "authors": ["HAGNi", "CK"]}
+{"word": "vehicles-train", "indo": "Stasiun kereta ada di mana?", "en": "Where's the train station?", "tatoeba": [1106225, 4048962], "authors": ["Archangelix", "CK"]}
+{"word": "vehicles-train", "indo": "Keretanya di sini.", "en": "The train is here.", "tatoeba": [3508138, 1792265], "authors": ["orion17", "acorn"]}
+{"word": "vehicles-airplane", "indo": "Pesawat terbang di atas kita.", "en": "Airplanes fly above us.", "tatoeba": [10873110, 5988885], "authors": ["Sna", "astru"]}
+{"word": "vehicles-airplane", "indo": "Pesawat itu mendarat di Narita.", "en": "The plane landed at Narita.", "tatoeba": [1021193, 318082], "authors": ["medduki", "CN"]}
+{"word": "vehicles-airplane", "indo": "Pesawat itu menyimpang dari jalur.", "en": "The plane wandered off course.", "tatoeba": [3878541, 3877878], "authors": ["Bilmanda", "Amastan"]}
+{"word": "vehicles-boat", "indo": "Kami berlayar ke hilir sungai dengan perahu.", "en": "We traveled downstream by boat.", "tatoeba": [13671095, 13669859], "authors": ["HAGNi", "carlosalberto"]}
+{"word": "vehicles-ship", "indo": "Ini kapalku.", "en": "It's my ship.", "tatoeba": [2762389, 2762061], "authors": ["Bilmanda", "verdulo"]}
+{"word": "vehicles-ship", "indo": "Kapal itu mulai berlayar.", "en": "The ship set sail.", "tatoeba": [11224432, 45711], "authors": ["Pacific", "CM"]}
+{"word": "vehicles-ship", "indo": "Kru kapalnya sekarang lengkap.", "en": "The ship's crew is now complete.", "tatoeba": [5127509, 2268511], "authors": ["Bilmanda", "_undertoad"]}
+{"word": "nature-sun", "indo": "Mataharinya mulai terbenam.", "en": "The sun is setting.", "tatoeba": [4187464, 1898191], "authors": ["Bilmanda", "CK"]}
+{"word": "nature-sun", "indo": "Matahari itu besar.", "en": "The sun is big.", "tatoeba": [11872040, 1120802], "authors": ["Pacific", "cntrational"]}
+{"word": "nature-sun", "indo": "Matahari telah muncul.", "en": "The sun has appeared.", "tatoeba": [11995488, 11995138], "authors": ["Pacific", "LdjuherTaqvaylit"]}
+{"word": "nature-moon", "indo": "Bulannya terang.", "en": "The moon is bright.", "tatoeba": [13702756, 1779858], "authors": ["HAGNi", "Spamster"]}
+{"word": "nature-moon", "indo": "Neptunus memiliki tiga belas bulan yang diketahui.", "en": "Neptune has thirteen known moons.", "tatoeba": [10002369, 3957434], "authors": ["HAGNi", "Hybrid"]}
+{"word": "nature-moon", "indo": "Kami mendarat di bulan.", "en": "We landed on the moon.", "tatoeba": [12602398, 11817491], "authors": ["Pacific", "ddnktr"]}
+{"word": "nature-star", "indo": "Aku seorang bintang.", "en": "I'm a star.", "tatoeba": [11178096, 11178089], "authors": ["HAGNi", "CK"]}
+{"word": "nature-star", "indo": "Antares adalah sebuah bintang merah.", "en": "Antares is a red star.", "tatoeba": [8864744, 1651199], "authors": ["HAGNi", "marcelostockle"]}
+{"word": "nature-star", "indo": "Matahari adalah bintang.", "en": "The sun is a star.", "tatoeba": [11276202, 2300598], "authors": ["Pacific", "Hybrid"]}
+{"word": "nature-sky", "indo": "Langit tampaknya marah.", "en": "The sky looks angry.", "tatoeba": [1032367, 18143], "authors": ["pryo", "Zifre"]}
+{"word": "nature-sky", "indo": "Langit berwarna biru.", "en": "The sky is blue.", "tatoeba": [4555924, 18275], "authors": ["dbahasa", "CK"]}
+{"word": "nature-sky", "indo": "Saya melihat langit.", "en": "I see the sky.", "tatoeba": [4989831, 4980814], "authors": ["ciscas", "Discipulus"]}
+{"word": "nature-cloud", "indo": "Ada awan.", "en": "There are clouds.", "tatoeba": [12320350, 12319612], "authors": ["Pacific", "menaud"]}
+{"word": "nature-cloud", "indo": "Pesawat itu terbang menembus awan.", "en": "The plane flies through clouds.", "tatoeba": [11180291, 11478063], "authors": ["HAGNi", "dbahasa"]}
+{"word": "nature-cloud", "indo": "Tidak ada awan di langit.", "en": "There are no clouds in the sky.", "tatoeba": [11474989, 425820], "authors": ["Pacific", "CK"]}
+{"word": "nature-rain", "indo": "Mungkin akan turun hujan.", "en": "It may rain.", "tatoeba": [4410680, 26887], "authors": ["Bilmanda", "CK"]}
+{"word": "nature-rain", "indo": "Kemungkinan hujan akan turun.", "en": "It'll probably rain.", "tatoeba": [4410681, 1263635], "authors": ["Bilmanda", "xellugis"]}
+{"word": "nature-rain", "indo": "Kami butuh hujan.", "en": "We need rain.", "tatoeba": [11228472, 1872073], "authors": ["Pi31415i", "Eldad"]}
+{"word": "nature-rainbow", "indo": "Pernahkah kamu melihat pelangi?", "en": "Have you ever seen a rainbow?", "tatoeba": [12730056, 6545241], "authors": ["HAGNi", "Hybrid"]}
+{"word": "nature-rainbow", "indo": "Hei, lihat! Lihat! Ada pelangi besar!", "en": "Hey, look! Look! There's a massive rainbow!", "tatoeba": [12319833, 12190297], "authors": ["HAGNi", "sundown"]}
+{"word": "nature-wind", "indo": "Sebuah angin kencang berhembus kemarin.", "en": "A strong wind blew yesterday.", "tatoeba": [4314756, 244513], "authors": ["Bilmanda", "\\N"]}
+{"word": "nature-wind", "indo": "Sebuah angin kencang berhembus.", "en": "A strong wind was blowing.", "tatoeba": [4380623, 19225], "authors": ["Bilmanda", "CK"]}
+{"word": "nature-wind", "indo": "Angin sedang berhembus dari utara.", "en": "The wind is blowing from the north.", "tatoeba": [4027247, 319712], "authors": ["Bilmanda", "CK"]}
+{"word": "nature-sea", "indo": "Rumahku menghadap laut.", "en": "My house faces the sea.", "tatoeba": [331379, 250545], "authors": ["umarsaid", "CK"]}
+{"word": "nature-sea", "indo": "Jepang dikelilingi laut.", "en": "Japan is surrounded by sea.", "tatoeba": [1324921, 281509], "authors": ["umarsaid", "Lumi"]}
+{"word": "nature-sea", "indo": "Bill tinggal di dekat laut.", "en": "Bill lives near the sea.", "tatoeba": [4449915, 34521], "authors": ["Bilmanda", "CN"]}
+{"word": "nature-beach", "indo": "Pantainya ada di sebelah mana?", "en": "Which way is the beach?", "tatoeba": [4398764, 22175], "authors": ["Bilmanda", "CK"]}
+{"word": "nature-beach", "indo": "Mereka pergi ke pantai.", "en": "They went to the beach.", "tatoeba": [4398765, 22177], "authors": ["Bilmanda", "CK"]}
+{"word": "nature-beach", "indo": "Ayo kita pergi ke pantai!", "en": "Let's go to the beach!", "tatoeba": [4449991, 1619774], "authors": ["Bilmanda", "Spamster"]}
+{"word": "nature-mountain", "indo": "Aku di gunung.", "en": "I was in the mountains.", "tatoeba": [3807520, 1290], "authors": ["orion17", "CK"]}
+{"word": "nature-mountain", "indo": "Dia menghilang di balik gunung.", "en": "She disappeared behind the mountain.", "tatoeba": [11296845, 11296846], "authors": ["HAGNi", "HAGNi"]}
+{"word": "nature-mountain", "indo": "Ada salju di gunung itu.", "en": "There is snow on the mountain.", "tatoeba": [11239905, 1562150], "authors": ["Pacific", "CM"]}
+{"word": "nature-river", "indo": "Sungai itu lebar.", "en": "The river is wide.", "tatoeba": [11236912, 45748], "authors": ["Pacific", "CK"]}
+{"word": "nature-river", "indo": "Sungai itu dalam.", "en": "The river is deep.", "tatoeba": [11475120, 8907943], "authors": ["Pacific", "LeeSooHa"]}
+{"word": "nature-river", "indo": "Apa sungai terpanjang di Jepang?", "en": "What's Japan's longest river?", "tatoeba": [13705757, 5622716], "authors": ["HAGNi", "davidb"]}
+{"word": "nature-tree", "indo": "Monyet memanjat pohon.", "en": "Monkeys climb trees.", "tatoeba": [11474993, 25868], "authors": ["Pacific", "CK"]}
+{"word": "nature-tree", "indo": "Pohon itu tumbang.", "en": "The tree falls.", "tatoeba": [12033199, 6381166], "authors": ["HAGNi", "panglossa"]}
+{"word": "nature-tree", "indo": "Mereka menanam pohon apel.", "en": "They planted apple trees.", "tatoeba": [11251697, 2638642], "authors": ["Pacific", "Hybrid"]}
+{"word": "nature-flower", "indo": "Bunga.", "en": "Flower.", "tatoeba": [14044821, 14023899], "authors": ["fadhil_riyanto", "LeviHighway"]}
+{"word": "nature-flower", "indo": "Bunga apa itu?", "en": "What's that flower?", "tatoeba": [11086242, 68518], "authors": ["HAGNi", "CK"]}
+{"word": "nature-flower", "indo": "Bunga ini berwarna merah muda.", "en": "This flower is pink.", "tatoeba": [11180244, 7327845], "authors": ["HAGNi", "MarijnKp"]}
+{"word": "nature-leaf", "indo": "Ada daun di rambutmu.", "en": "You have a leaf in your hair.", "tatoeba": [11209547, 6377472], "authors": ["Pacific", "Hybrid"]}
+{"word": "nature-stone", "indo": "Jangan melempar batu.", "en": "Don't throw stones.", "tatoeba": [4515584, 272226], "authors": ["Bilmanda", "CK"]}
+{"word": "nature-stone", "indo": "Gunting, batu, kertas.", "en": "Rock, paper, scissors.", "tatoeba": [11683884, 415516], "authors": ["Pacific", "blay_paul"]}
+{"word": "nature-stone", "indo": "Hati-hatilah terhadap longsoran batu.", "en": "Look out for rock slides.", "tatoeba": [4381892, 20782], "authors": ["Bilmanda", "fcbond"]}
+{"word": "feelings-happy", "indo": "Saya senang.", "en": "I'm happy.", "tatoeba": [11475044, 1872056], "authors": ["Pacific", "Eldad"]}
+{"word": "feelings-happy", "indo": "Kami semua bahagia.", "en": "We're all happy.", "tatoeba": [397133, 931430], "authors": ["arminhs", "Shiawase"]}
+{"word": "feelings-happy", "indo": "Jane terlihat bahagia.", "en": "Jane looks happy.", "tatoeba": [2621516, 53761], "authors": ["orion17", "CN"]}
+{"word": "feelings-sad", "indo": "Sedih.", "en": "Sad.", "tatoeba": [7024395, 4468677], "authors": ["purichan", "dogcoll"]}
+{"word": "feelings-sad", "indo": "Saya sedih.", "en": "I'm sad.", "tatoeba": [3463052, 317741], "authors": ["dbahasa", "CK"]}
+{"word": "feelings-sad", "indo": "Apakah kamu sedih?", "en": "Are you sad?", "tatoeba": [11226946, 1755584], "authors": ["Pi31415i", "Betsemes"]}
+{"word": "feelings-angry", "indo": "Jangan marah.", "en": "Don't get angry.", "tatoeba": [7850507, 319858], "authors": ["dbahasa", "CK"]}
+{"word": "feelings-angry", "indo": "Aku sangat marah.", "en": "I'm very angry.", "tatoeba": [10593417, 2248289], "authors": ["HAGNi", "CK"]}
+{"word": "feelings-angry", "indo": "Tom terlihat marah.", "en": "Tom looks angry.", "tatoeba": [11228496, 1868055], "authors": ["Pi31415i", "CK"]}
+{"word": "feelings-scared", "indo": "Aku takut.", "en": "I'm scared.", "tatoeba": [8945916, 1111871], "authors": ["ngimoel", "Scott"]}
+{"word": "feelings-scared", "indo": "Tom takut.", "en": "Tom's scared.", "tatoeba": [11342271, 2107588], "authors": ["Pacific", "CK"]}
+{"word": "feelings-scared", "indo": "Kamu tidak takut?", "en": "Aren't you scared?", "tatoeba": [7024463, 1635395], "authors": ["purichan", "Amastan"]}
+{"word": "feelings-hungry", "indo": "Lapar?", "en": "Hungry?", "tatoeba": [4556787, 457629], "authors": ["dbahasa", "FeuDRenais"]}
+{"word": "feelings-hungry", "indo": "Saya lapar.", "en": "I'm hungry.", "tatoeba": [1022580, 1839531], "authors": ["ajid", "CK"]}
+{"word": "feelings-hungry", "indo": "Aku lapar!", "en": "I'm hungry!", "tatoeba": [4568442, 404096], "authors": ["Bilmanda", "CK"]}
+{"word": "feelings-thirsty", "indo": "Aku haus.", "en": "I'm thirsty.", "tatoeba": [3804906, 1814], "authors": ["orion17", "CK"]}
+{"word": "feelings-thirsty", "indo": "Tom haus.", "en": "Tom's thirsty.", "tatoeba": [10799134, 2107622], "authors": ["HAGNi", "CK"]}
+{"word": "feelings-thirsty", "indo": "Mereka haus.", "en": "They're thirsty.", "tatoeba": [11863409, 9442054], "authors": ["Pacific", "CK"]}
+{"word": "feelings-tired", "indo": "Aku lelah.", "en": "I'm tired.", "tatoeba": [7061845, 1705], "authors": ["purichan", "brauliobezerra"]}
+{"word": "feelings-tired", "indo": "Aku capek!", "en": "I'm tired!", "tatoeba": [7846653, 533884], "authors": ["Bilmanda", "tomkun01"]}
+{"word": "feelings-tired", "indo": "Kamu lelah.", "en": "You're tired.", "tatoeba": [7849055, 2203462], "authors": ["dbahasa", "CK"]}
+{"word": "feelings-sick", "indo": "Dia sakit.", "en": "She's sick.", "tatoeba": [11260567, 6586912], "authors": ["Pacific", "Eccles17"]}
+{"word": "feelings-sick", "indo": "Kamu sakit!", "en": "You're sick!", "tatoeba": [12780577, 34756], "authors": ["HAGNi", "CM"]}
+{"word": "feelings-sick", "indo": "Aku sakit.", "en": "I'm ill.", "tatoeba": [13986954, 448236], "authors": ["HAGNi", "CK"]}
+{"word": "opposites-big", "indo": "Aku besar.", "en": "I'm big.", "tatoeba": [11583245, 1349767], "authors": ["Pacific", "marcelostockle"]}
+{"word": "opposites-big", "indo": "Ini besar.", "en": "This is big.", "tatoeba": [5250787, 2233660], "authors": ["Bilmanda", "CK"]}
+{"word": "opposites-big", "indo": "Besar banget!", "en": "It's so big!", "tatoeba": [11926427, 707129], "authors": ["Pacific", "papabear"]}
+{"word": "opposites-small", "indo": "Ini adalah dunia kecil.", "en": "It's a small world.", "tatoeba": [2475543, 271093], "authors": ["menyo", "CK"]}
+{"word": "opposites-small", "indo": "Buku itu kecil.", "en": "That book is small.", "tatoeba": [3363067, 633939], "authors": ["dbahasa", "blay_paul"]}
+{"word": "opposites-small", "indo": "Garpunya kecil.", "en": "The fork is small.", "tatoeba": [4407596, 2471214], "authors": ["Bilmanda", "BoriQa"]}
+{"word": "opposites-hot", "indo": "Cuacanya panas.", "en": "It's hot.", "tatoeba": [11475156, 423405], "authors": ["Pacific", "cristina_fulginiti"]}
+{"word": "opposites-hot", "indo": "Hari ini panas.", "en": "It's hot today.", "tatoeba": [7026226, 242881], "authors": ["purichan", "CK"]}
+{"word": "opposites-hot", "indo": "Di luar panas.", "en": "It's hot outside.", "tatoeba": [10653924, 9741408], "authors": ["HAGNi", "DJ_Saidez"]}
+{"word": "opposites-cold", "indo": "Dingin.", "en": "It's cold.", "tatoeba": [3804905, 1813], "authors": ["orion17", "CK"]}
+{"word": "opposites-cold", "indo": "Ini dingin.", "en": "This is cold.", "tatoeba": [11815338, 463300], "authors": ["Pacific", "lukaszpp"]}
+{"word": "opposites-cold", "indo": "Musim dingin itu dingin.", "en": "Winter is cold.", "tatoeba": [11815339, 9725716], "authors": ["Pacific", "DJ_Saidez"]}
+{"word": "opposites-long", "indo": "Kelinci punya telinga yang panjang.", "en": "Rabbits have long ears.", "tatoeba": [4556332, 528286], "authors": ["dbahasa", "fanty"]}
+{"word": "opposites-long", "indo": "Kata sandinya panjang.", "en": "The password is long.", "tatoeba": [5766122, 2002579], "authors": ["orion17", "bichodebola"]}
+{"word": "opposites-long", "indo": "Serigala memiliki ekor yang panjang.", "en": "Wolves have long tails.", "tatoeba": [11229289, 7669446], "authors": ["HAGNi", "karloelkebekio"]}
+{"word": "opposites-short", "indo": "Tom pendek.", "en": "Tom is short.", "tatoeba": [11922093, 1024873], "authors": ["Pacific", "CK"]}
+{"word": "opposites-short", "indo": "Saya menjadi pendek.", "en": "I am getting short!", "tatoeba": [2789244, 1725392], "authors": ["deel", "Amastan"]}
+{"word": "opposites-short", "indo": "Kata sandinya pendek.", "en": "The password is short.", "tatoeba": [13578843, 2002581], "authors": ["HAGNi", "bichodebola"]}
+{"word": "opposites-tall", "indo": "Seberapa tinggi kamu?", "en": "How tall are you?", "tatoeba": [751524, 16472], "authors": ["frogprincess", "xtofu80"]}
+{"word": "opposites-tall", "indo": "Ayahmu tinggi besar.", "en": "Your father is tall.", "tatoeba": [4556188, 70957], "authors": ["dbahasa", "CK"]}
+{"word": "opposites-tall", "indo": "Ombaknya tinggi.", "en": "The waves are high.", "tatoeba": [7061847, 282339], "authors": ["purichan", "CK"]}
+{"word": "opposites-fast", "indo": "Cepat!", "en": "Quick!", "tatoeba": [4556841, 1806425], "authors": ["dbahasa", "Ameer"]}
+{"word": "opposites-fast", "indo": "Cepatnya!", "en": "So quick!", "tatoeba": [4556927, 24952], "authors": ["dbahasa", "Shadd"]}
+{"word": "opposites-fast", "indo": "Tom cepat.", "en": "Tom's fast.", "tatoeba": [11924732, 2107509], "authors": ["Pacific", "CK"]}
+{"word": "opposites-slow", "indo": "Itu sangat lambat.", "en": "It's so slow.", "tatoeba": [11348591, 2249277], "authors": ["Pacific", "CK"]}
+{"word": "opposites-slow", "indo": "Kamu terlalu lambat.", "en": "You're too slow.", "tatoeba": [12201734, 2213919], "authors": ["Pacific", "Hybrid"]}
+{"word": "opposites-slow", "indo": "Koneksi internetku lambat.", "en": "My Internet connection is slow.", "tatoeba": [10449834, 3093806], "authors": ["HAGNi", "Hybrid"]}
+{"word": "opposites-new", "indo": "Kamu orang baru?", "en": "Are you new?", "tatoeba": [1800297, 429820], "authors": ["menyo", "CM"]}
+{"word": "opposites-new", "indo": "Selamat tahun baru.", "en": "Happy New Year!", "tatoeba": [3362873, 361350], "authors": ["dbahasa", "blay_paul"]}
+{"word": "opposites-new", "indo": "Tahun baru segera tiba.", "en": "New Year's arriving.", "tatoeba": [10568790, 4068903], "authors": ["HAGNi", "mervert1"]}
+{"word": "opposites-clean", "indo": "Aku bersih.", "en": "I'm clean.", "tatoeba": [9648732, 2202653], "authors": ["HAGNi", "CK"]}
+{"word": "opposites-clean", "indo": "Jaga tanganmu tetap bersih.", "en": "Keep your hands clean.", "tatoeba": [2789254, 66074], "authors": ["deel", "CK"]}
+{"word": "opposites-clean", "indo": "Apakah tanganmu sudah bersih?", "en": "Are your hands clean?", "tatoeba": [4141056, 17076], "authors": ["Bilmanda", "CK"]}
+{"word": "opposites-dirty", "indo": "Sepatu Mary kotor.", "en": "Mary's shoes are dirty.", "tatoeba": [4645583, 1397712], "authors": ["Bilmanda", "Spamster"]}
+{"word": "opposites-dirty", "indo": "Rumahku kotor.", "en": "My house is dirty.", "tatoeba": [5819792, 2632518], "authors": ["Bilmanda", "CK"]}
+{"word": "opposites-dirty", "indo": "Handuk-handuk itu kotor.", "en": "The towels are dirty.", "tatoeba": [9671808, 273375], "authors": ["HAGNi", "CK"]}
+{"word": "actions-eat", "indo": "Makan pelan-pelan.", "en": "Eat slowly.", "tatoeba": [4642838, 1495917], "authors": ["dbahasa", "CK"]}
+{"word": "actions-eat", "indo": "Jangan makan!", "en": "Don't eat!", "tatoeba": [7024399, 5072694], "authors": ["purichan", "CarpeLanam"]}
+{"word": "actions-eat", "indo": "Ayo makan!", "en": "Let's eat!", "tatoeba": [13711242, 13711103], "authors": ["HAGNi", "rul"]}
+{"word": "actions-drink", "indo": "Minum air.", "en": "Drink water.", "tatoeba": [7849722, 6746662], "authors": ["dbahasa", "swolesuki"]}
+{"word": "actions-drink", "indo": "Minum ini.", "en": "Drink this.", "tatoeba": [12828452, 7422789], "authors": ["HAGNi", "CK"]}
+{"word": "actions-drink", "indo": "Aku minum air.", "en": "I drink water.", "tatoeba": [2763119, 7932256], "authors": ["Bilmanda", "Seael"]}
+{"word": "actions-sleep", "indo": "Kamu harus tidur.", "en": "You should sleep.", "tatoeba": [1063737, 1311], "authors": ["pryo", "CK"]}
+{"word": "actions-sleep", "indo": "Pergilah tidur.", "en": "Go to sleep.", "tatoeba": [4254820, 453530], "authors": ["Bilmanda", "saasmath"]}
+{"word": "actions-sleep", "indo": "Aku tidak bisa tidur.", "en": "I couldn't sleep.", "tatoeba": [4450007, 322736], "authors": ["Bilmanda", "CK"]}
+{"word": "actions-run", "indo": "Lari!", "en": "Run!", "tatoeba": [4556820, 906328], "authors": ["dbahasa", "papabear"]}
+{"word": "actions-run", "indo": "Saya lari", "en": "I run.", "tatoeba": [4897815, 259190], "authors": ["ciscas", "sacredceltic"]}
+{"word": "actions-run", "indo": "Ayo lari.", "en": "Let's run for it.", "tatoeba": [5196272, 3392604], "authors": ["Bilmanda", "CK"]}
+{"word": "actions-walk", "indo": "Dia berjalan kaki.", "en": "She walks.", "tatoeba": [11466264, 316925], "authors": ["Pacific", "CK"]}
+{"word": "actions-walk", "indo": "Dia berjalan.", "en": "He walks.", "tatoeba": [11670040, 3941963], "authors": ["Pacific", "raggione"]}
+{"word": "actions-walk", "indo": "Tom berjalan dengan pelan.", "en": "Tom walks slowly.", "tatoeba": [3864916, 37199], "authors": ["orion17", "CK"]}
+{"word": "actions-jump", "indo": "Lompat!", "en": "Jump!", "tatoeba": [4345249, 1102981], "authors": ["Bilmanda", "jamessilver"]}
+{"word": "actions-sit", "indo": "Duduk!", "en": "Sit!", "tatoeba": [7837915, 6092709], "authors": ["Bilmanda", "mailohilohi"]}
+{"word": "actions-sit", "indo": "Silakan duduk.", "en": "Please sit.", "tatoeba": [3864925, 478180], "authors": ["orion17", "CK"]}
+{"word": "actions-sit", "indo": "Dia akan duduk di sini.", "en": "He'll sit here.", "tatoeba": [3479784, 8478350], "authors": ["orion17", "CH"]}
+{"word": "actions-stand", "indo": "Berdiri!", "en": "Stand up!", "tatoeba": [4689850, 325429], "authors": ["Bilmanda", "CK"]}
+{"word": "actions-stand", "indo": "Aku tidak bisa berdiri.", "en": "I can't stand.", "tatoeba": [11928068, 1954908], "authors": ["Pacific", "CK"]}
+{"word": "actions-stand", "indo": "Tolong berdiri dan perkenalkan dirimu.", "en": "Stand up and introduce yourself, please.", "tatoeba": [11243974, 3086094], "authors": ["HAGNi", "Ricardo14"]}
+{"word": "actions-read", "indo": "Baca.", "en": "Read.", "tatoeba": [12344166, 2706638], "authors": ["Pacific", "Thanuir"]}
+{"word": "actions-read", "indo": "Baca!", "en": "Read!", "tatoeba": [12687885, 1157647], "authors": ["Pacific", "Thanuir"]}
+{"word": "actions-read", "indo": "Tom membaca.", "en": "Tom reads.", "tatoeba": [11695244, 8416701], "authors": ["Pacific", "CK"]}
+{"word": "actions-write", "indo": "Tulis!", "en": "Write!", "tatoeba": [4556896, 2739031], "authors": ["dbahasa", "MethodGT"]}
+{"word": "actions-write", "indo": "Dia bisa menulis.", "en": "He can write.", "tatoeba": [12210836, 10735005], "authors": ["Pacific", "ddnktr"]}
+{"word": "actions-write", "indo": "Aku bisa menulis.", "en": "I can write.", "tatoeba": [12824546, 11880661], "authors": ["HAGNi", "Amastan"]}
+{"word": "actions-draw", "indo": "Aku akan menggambar peta untukmu.", "en": "I'll draw a map for you.", "tatoeba": [13784545, 2546086], "authors": ["HAGNi", "CK"]}
+{"word": "actions-sing", "indo": "Aku bisa menyanyi.", "en": "I can sing.", "tatoeba": [11600495, 2245645], "authors": ["Pacific", "CK"]}
+{"word": "actions-sing", "indo": "Ikutlah menyanyi denganku.", "en": "Come sing with me.", "tatoeba": [9979898, 563197], "authors": ["HAGNi", "CK"]}
+{"word": "actions-sing", "indo": "Dia suka menyanyi, kan?", "en": "He likes to sing, doesn't he?", "tatoeba": [11470284, 7401314], "authors": ["dbahasa", "CH"]}
+{"word": "actions-dance", "indo": "Aoi menari.", "en": "Aoi dances.", "tatoeba": [986153, 28677], "authors": ["windra", "CN"]}
+{"word": "actions-dance", "indo": "Mereka tidak bisa menari.", "en": "They can't dance.", "tatoeba": [11900681, 4593303], "authors": ["Pacific", "Jesse"]}
+{"word": "actions-dance", "indo": "Tom senang menari.", "en": "Tom loves to dance.", "tatoeba": [7546054, 3424184], "authors": ["HAGNi", "CK"]}
+{"word": "actions-play", "indo": "Aku bermain biola.", "en": "I play violin.", "tatoeba": [10121050, 453355], "authors": ["HAGNi", "saasmath"]}
+{"word": "actions-play", "indo": "Aku bermain tenis.", "en": "I play tennis.", "tatoeba": [11166922, 255093], "authors": ["Pacific", "adjusting"]}
+{"word": "actions-play", "indo": "Mereka bermain catur.", "en": "They play chess.", "tatoeba": [11166926, 2864427], "authors": ["Pacific", "gordafarin"]}
+{"word": "actions-swim", "indo": "Mereka berenang.", "en": "They swim.", "tatoeba": [4556281, 7770509], "authors": ["dbahasa", "sharris123"]}
+{"word": "actions-swim", "indo": "Naoko berenang.", "en": "Naoko swims.", "tatoeba": [4691936, 278240], "authors": ["Bilmanda", "CN"]}
+{"word": "actions-swim", "indo": "Mary bisa berenang.", "en": "Mary can swim.", "tatoeba": [4295768, 31954], "authors": ["Bilmanda", "CN"]}
