@@ -1,6 +1,6 @@
 # E002: Indonesian and English order extractor
 
-**Status: finetune trained and scored. Holdout: base 32/100 → finetune 99/100 exact. Not published yet.**
+**Status: not published yet. On the hardest test (`final.jsonl`, 100 messages): base 27, base with 8 examples 32, adapter B 69, adapter C 84. Adapter C is slightly worse than B on the two older sets.**
 
 A small model reads one chat message about an order, in Indonesian, English or a mix, and returns the order as JSON. Goal: beat the base model by a clear margin on messages it has never seen, and run on a laptop.
 
@@ -37,6 +37,7 @@ Both sets were written by hand by us, the authors, before training. They are nev
 |---|---|---|
 | `dev.jsonl` | 211: 130 Indonesian, 50 English, 31 mixed; 53 not orders | Scored after every run. We read its errors to improve the training data, so it is no longer a fair final test. |
 | `holdout.jsonl` | 100: 60 Indonesian, 25 English, 15 mixed; 27 not orders | Frozen in git before the second training run and scored once, on the final model only. This is the published number. |
+| `final.jsonl` | 100: 60 Indonesian, 25 English, 15 mixed; 28 not orders | Written after reading adapter B's errors, with extra weight on those cases. Frozen in git before adapter C's training data was changed. We have since read adapter C's errors on it, so the next version needs a new test. |
 
 Each line is `{"id", "lang", "message", "expected"}`. They cover slang, abbreviations, typos, money written many ways, number words, and traps like the seller's city or a shipping question.
 
@@ -57,19 +58,22 @@ Text is compared lowercase with spaces collapsed, and item order doesn't matter.
 
 Measured on 21 Dec 2026 on one RTX 3080 10 GB under WSL2, with torch 2.14.1+cu130, transformers 5.18.0, peft 0.22.0, Unsloth 2026.12.13. Base model [Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) at revision `15852e8c16360a2fea060d615a32b45270f8a8fc` (Apache 2.0). Greedy decoding, same system prompt for every run.
 
-| Run | Training data | Dev (211) exact | Holdout (100) exact |
-|---|---|---|---|
-| Base Qwen3.5-2B | none | 34% | 32% |
-| Base with 8 worked examples in the prompt | none | not run | 37% and 42% (two example sets) |
-| Qwen3-1.7B, for comparison | none | 29% | not run |
-| Adapter A | 3,000 generated, v1 | 87% | not run |
-| **Adapter B (final)** | 4,000 generated, v2 | **93%** | **99%** |
+| Run | Training data | Dev (211) exact | Holdout (100) exact | Final (100) exact |
+|---|---|---|---|---|
+| Base Qwen3.5-2B | none | 34% | 32% | 27% |
+| Base with 8 worked examples in the prompt, two sets | none | not run | 37%, 42% | 32%, 32% |
+| Qwen3-1.7B, for comparison | none | 29% | not run | not run |
+| Adapter A | 3,000 generated, v1 | 87% | not run | not run |
+| Adapter B | 4,000 generated, v2 | **93%** | **99%** | 69% |
+| Adapter C | 5,000 generated, v3 | 89% | 96% | **84%** |
 
-Holdout by language, base → finetune: Indonesian 25% → 100%, English 40% → 100%, mixed 47% → 93%. The finetune's JSON was valid on every message.
+**Adapter C is a trade, not a clean win.** On the final set it fixes 18 messages B missed and breaks 3. Over all 411 messages B gets 365 and C gets 368. C handles orders that also ask a question and prices in decimal millions. It is worse when the price comes after a comma: "order lele 2 kilo, 28rb sekilo" became a second item with quantity 28000. The generator never writes prices that way, which is the likely cause.
+
+Adapter B on the holdout by language, base → finetune: Indonesian 25% → 100%, English 40% → 100%, mixed 47% → 93%. The finetune's JSON was valid on every message.
 
 Adapter B: LoRA rank 16 on the attention and MLP projections, 1 epoch, learning rate 2e-4, batch 8, 16.7 minutes, 6.0 GB peak GPU memory. Adapter A used the same settings; only the training data changed between A and B.
 
-**Read this before quoting the number.** Both test sets were written by us, and the holdout was written after we had seen adapter A's errors on the dev set. The holdout score is higher than the dev score, so it is probably the easier set. With 100 messages, 99% has a 95% interval of about 95–99.8%. Real customer messages will be messier; treat 93–99% as an upper bound for this style of message. The one holdout miss ("mau order 1 kg kopi gayo, how much ya kak?") mixes an order with a price question; the model read it as a question.
+**Read this before quoting a number.** All the test sets were written by us. The 99% did not survive a harder test: the same adapter scored 69% on the final set. For the earlier sets, the holdout was written after we had seen adapter A's errors on the dev set. The holdout score is higher than the dev score, so it is probably the easier set. With 100 messages, 99% has a 95% interval of about 95–99.8%. Real customer messages will be messier; none of these numbers predicts accuracy on them. The one holdout miss ("mau order 1 kg kopi gayo, how much ya kak?") mixes an order with a price question; the model read it as a question.
 
 ### Reproduce
 
