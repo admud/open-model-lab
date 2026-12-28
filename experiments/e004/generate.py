@@ -15,9 +15,10 @@ pipe=WanPipeline(tokenizer=None,text_encoder=None,vae=vae,transformer=tr,schedul
 if a.lora: pipe.load_lora_weights(a.lora,adapter_name='x'); pipe.set_adapters('x',a.scale); print('lora layers',sum('lora_A' in n for n,_ in tr.named_parameters()))
 pipe.set_progress_bar_config(disable=True); L={}
 for k in keys:
+    if (out/f'{k}.pt').exists(): L[k]=torch.load(out/f'{k}.pt'); continue
     t=time.time(); L[k]=pipe(prompt_embeds=e[k][None].cuda(),negative_prompt_embeds=e['neg'][None].cuda(),height=a.h,width=a.w,num_frames=a.frames,num_inference_steps=a.steps,guidance_scale=a.cfg,generator=torch.Generator('cpu').manual_seed(a.seed),output_type='latent').frames.cpu()
-    print(k,f'{time.time()-t:.0f}s',flush=True)
-print(f'peak {torch.cuda.max_memory_allocated()/G:.2f} GiB'); pipe.transformer=None; del tr; torch.cuda.empty_cache(); vae.cuda()
+    torch.save(L[k],out/f'{k}.pt'); print(k,f'{time.time()-t:.0f}s',flush=True)
+print(f'peak {torch.cuda.max_memory_allocated()/G:.2f} GiB'); pipe.transformer=None; del tr; torch.cuda.empty_cache(); vae.cuda().enable_tiling()
 mean=torch.tensor(vae.config.latents_mean).view(1,-1,1,1,1).cuda(); std=torch.tensor(vae.config.latents_std).view(1,-1,1,1,1).cuda()
 for k,l in L.items():
     with torch.no_grad(): v=vae.decode(l.float().cuda()*std+mean).sample
