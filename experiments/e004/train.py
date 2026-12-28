@@ -5,7 +5,7 @@ from diffusers import WanTransformer3DModel,AutoencoderKLWan,WanPipeline
 from peft import LoraConfig,get_peft_model_state_dict,set_peft_model_state_dict
 p=argparse.ArgumentParser()
 for k in('model','clips','emb','out'): p.add_argument('--'+k,required=True)
-for a,d in dict(steps=2000,rank=16,lr=1e-4,warmup=50,drop=.08,shift=3.0,seed=0,save=250,cap=7.4,w=640,h=368,frames=33).items(): p.add_argument('--'+a,type=type(d),default=d)
+for a,d in dict(steps=2000,rank=16,lr=1e-4,warmup=50,drop=.08,shift=3.0,seed=0,save=100,rest=.5,cap=7.4,w=640,h=368,frames=33).items(): p.add_argument('--'+a,type=type(d),default=d)
 a=p.parse_args(); G=2**30; T=torch.bfloat16; out=Path(a.out); out.mkdir(parents=True,exist_ok=True); D='cuda'
 torch.cuda.set_per_process_memory_fraction(a.cap*G/torch.cuda.mem_get_info()[1]); torch.manual_seed(a.seed)
 emb=torch.load(a.emb); names=sorted(k for k in emb if k not in('neg','empty')); cache=out/'latents.pt'
@@ -26,7 +26,7 @@ P=[q for q in m.parameters() if q.requires_grad]
 for q in P: q.data=q.data.float()
 m.enable_gradient_checkpointing(); m.train(); opt=torch.optim.AdamW(P,lr=a.lr,weight_decay=.01); start=0; st=out/'state.pt'
 if st.exists():
-    s=torch.load(st,map_location='cpu'); set_peft_model_state_dict(m,s['lora']); opt.load_state_dict(s['opt']); start=s['step']; print('resumed at',start)
+    s=torch.load(st,map_location='cpu'); set_peft_model_state_dict(m,s['lora']); opt.load_state_dict(s['opt']); start=s['step']; print('resumed at',start); del s
 order=[]; r=random.Random(a.seed)
 while len(order)<a.steps: b=names[:]; r.shuffle(b); order+=b
 t0=time.time(); run=[]
@@ -38,6 +38,7 @@ for i in range(start,a.steps):
     loss=torch.nn.functional.mse_loss(o.float(),noise-x)
     if not loss.isfinite(): raise SystemExit(f'loss not finite at step {i}')
     loss.backward(); torch.nn.utils.clip_grad_norm_(P,1.); opt.step(); opt.zero_grad(set_to_none=True); run.append(loss.item()); k=i+1
+    time.sleep(a.rest)   # keeps a hot card a few degrees cooler
     if k%50==0 or k==start+3: print(f'step {k} loss {np.mean(run[-50:]):.4f} {(time.time()-t0)/(k-start):.2f}s/step peak {torch.cuda.max_memory_allocated()/G:.2f} GiB',flush=True)
     if k%a.save==0 or k==a.steps:
         sd={q:v.detach().cpu() for q,v in get_peft_model_state_dict(m).items()}
