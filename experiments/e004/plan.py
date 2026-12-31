@@ -28,4 +28,4 @@ AN={'beach':'on a beach','park':'in a sunny park','flower meadow':'in a flower m
 def caption(c): w,m,pl,s,_=PLAN[c]; return f"{WHO[w]}, {MOVES[m]} {AN[pl]}. {SHOTS[s]} {STYLE}"
 if __name__=='__main__':
     assert not any((w,m,p) in OUT for w,m,p,_,_ in PLAN.values())
-    json.dump({c:caption(c) for c in PLAN},open('captions.json','w'),indent=1); print(len(PLAN)); import collections; print(collections.Counter(p[2] for p in PLAN.values())); print(caption('bibi-03'))
+    json.dump({c:caption(c) for c in PLAN}|{'empty':''},open('captions.json','w'),indent=1); print(len(PLAN)); import collections; print(collections.Counter(p[2] for p in PLAN.values())); print(caption('bibi-03'))

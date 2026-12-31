@@ -1,6 +1,6 @@
 # ![Open Model Lab: small open models finetuned on one gaming GPU](assets/social-cover.gif)
 
-Small open models, finetuned on one 10 GB RTX 3080 and shared on Hugging Face. Every model comes with its training recipe and a before-and-after test score.
+Small open models, finetuned on one 10 GB RTX 3080 and shared on Hugging Face. Every model comes with its training recipe and a before-and-after test.
 
 [See the models](#models) · [Run the first experiment](#run-the-first-experiment) · [Add your numbers](CONTRIBUTING.md)
 
@@ -8,6 +8,7 @@ Small open models, finetuned on one 10 GB RTX 3080 and shared on Hugging Face. E
 
 | # | Model | What it does | Base model | Before → after | Download |
 |---|---|---|---|---|---|
+| E004 | Bibi & Rubi, anime video | Makes 2-second clips of two anime characters who look the same in every scene | [Wan2.1 T2V 1.3B](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers) | Character redrawn each time → same character in 8 of 8 scenes, judged by eye ([details](experiments/e004/README.md)) | [LoRA](https://huggingface.co/muhddahlan/Bibi-Rubi-Wan2.1-1.3B-LoRA) |
 | E002 | Indonesian order extractor | Turns a chat order like "kak pesan kaos item 2 @85rb, cod ke sby" into JSON: items, total, payment, city. Indonesian, English or mixed | [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) | 27/100 → 84/100 exact JSON on the hardest test ([details](experiments/e002/README.md)) | [Model](https://huggingface.co/muhddahlan/Pesan-Qwen3.5-2B) · [LoRA](https://huggingface.co/muhddahlan/Pesan-Qwen3.5-2B-LoRA) |
 | E001 | JSON extraction smoke test | Turns "4 units of iota" into `{"item": "iota", "quantity": 4}` | [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | 0/12 → 12/12 exact JSON | Test run, not published |
 
